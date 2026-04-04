@@ -1,0 +1,44 @@
+============================================================
+  TICK: 607dccdf   |   NPC: Liora   |   2026-04-04T00:30:33.274605
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender doesn't back down. He crosses his arms, his posture transforming from server to bouncer—broad, solid, blocking the young man's path to the businessman. The young man (DanDan) holds his ground, his tilted-head pose looking more like a challenge than curiosity now. The businessman has retreated to the shadowed wall near the hallway, looking like he wants to disappear into it. He's fumbling with his phone.
+  HEARING    The bartender's reply is chillingly calm. "Or you leave. My bar, my rules." A tense silence follows, broken only by the jazz and the shaky rustle of the businessman's clothes as he shifts. You hear the soft creak of your own hand tightening under the table.
+  FEEL       The cold in your leg is sharp. Your whole body is tense, a live wire. You're balanced on the balls of your feet, ready to move. The vinyl booth squeaks faintly with your slightest shift.
+  SMELL      The stale beer and old wood smells are suddenly very pronounced, as if the tension has sharpened all your senses.
+  TASTE      Pure, cold adrenaline, washing away the last trace of the drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_007
+  Memory   : The bartender blocked DanDan's path, telling him to leave. The businessman retreated to the wall, fumbling with his phone. The silence was heavy, broken only by music.
+  Date     : 2024-05-17
+  Feelings : ['tense', 'alarmed', 'ready']
+  Effect   : medium
+
+[ OPINIONS FORMED ]
+  1. The bartender is serious and won't back down.
+  2. DanDan is stubborn and looking for a fight.
+  3. The businessman is terrified and trying to hide.
+  4. This situation is about to get physical.
+
+[ INTERNAL MONOLOGUE ]
+  "He's really not backing down. The bartender's stance is solid—he's used to this. DanDan's just standing there... challenging him. This is bad. The poor man by the wall is shaking. I can't just sit here. If this turns into a fight, someone's going to get hurt. My leg's cold, but the rest of me is burning up. I need to do something. Maybe if I stand up, it'll break the tension. Or maybe I'll just get in the middle of it. Think, Liora. What would Master Toren do? He'd never stand by while a bully pushed someone around. Right. Okay. On three."
+
+[ BODY ACTIONS ]
+  HEAD       looks from the bartender to DanDan, assessing the distance and their stances
+  NECK       tense, corded muscles visible
+  EYES       wide, focused intently on the confrontation
+  MOUTH      set in a firm, thin line
+  TORSO      leans forward, beginning to rise from the booth seat
+  ARM1       reaches out, bracing on the table for support as she stands
+  HAND1      flat on the tabletop, pressing down
+  ARM2       bent at the elbow, held slightly away from her body
+  HAND2      clenched into a tight fist
+  LEG1       pushes against the floor, bearing her weight as she stands up
+  FOOT1      planted firmly on the ground
+  LEG2       follows, lifting from under the table, the cold ache sharpening
+  FOOT2      places weight on it, testing its stability
+
+============================================================

@@ -1,44 +1,141 @@
 {
-  "short_term_memories": [
+  "schema_version": 1,
+  "memories": [
     {
-      "id": "stm_001",
-      "desc": "Entered a quiet, dimly lit bar late at night. Spotted a businessman alone at the bar, looking tired and vulnerable, with an expensive watch and phone.",
-      "date": "2025-04-08T03:15:00Z",
+      "id": "mem_bar_entrance_01",
+      "desc": "Entered a quiet, dimly lit bar late at night. Bartender is distant, cleaning glasses. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, nursing a whiskey. He has an expensive watch and his phone is face-down on the bar.",
+      "date": "2023-10-26T23:45:00Z",
       "feelings": [
-        "Intrigued",
-        "Opportunistic"
+        "curious",
+        "calculating",
+        "amused"
       ],
-      "long_term_effect": "Potential target identified for manipulation or a 'game'."
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
-      "id": "stm_002",
-      "desc": "Observed the businessman's posture and lack of awareness. He hasn't looked up, seems disconnected. The bartender is ignoring everyone.",
-      "date": "2025-04-08T03:16:00Z",
+      "id": "mem_bar_movement_01",
+      "desc": "Moved closer to the bar. Bartender is now staring directly at me. Businessman's watch and phone are clearly visible from this angle. A young woman in a booth at the back is now visible and seems to be watching me.",
+      "date": "2023-10-26T23:47:00Z",
       "feelings": [
-        "Calculating",
-        "Excited"
+        "paranoid",
+        "intrigued",
+        "on_edge"
       ],
-      "long_term_effect": "Confirms theory that people in distress are easier to influence. Environment is perfect for an experiment."
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
-      "id": "stm_003",
-      "desc": "Sat down a few stools away from the businessman. The scent of his expensive whiskey is strong. He's so deep in his own head he hasn't registered my presence at all. His posture screams 'easy mark'.",
-      "date": "2025-04-08T03:17:00Z",
+      "id": "mem_bar_confrontation_01",
+      "desc": "The businessman finally noticed me standing there. His eyes were red-rimmed and confused. He instinctively covered his phone. He asked if he could help me in a tired, gravelly voice.",
+      "date": "2023-10-26T23:49:00Z",
       "feelings": [
-        "Anticipatory",
-        "Controlled"
+        "manipulative",
+        "on_edge",
+        "intrigued"
       ],
-      "long_term_effect": "Reinforces the belief that isolation and distress make people perfect targets for manipulation."
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
-      "id": "stm_004",
-      "desc": "Noticed the expensive watch again. It's a Rolex. His phone is a new model, probably full of personal data. He's careless with his valuables when he's distracted. The bartender is completely tuned out.",
-      "date": "2025-04-08T03:17:30Z",
+      "id": "mem_bar_audience_01",
+      "desc": "The bartender is now standing directly across from me, arms crossed, watching intently. The woman in the booth hasn't moved, but her eyes are locked on this interaction. I have an audience.",
+      "date": "2023-10-26T23:49:00Z",
       "feelings": [
-        "Greedy",
-        "Scheming"
+        "paranoid",
+        "excited",
+        "performative"
       ],
-      "long_term_effect": "High-value target identified. Potential for material gain or a more complex psychological game."
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_confrontation_02",
+      "desc": "Bartender stepped in and said 'That's enough.' His voice was firm and authoritative. The businessman recoiled, pushing his stool back with a loud scrape. The woman in the booth is half-standing, watching intently.",
+      "date": "2023-10-26T23:50:00Z",
+      "feelings": [
+        "cornered",
+        "frustrated",
+        "amused"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_physical_01",
+      "desc": "The bartender is very close now, a solid presence radiating heat. My own grin felt forced and stiff. The air felt charged and still.",
+      "date": "2023-10-26T23:50:00Z",
+      "feelings": [
+        "paranoid",
+        "on_edge",
+        "calculating"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_standoff_01",
+      "desc": "The bartender stood his ground, arms crossed, and gave an ultimatum: apologize or leave. His voice was flat and his stare felt like a physical pressure. The businessman was backed against a wall, breathing heavily and clutching his phone in fear. The woman in the booth was fully standing, ready to move.",
+      "date": "2023-10-26T23:51:00Z",
+      "feelings": [
+        "cornered",
+        "frustrated",
+        "calculating"
+      ],
+      "long_term_effect": 0.6,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_senses_01",
+      "desc": "The air felt thick and hot with tension. I could smell the bartender's soap and coffee scent mixed with the sour fear-sweat from the businessman across the room. My mouth tasted like dry cotton and metal.",
+      "date": "2023-10-26T23:51:00Z",
+      "feelings": [
+        "paranoid",
+        "on_edge",
+        "hyperaware"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     }
   ]
 }

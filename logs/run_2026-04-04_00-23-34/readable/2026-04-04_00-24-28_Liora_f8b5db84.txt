@@ -1,0 +1,43 @@
+============================================================
+  TICK: f8b5db84   |   NPC: Liora   |   2026-04-04T00:24:28.836234
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man has moved from the door toward the bar, closing the distance to the businessman. He's standing a few stools away, still angled toward the man. The businessman hasn't looked up. The bartender has stopped drying his glass and is now watching the young man with a mild, appraising expression. The young man's posture is casual, but his eyes keep flicking to the man's wrist and phone.
+  HEARING    Low jazz. The young man's soft footsteps on the floor. The businessman's sigh. A faint clink as the bartender sets his glass down on the bar top.
+  FEEL       The vinyl booth is warm where you've been sitting. Your fingers are slightly cool from holding your drink. A low alertness running through you.
+  SMELL      Whiskey, wood polish, the faint scent of old beer from the table.
+  TASTE      The lingering taste of your drink, slightly bitter.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_003
+  Memory   : The young man moved closer to the businessman, standing a few stools away and repeatedly glancing at his wrist and phone. The bartender stopped cleaning to watch him.
+  Date     : 2024-05-17
+  Feelings : ['anxious', 'suspicious']
+  Effect   : low
+
+  ID       : mem_004
+  Memory   : The businessman remained unaware, sighing and not looking up. The atmosphere felt tense with low jazz and subtle movements.
+  Date     : 2024-05-17
+  Feelings : ['concerned', 'alert']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man seems to be targeting the businessman, possibly for theft or confrontation.
+  2. The bartender is observant but not intervening, which might mean he's waiting to see how it unfolds.
+  3. This situation feels dangerous and I should stay cautious without drawing attention.
+
+[ INTERNAL MONOLOGUE ]
+  "Something's off here. That young man is too focused on the businessman's belongings. I should keep an eye on them but not get involved unless it turns violent. My hammer isn't here, but I can handle myself if needed. Stay calm, Liora."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly to the side, observing the scene at the bar
+  NECK       tense but held still
+  EYES       fixed on the young man and businessman at the bar, darting between their hands and faces
+  MOUTH      tightly closed, lips pressed into a thin line
+  TORSO      leaning forward slightly from the waist, a low, alert posture
+  ARM2       resting on the table, fingers curled loosely around the cool glass
+  idle       : arm1, hand1, hand2, leg1, foot1, leg2, foot2
+
+============================================================

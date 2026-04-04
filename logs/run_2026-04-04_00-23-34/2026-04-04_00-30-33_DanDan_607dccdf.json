@@ -1,0 +1,84 @@
+{
+  "tick_id": "607dccdf-984b-4594-a301-78c85e01ce79",
+  "timestamp": "2026-04-04T00:30:33.274605",
+  "npc": "DanDan",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The bartender doesn't move away. He plants his feet, crossing his arms over his chest\u2014a solid, immovable barrier. His expression is stone. The businessman has backed several steps away, now near the wall by the restrooms, clutching his phone tightly to his chest, watching you with wide, fearful eyes. The woman in the booth is fully standing now, one hand braced on the table, her body angled toward the door.",
+    "hearing": "The bartender's voice is calm and utterly flat. \"Or you leave. My bar, my rules.\" The low jazz continues, a dissonant soundtrack. The businessman's breathing is audible\u2014short, panicked pants. The woman in the booth lets out a slow, controlled exhale.",
+    "feel": "The bartender's unwavering stare feels like a physical pressure. The air between you is thick and hot. The earlier playful energy is gone, replaced by a hard, static standoff. Your own muscles are coiled, humming with potential energy.",
+    "smell": "The soap and coffee scent from the bartender is strong, mixed with the sour note of the businessman's fear-sweat from across the room.",
+    "taste": "Dry cotton and a faint, returning metallic edge."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bar_standoff_01",
+      "desc": "The bartender stood his ground, arms crossed, and gave an ultimatum: apologize or leave. His voice was flat and his stare felt like a physical pressure. The businessman was backed against a wall, breathing heavily and clutching his phone in fear. The woman in the booth was fully standing, ready to move.",
+      "date": "2023-10-26T23:51:00Z",
+      "feelings": [
+        "cornered",
+        "frustrated",
+        "calculating"
+      ],
+      "long_term_effect": 0.6,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_senses_01",
+      "desc": "The air felt thick and hot with tension. I could smell the bartender's soap and coffee scent mixed with the sour fear-sweat from the businessman across the room. My mouth tasted like dry cotton and metal.",
+      "date": "2023-10-26T23:51:00Z",
+      "feelings": [
+        "paranoid",
+        "on_edge",
+        "hyperaware"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is not bluffing. He's a real obstacle and he's not scared of me.",
+    "The businessman is completely terrified now. He's a non-factor.",
+    "The woman is a potential wildcard. She's not running, she's observing.",
+    "The power dynamic has shifted. I'm not in control of the room anymore."
+  ],
+  "internal_monologue": "He's not moving. Stone face, stone voice. 'My bar, my rules.' This isn't a game to him. The mark is useless, just a scared rabbit. But her... she's still watching. Not running. Interesting. The air is so thick it's hard to think. Do I push him? See if he cracks? Or do I fold? Apologize? The word tastes like ash. But walking away feels like losing. What's the better play here?",
+  "body_actions": {
+    "head": "Tilts slightly to one side, a predator assessing a new obstacle.",
+    "neck": "Tense, cords standing out.",
+    "eyes": "Widened slightly, flicking rapidly between the bartender's face and the woman in the booth.",
+    "mouth": "A slow, unsettling smirk begins to form, not reaching his eyes.",
+    "torso": "Leans forward slightly, a subtle, challenging posture.",
+    "arm1": "Hangs loosely at his side, fingers twitching.",
+    "hand1": "Clenches and unclenches slowly.",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"607dccdf-984b-4594-a301-78c85e01ce79\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bar_standoff_01\",\n      \"desc\": \"The bartender stood his ground, arms crossed, and gave an ultimatum: apologize or leave. His voice was flat and his stare felt like a physical pressure. The businessman was backed against a wall, breathing heavily and clutching his phone in fear. The woman in the booth was fully standing, ready to move.\",\n      \"date\": \"2023-10-26T23:51:00Z\",\n      \"feelings\": [\"cornered\", \"frustrated\", \"calculating\"],\n      \"long_term_effect\": 0.6\n    },\n    {\n      \"id\": \"mem_bar_senses_01\",\n      \"desc\": \"The air felt thick and hot with tension. I could smell the bartender's soap and coffee scent mixed with the sour fear-sweat from the businessman across the room. My mouth tasted like dry cotton and metal.\",\n      \"date\": \"2023-10-26T23:51:00Z\",\n      \"feelings\": [\"paranoid\", \"on_edge\", \"hyperaware\"],\n      \"long_term_effect\": 0.4\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is not bluffing. He's a real obstacle and he's not scared of me.\",\n    \"The businessman is completely terrified now. He's a non-factor.\",\n    \"The woman is a potential wildcard. She's not running, she's observing.\",\n    \"The power dynamic has shifted. I'm not in control of the room anymore.\"\n  ],\n  \"internal_monologue\": \"He's not moving. Stone face, stone voice. 'My bar, my rules.' This isn't a game to him. The mark is useless, just a scared rabbit. But her... she's still watching. Not running. Interesting. The air is so thick it's hard to think. Do I push him? See if he cracks? Or do I fold? Apologize? The word tastes like ash. But walking away feels like losing. What's the better play here?\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"607dccdf-984b-4594-a301-78c85e01ce79\",\n  \"timestamp\": \"2026-04-04T00:30:33.274605\",\n  \"body\": {\n    \"head\": \"Tilts slightly to one side, a predator assessing a new obstacle.\",\n    \"neck\": \"Tense, cords standing out.\",\n    \"eyes\": \"Widened slightly, flicking rapidly between the bartender's face and the woman in the booth.\",\n    \"mouth\": \"A slow, unsettling smirk begins to form, not reaching his eyes.\",\n    \"torso\": \"Leans forward slightly, a subtle, challenging posture.\",\n    \"arm1\": \"Hangs loosely at his side, fingers twitching.\",\n    \"hand1\": \"Clenches and unclenches slowly.\",\n    \"arm2\": \"idle\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "stm_001",
+      "desc": "Entered a quiet, dimly lit bar late at night. Spotted a businessman alone at the bar, looking tired and vulnerable, with an expensive watch and phone.",
+      "date": "2025-04-08T03:15:00Z",
+      "feelings": [
+        "Intrigued",
+        "Opportunistic"
+      ],
+      "long_term_effect": "Potential target identified for manipulation or a 'game'.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_002",
+      "desc": "Observed the businessman's posture and lack of awareness. He hasn't looked up, seems disconnected. The bartender is ignoring everyone.",
+      "date": "2025-04-08T03:16:00Z",
+      "feelings": [
+        "Calculating",
+        "Excited"
+      ],
+      "long_term_effect": "Confirms theory that people in distress are easier to influence. Environment is perfect for an experiment.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_003",
+      "desc": "Sat down a few stools away from the businessman. The scent of his expensive whiskey is strong. He's so deep in his own head he hasn't registered my presence at all. His posture screams 'easy mark'.",
+      "date": "2025-04-08T03:17:00Z",
+      "feelings": [
+        "Anticipatory",
+        "Controlled"
+      ],
+      "long_term_effect": "Reinforces the belief that isolation and distress make people perfect targets for manipulation.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_004",
+      "desc": "Noticed the expensive watch again. It's a Rolex. His phone is a new model, probably full of personal data. He's careless with his valuables when he's distracted. The bartender is completely tuned out.",
+      "date": "2025-04-08T03:17:30Z",
+      "feelings": [
+        "Greedy",
+        "Scheming"
+      ],
+      "long_term_effect": "High-value target identified. Potential for material gain or a more complex psychological game.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "ltm_001",
+      "desc": "I once convinced a stranger to hand me their wallet just by acting like I knew a secret about them. It felt exhilarating.",
+      "date": "2015-08-14T14:23:00Z",
+      "magnitude": 0.9,
+      "freshness": 1.0,
+      "freshdiff": 0.0,
+      "expiration": null,
+      "storage": "LTM",
+      "significance": 1.0,
+      "decay_rate": 0.0,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "ltm_002",
+      "desc": "I set off a series of fire alarms in my apartment building to watch people panic. Most ran; a few froze in place. I laughed at the chaos.",
+      "date": "2017-11-02T21:45:00Z",
+      "magnitude": 0.8,
+      "freshness": 1.0,
+      "freshdiff": 0.0,
+      "expiration": null,
+      "storage": "LTM",
+      "significance": 1.0,
+      "decay_rate": 0.0,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "ltm_003",
+      "desc": "I stalked a rival prankster for a week to anticipate their moves. The thrill of the cat-and-mouse game kept me awake at night.",
+      "date": "2018-06-17T19:10:00Z",
+      "magnitude": 0.7,
+      "freshness": 1.0,
+      "freshdiff": 0.0,
+      "expiration": null,
+      "storage": "LTM",
+      "significance": 1.0,
+      "decay_rate": 0.0,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "ltm_004",
+      "desc": "I discovered that most people are easily manipulated when you observe their small habits. Testing this became my obsession.",
+      "date": "2016-03-28T16:30:00Z",
+      "magnitude": 0.85,
+      "freshness": 1.0,
+      "freshdiff": 0.0,
+      "expiration": null,
+      "storage": "LTM",
+      "significance": 1.0,
+      "decay_rate": 0.0,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "ltm_005",
+      "desc": "I experimented with subtle psychological triggers on friends, making them doubt their own memories. It was fascinating to watch.",
+      "date": "2019-09-05T22:15:00Z",
+      "magnitude": 0.95,
+      "freshness": 1.0,
+      "freshdiff": 0.0,
+      "expiration": null,
+      "storage": "LTM",
+      "significance": 1.0,
+      "decay_rate": 0.0,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

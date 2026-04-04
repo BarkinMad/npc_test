@@ -1,0 +1,43 @@
+============================================================
+  TICK: 7174678e   |   NPC: Liora   |   2026-04-04T00:23:34.122210
+  SCENE: Liora Bar 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room — the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in — dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He's not looking at the bartender. He's looking at the businessman. Something about the way he's standing doesn't sit right.
+  HEARING    Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.
+  FEEL       The booth seat under you, slightly worn vinyl. Tired from a long day. Drink cool in your hand.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Your drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_001
+  Memory   : Young man entered the bar, looking intently at the heavyset businessman. His posture seemed tense and focused.
+  Date     : 2024-05-17
+  Feelings : ['alert', 'uneasy']
+  Effect   : low
+
+  ID       : mem_002
+  Memory   : Businessman at the bar appeared lost in thought, nursing a whiskey and unaware of the newcomer's attention.
+  Date     : 2024-05-17
+  Feelings : ['observant', 'concerned']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's entrance feels deliberate, not like a regular patron. His focus on the businessman raises suspicion.
+  2. The businessman seems vulnerable, distracted, and possibly an easy target.
+  3. This situation might escalate; staying alert is wise.
+
+[ INTERNAL MONOLOGUE ]
+  "Just wanted to unwind after a long day at the forge, but now this... That young man doesn't look right. Why is he staring like that? Master Toren always said to trust my instincts when something feels off. Maybe I should keep an eye on them. Hope it's nothing, but my gut says otherwise."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, watching the young man's movements from across the room
+  NECK       tensed, turning head slowly to follow the young man
+  EYES       narrowed, focused intently on the interaction between the young man and the businessman
+  MOUTH      pressed into a thin, concerned line
+  TORSO      leans forward slightly in the booth, shoulders squared
+  HAND2      resting on the table near her drink, fingers lightly curled
+  idle       : arm1, hand1, arm2, leg1, foot1, leg2, foot2
+
+============================================================

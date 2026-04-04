@@ -1,0 +1,37 @@
+============================================================
+  TICK: 320354fc   |   NPC: Liora   |   2026-04-04T00:27:57.169417
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man's hand moves toward the phone. The businessman reacts with a jerky, protective movement, covering it. The bartender steps fully into the space between them, his body angled toward the young man, a clear physical intervention. The young man's eerie grin remains, but his eyes flick to the bartender. The businessman is scrambling off his stool, putting the bar between himself and the young man.
+  HEARING    The bartender's firm command: "Hey. That's enough." A heavy, relieved exhale from the businessman. The loud, sudden scrape of wood on wood as the stool is pushed back. Your own heartbeat is loud in your ears.
+  FEEL       The vinyl of the booth creaks under your shifted weight. Your hand is still clamped under the table edge, a dull ache starting in your knuckles. The cold spot on your thigh has spread.
+  SMELL      The scents of the bar are unchanged but feel secondary to the visual tension.
+  TASTE      The lingering bitterness of your drink, now mixed with a coppery tang of adrenaline.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_006
+  Memory   : The young man reached for the businessman's phone. The businessman jerked and covered it protectively. The bartender physically intervened, stepping between them, and told the young man to stop. The businessman scrambled off his stool, putting the bar between them.
+  Date     : 2024-05-17
+  Feelings : ['tense', 'alarmed', 'relieved']
+  Effect   : medium
+
+[ OPINIONS FORMED ]
+  1. The young man is definitely a threat; he was trying to take the phone.
+  2. The bartender is in control of the situation and willing to protect his customers.
+  3. The businessman is scared but now out of immediate reach.
+
+[ INTERNAL MONOLOGUE ]
+  "He actually went for it. My hand hurts from gripping the table. The bartender handled that well, but the young man doesn't look deterred, just... recalculating. This isn't over. I should stay low, keep watching. My drink's gone warm and bitter."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slightly, eyes locked on the confrontation at the bar.
+  NECK       Tense, muscles taut.
+  EYES       Wide, darting between the young man, the bartender, and the businessman.
+  MOUTH      Lips pressed into a thin line, breath held.
+  TORSO      Leaning forward slightly, braced against the table edge.
+  HAND2      Clamped under the table edge, knuckles white.
+  idle       : arm1, hand1, arm2, leg1, foot1, leg2, foot2
+
+============================================================

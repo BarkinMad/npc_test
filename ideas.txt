@@ -2,3 +2,14 @@ Ideas:
 
 - dynamic tick rate, world controller decides the time span until the next tick on the spot. 
 allows variable granulaity where needed.
+
+
+- info leaks are happening. I have to distictly control information flow. Chracters shouldnt ever be told things
+that they realsiticly cant know. Example danddans name somehow leaked i believe from world gen to Liora  in run run_2026-04-04_00-23-34
+
+- simmilar issue i think the feelings field is badly telling chars how to feel... it shouldnt. I meant it to be for more litearl things
+in the same run for example it was telling liora her muscles are tense... it should not. THose should be internally tracked, not by the world.
+Mean this field to be more for litteral things... like say the char specified they grabed a rock... then the world can infer and tell them "you feel hard cold in your hands"...
+maybe this means the sensory shit has to be self contained and somehow fed by the world? idk.... Like maybe internal physical diagnositcs tracking?
+
+

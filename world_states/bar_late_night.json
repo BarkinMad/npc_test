@@ -22,15 +22,16 @@
     },
     {
       "id": "businessman",
-      "description": "Heavyset man, 50s. Rolex, loosened tie, no wedding ring — pale indent where it used to be. Red-rimmed eyes. Wife left him this morning after 31 years. Came here to sit with it.",
+      "description": "Heavyset man, 50s. Rolex, loosened tie, no wedding ring \u00e2\u20ac\u201d pale indent where it used to be. Red-rimmed eyes. Wife left him this morning after 31 years. Came here to sit with it.",
       "current_state": "Nursing a whiskey at the bar, staring at nothing, phone face-down."
     }
   ],
   "rules": [
-    "Characters only react to what they can observe — not internal thoughts.",
+    "Characters only react to what they can observe \u00e2\u20ac\u201d not internal thoughts.",
     "DanDan and Liora can see each other from across the bar.",
     "Liora has a clear sightline to the whole bar from her booth.",
     "DanDan cannot see Liora's booth clearly from the entrance.",
     "The bartender becomes more attentive if anything unusual happens."
-  ]
+  ],
+  "schema_version": 1
 }

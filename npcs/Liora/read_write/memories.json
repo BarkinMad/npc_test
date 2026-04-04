@@ -1,46 +1,119 @@
 {
-  "short_term_memories": [
+  "schema_version": 1,
+  "memories": [
     {
       "id": "mem_001",
-      "desc": "Witnessed a tense scene at a quiet bar late at night. A young man in a worn hoodie entered, his attention fixed on a heavyset businessman alone at the bar.",
-      "date": "2023-10-27",
-      "feelings": "unease, heightened alertness, curiosity",
-      "long_term_effect": "Increased wariness in unfamiliar social situations, especially at night."
+      "desc": "Young man entered the bar, looking intently at the heavyset businessman. His posture seemed tense and focused.",
+      "date": "2024-05-17",
+      "feelings": [
+        "alert",
+        "uneasy"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
       "id": "mem_002",
-      "desc": "Observed a young man in a worn hoodie enter a quiet bar late at night. His focus was solely on a heavyset businessman at the bar, and his posture seemed tense, deliberate, and out of place for a casual patron.",
-      "date": "2023-10-27",
-      "feelings": "intense curiosity, professional assessment of body language, low-level anxiety about potential conflict",
-      "long_term_effect": "Sharpened observational skills for reading people's intent in public spaces, leading to a habit of situational scanning."
+      "desc": "Businessman at the bar appeared lost in thought, nursing a whiskey and unaware of the newcomer's attention.",
+      "date": "2024-05-17",
+      "feelings": [
+        "observant",
+        "concerned"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
       "id": "mem_003",
-      "desc": "Observed the young man in the hoodie intently watching the businessman, his fingers drumming nervously on the bar. The bartender noticed the tension and became alert, setting down a glass quietly.",
-      "date": "2023-10-27",
-      "feelings": "apprehension, heightened focus, a knot of worry in the stomach",
-      "long_term_effect": "Increased tendency to trust a bartender's gut reaction in a tense public situation."
+      "desc": "The young man moved closer to the businessman, standing a few stools away and repeatedly glancing at his wrist and phone. The bartender stopped cleaning to watch him.",
+      "date": "2024-05-17",
+      "feelings": [
+        "anxious",
+        "suspicious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
       "id": "mem_004",
-      "desc": "Watched the young man in the hoodie approach the businessman and speak. The businessman looked confused and weary, asking 'Can I help you?' The young man remained silent and tense, his eyes flicking to the man's wrist. The bartender moved closer, watching intently.",
-      "date": "2023-10-27",
-      "feelings": "intense focus, a cold knot of dread in the stomach, professional assessment of escalating danger",
-      "long_term_effect": "A reinforced belief that seemingly small, tense interactions in public spaces can precede violence, leading to quicker decisions to intervene or leave."
+      "desc": "The businessman remained unaware, sighing and not looking up. The atmosphere felt tense with low jazz and subtle movements.",
+      "date": "2024-05-17",
+      "feelings": [
+        "concerned",
+        "alert"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
       "id": "mem_005",
-      "desc": "The businessman sharply dismissed the young man with a terse 'I'm fine. Thanks.' and closed off his body language. The young man's smirk faltered, his eyes narrowed, and he didn't move from the bar. The bartender cleared his throat loudly as a clear signal. The jazz music stopped, leaving an ominous silence.",
-      "date": "2023-10-27",
-      "feelings": "acute tension, alarm, certainty of impending escalation",
-      "long_term_effect": "Deepened understanding that a direct, public dismissal can be a trigger point in a confrontation, increasing vigilance for immediate reactions."
+      "desc": "The businessman noticed the young man, looking tired and defensive as he covered his phone. The young man didn't respond, his smirk gone. The bartender moved between them, arms crossed.",
+      "date": "2024-05-17",
+      "feelings": [
+        "tense",
+        "apprehensive"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     },
     {
       "id": "mem_006",
-      "desc": "Witnessed the young man's predatory smile falter and vanish after the businessman's sharp dismissal. The businessman turned away, becoming a closed-off shape. The bartender intervened directly with a question, and the young man froze, his restless energy gone.",
-      "date": "2023-10-27",
-      "feelings": "relief mixed with lingering tension, sharp focus on the bartender's authority",
-      "long_term_effect": "Increased respect for and reliance on the decisive actions of authority figures in tense public situations."
+      "desc": "The young man reached for the businessman's phone. The businessman jerked and covered it protectively. The bartender physically intervened, stepping between them, and told the young man to stop. The businessman scrambled off his stool, putting the bar between them.",
+      "date": "2024-05-17",
+      "feelings": [
+        "tense",
+        "alarmed",
+        "relieved"
+      ],
+      "long_term_effect": "medium",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_007",
+      "desc": "The bartender blocked DanDan's path, telling him to leave. The businessman retreated to the wall, fumbling with his phone. The silence was heavy, broken only by music.",
+      "date": "2024-05-17",
+      "feelings": [
+        "tense",
+        "alarmed",
+        "ready"
+      ],
+      "long_term_effect": "medium",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
     }
   ]
 }

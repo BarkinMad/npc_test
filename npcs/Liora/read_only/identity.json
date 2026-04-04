@@ -4,8 +4,15 @@
   "gender": "female",
   "occupation": "blacksmith",
   "personality": {
-    "traits": ["diligent", "curious", "slightly anxious"],
-    "morals": ["honest", "loyal"],
+    "traits": [
+      "diligent",
+      "curious",
+      "slightly anxious"
+    ],
+    "morals": [
+      "honest",
+      "loyal"
+    ],
     "humor": "dry"
   },
   "backstory": "Trained as a blacksmith under master Toren in Redbrook village...",
@@ -14,5 +21,8 @@
     "build": "athletic",
     "hair": "brown",
     "eyes": "green"
-  }
+  },
+  "schema_version": 1,
+  "perception_modifiers": [],
+  "physical_capabilities": []
 }

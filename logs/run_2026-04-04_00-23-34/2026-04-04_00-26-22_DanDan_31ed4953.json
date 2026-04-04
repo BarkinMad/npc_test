@@ -1,0 +1,84 @@
+{
+  "tick_id": "31ed4953-8a10-4a12-a150-00af3a4a1bb4",
+  "timestamp": "2026-04-04T00:26:22.175635",
+  "npc": "DanDan",
+  "situation": "auto_tick_3",
+  "sensory_input": {
+    "situation_name": "auto_tick_3",
+    "sight": "The businessman finally notices you standing there. He blinks slowly, his red-rimmed eyes focusing on your face with confusion. His hand moves instinctively to cover his phone. The bartender takes two steps closer along the bar, now standing directly across from you, watching with crossed arms. From your peripheral vision, you can see the woman in the booth hasn't moved, but her eyes are locked on this interaction.",
+    "hearing": "The businessman clears his throat roughly. 'Can I... help you?' he asks, voice gravelly and tired. The bartender's shoes make a soft scuffing sound on the floor as he shifts his weight. The jazz continues playing the same melancholy tune.",
+    "feel": "The tension in your shoulders has spread to your jaw. Your fingers twitch once more before you consciously still them. The floorboards creak faintly under your shifting weight.",
+    "smell": "The businessman's whiskey is stronger now that you're closer - oak and peat. Underneath that, the stale scent of his sweat and cheap cologne.",
+    "taste": "The faint metallic taste of anticipation in your mouth."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bar_confrontation_01",
+      "desc": "The businessman finally noticed me standing there. His eyes were red-rimmed and confused. He instinctively covered his phone. He asked if he could help me in a tired, gravelly voice.",
+      "date": "2023-10-26T23:49:00Z",
+      "feelings": [
+        "manipulative",
+        "on_edge",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_audience_01",
+      "desc": "The bartender is now standing directly across from me, arms crossed, watching intently. The woman in the booth hasn't moved, but her eyes are locked on this interaction. I have an audience.",
+      "date": "2023-10-26T23:49:00Z",
+      "feelings": [
+        "paranoid",
+        "excited",
+        "performative"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The businessman is tired, distracted, and probably a little drunk. He's vulnerable.",
+    "The bartender and the woman are now invested spectators. This raises the stakes and makes the game more interesting.",
+    "His instinct to cover the phone means there's something on it he doesn't want seen. That's a pressure point.",
+    "The tension in the air is perfect. It's time to make a move."
+  ],
+  "internal_monologue": "Perfect. He's scared. They're all watching. Now, do I lean in and whisper something sinister? Or do I just smile and walk away, leaving him to wonder all night? The second option is more delicious. Let him marinate in his own paranoia. But maybe... maybe I should take the phone first. A little souvenir.",
+  "body_actions": {
+    "head": "tilts slightly to the side, as if studying a curious specimen",
+    "neck": "leans forward, bringing face closer to the businessman",
+    "eyes": "locked intensely on the businessman's face, a predatory focus",
+    "mouth": "slowly spreads into a wide, unsettling grin that doesn't reach the eyes",
+    "torso": "hunched slightly forward, coiled and ready",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "slowly, deliberately reaches toward the businessman's phone",
+    "hand2": "fingers curl, hovering just above the phone",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"31ed4953-8a10-4a12-a150-00af3a4a1bb4\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bar_confrontation_01\",\n      \"desc\": \"The businessman finally noticed me standing there. His eyes were red-rimmed and confused. He instinctively covered his phone. He asked if he could help me in a tired, gravelly voice.\",\n      \"date\": \"2023-10-26T23:49:00Z\",\n      \"feelings\": [\"manipulative\", \"on_edge\", \"intrigued\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_bar_audience_01\",\n      \"desc\": \"The bartender is now standing directly across from me, arms crossed, watching intently. The woman in the booth hasn't moved, but her eyes are locked on this interaction. I have an audience.\",\n      \"date\": \"2023-10-26T23:49:00Z\",\n      \"feelings\": [\"paranoid\", \"excited\", \"performative\"],\n      \"long_term_effect\": 0.3\n    }\n  ],\n  \"opinions_formed\": [\n    \"The businessman is tired, distracted, and probably a little drunk. He's vulnerable.\",\n    \"The bartender and the woman are now invested spectators. This raises the stakes and makes the game more interesting.\",\n    \"His instinct to cover the phone means there's something on it he doesn't want seen. That's a pressure point.\",\n    \"The tension in the air is perfect. It's time to make a move.\"\n  ],\n  \"internal_monologue\": \"Perfect. He's scared. They're all watching. Now, do I lean in and whisper something sinister? Or do I just smile and walk away, leaving him to wonder all night? The second option is more delicious. Let him marinate in his own paranoia. But maybe... maybe I should take the phone first. A little souvenir.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"31ed4953-8a10-4a12-a150-00af3a4a1bb4\",\n    \"timestamp\": \"2026-04-04T00:26:22.175635\",\n    \"body\": {\n        \"head\": \"tilts slightly to the side, as if studying a curious specimen\",\n        \"neck\": \"leans forward, bringing face closer to the businessman\",\n        \"eyes\": \"locked intensely on the businessman's face, a predatory focus\",\n        \"mouth\": \"slowly spreads into a wide, unsettling grin that doesn't reach the eyes\",\n        \"torso\": \"hunched slightly forward, coiled and ready\",\n        \"arm1\": \"idle\",\n        \"hand1\": \"idle\",\n        \"arm2\": \"slowly, deliberately reaches toward the businessman's phone\",\n        \"hand2\": \"fingers curl, hovering just above the phone\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

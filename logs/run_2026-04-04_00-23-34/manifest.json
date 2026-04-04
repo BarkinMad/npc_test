@@ -1,0 +1,15 @@
+{
+  "world_state": "bar_late_night",
+  "num_ticks": 5,
+  "npcs": [
+    {
+      "name": "DanDan",
+      "starting_situation": "the_mark_01"
+    },
+    {
+      "name": "Liora",
+      "starting_situation": "liora_bar_01"
+    }
+  ],
+  "start_time": "2026-04-04T00:23:34.120486"
+}

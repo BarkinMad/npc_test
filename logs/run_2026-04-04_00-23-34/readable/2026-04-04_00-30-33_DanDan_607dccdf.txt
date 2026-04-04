@@ -1,0 +1,45 @@
+============================================================
+  TICK: 607dccdf   |   NPC: DanDan   |   2026-04-04T00:30:33.274605
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender doesn't move away. He plants his feet, crossing his arms over his chest—a solid, immovable barrier. His expression is stone. The businessman has backed several steps away, now near the wall by the restrooms, clutching his phone tightly to his chest, watching you with wide, fearful eyes. The woman in the booth is fully standing now, one hand braced on the table, her body angled toward the door.
+  HEARING    The bartender's voice is calm and utterly flat. "Or you leave. My bar, my rules." The low jazz continues, a dissonant soundtrack. The businessman's breathing is audible—short, panicked pants. The woman in the booth lets out a slow, controlled exhale.
+  FEEL       The bartender's unwavering stare feels like a physical pressure. The air between you is thick and hot. The earlier playful energy is gone, replaced by a hard, static standoff. Your own muscles are coiled, humming with potential energy.
+  SMELL      The soap and coffee scent from the bartender is strong, mixed with the sour note of the businessman's fear-sweat from across the room.
+  TASTE      Dry cotton and a faint, returning metallic edge.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_standoff_01
+  Memory   : The bartender stood his ground, arms crossed, and gave an ultimatum: apologize or leave. His voice was flat and his stare felt like a physical pressure. The businessman was backed against a wall, breathing heavily and clutching his phone in fear. The woman in the booth was fully standing, ready to move.
+  Date     : 2023-10-26T23:51:00Z
+  Feelings : ['cornered', 'frustrated', 'calculating']
+  Effect   : 0.6
+
+  ID       : mem_bar_senses_01
+  Memory   : The air felt thick and hot with tension. I could smell the bartender's soap and coffee scent mixed with the sour fear-sweat from the businessman across the room. My mouth tasted like dry cotton and metal.
+  Date     : 2023-10-26T23:51:00Z
+  Feelings : ['paranoid', 'on_edge', 'hyperaware']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is not bluffing. He's a real obstacle and he's not scared of me.
+  2. The businessman is completely terrified now. He's a non-factor.
+  3. The woman is a potential wildcard. She's not running, she's observing.
+  4. The power dynamic has shifted. I'm not in control of the room anymore.
+
+[ INTERNAL MONOLOGUE ]
+  "He's not moving. Stone face, stone voice. 'My bar, my rules.' This isn't a game to him. The mark is useless, just a scared rabbit. But her... she's still watching. Not running. Interesting. The air is so thick it's hard to think. Do I push him? See if he cracks? Or do I fold? Apologize? The word tastes like ash. But walking away feels like losing. What's the better play here?"
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly to one side, a predator assessing a new obstacle.
+  NECK       Tense, cords standing out.
+  EYES       Widened slightly, flicking rapidly between the bartender's face and the woman in the booth.
+  MOUTH      A slow, unsettling smirk begins to form, not reaching his eyes.
+  TORSO      Leans forward slightly, a subtle, challenging posture.
+  ARM1       Hangs loosely at his side, fingers twitching.
+  HAND1      Clenches and unclenches slowly.
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

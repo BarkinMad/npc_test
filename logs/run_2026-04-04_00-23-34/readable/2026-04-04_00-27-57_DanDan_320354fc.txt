@@ -1,0 +1,47 @@
+============================================================
+  TICK: 320354fc   |   NPC: DanDan   |   2026-04-04T00:27:57.169417
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The businessman's eyes widen in alarm, his hand slapping down over his phone just before your fingers can touch it. His other hand comes up defensively, palm out. The bartender takes a final, decisive step forward, his shadow falling over you. His voice is low and firm. The woman in the booth is now half-standing, one hand on the table, her gaze fixed on you.
+  HEARING    "Hey. That's enough." The bartender's voice is flat and authoritative, cutting through the jazz. The businessman lets out a sharp, shaky breath. The stool legs scrape loudly on the floor as he pushes back from the bar.
+  FEEL       The bartender's presence is close now, a solid wall of heat and intention just to your side. The air feels charged and still. Your own grin feels stiff on your face.
+  SMELL      The sharp, clean scent of the bartender's soap and the faint aroma of coffee from behind the bar, overriding the whiskey smell for a moment.
+  TASTE      The metallic taste is gone, replaced by a dry, cottony feeling in your mouth.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_confrontation_02
+  Memory   : Bartender stepped in and said 'That's enough.' His voice was firm and authoritative. The businessman recoiled, pushing his stool back with a loud scrape. The woman in the booth is half-standing, watching intently.
+  Date     : 2023-10-26T23:50:00Z
+  Feelings : ['cornered', 'frustrated', 'amused']
+  Effect   : 0.5
+
+  ID       : mem_bar_physical_01
+  Memory   : The bartender is very close now, a solid presence radiating heat. My own grin felt forced and stiff. The air felt charged and still.
+  Date     : 2023-10-26T23:50:00Z
+  Feelings : ['paranoid', 'on_edge', 'calculating']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is protective of his patrons and won't hesitate to intervene. He's not someone to be easily intimidated.
+  2. The businessman is scared and jumpy, an easy target but now under the bartender's protection.
+  3. The woman in the booth is invested in the drama, a potential new subject or witness for later.
+  4. The dynamic shifted. I'm no longer the sole predator here; there's a new power in the room.
+
+[ INTERNAL MONOLOGUE ]
+  "He stepped in. Of course he did. The white knight bartender. The suit is terrified, perfect. But now there's a line drawn... I'm being watched by two people now, not just one. The air's so thick you could choke on it. My face hurts from holding this stupid grin. Do I push it? See what happens when you cross the line? Or do I back off, play the misunderstood weirdo, and let the tension simmer? The woman's watching... she's interested. Maybe I can use that later. The suit's phone is still right there... so close. But the big man says 'enough.' What happens if I say 'or what'?"
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slowly to one side, a predatory, curious gesture, never breaking eye contact with the bartender.
+  NECK       Tense, cords of muscle standing out slightly.
+  EYES       Wide, unblinking, intensely focused on the bartender's face, a flicker of manic amusement dancing in them.
+  MOUTH      The manic grin softens into a strange, placid smile. Say: 'Or what?' in a low, conversational tone, dripping with false curiosity.
+  TORSO      Leans back slightly from the bar, a posture of relaxed defiance, but ready to move.
+  ARM1       Slowly retracts from the phone, fingers curling into a loose fist.
+  HAND1      Hovers near his own chest, palm open.
+  ARM2       Hangs loosely at his side.
+  HAND2      Fingers twitch slightly, restlessly.
+  idle       : leg1, foot1, leg2, foot2
+
+============================================================

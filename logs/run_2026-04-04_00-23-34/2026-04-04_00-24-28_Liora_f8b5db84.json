@@ -1,0 +1,81 @@
+{
+  "tick_id": "f8b5db84-903c-48be-bbc6-0083af658209",
+  "timestamp": "2026-04-04T00:24:28.836234",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The young man has moved from the door toward the bar, closing the distance to the businessman. He's standing a few stools away, still angled toward the man. The businessman hasn't looked up. The bartender has stopped drying his glass and is now watching the young man with a mild, appraising expression. The young man's posture is casual, but his eyes keep flicking to the man's wrist and phone.",
+    "hearing": "Low jazz. The young man's soft footsteps on the floor. The businessman's sigh. A faint clink as the bartender sets his glass down on the bar top.",
+    "feel": "The vinyl booth is warm where you've been sitting. Your fingers are slightly cool from holding your drink. A low alertness running through you.",
+    "smell": "Whiskey, wood polish, the faint scent of old beer from the table.",
+    "taste": "The lingering taste of your drink, slightly bitter."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_003",
+      "desc": "The young man moved closer to the businessman, standing a few stools away and repeatedly glancing at his wrist and phone. The bartender stopped cleaning to watch him.",
+      "date": "2024-05-17",
+      "feelings": [
+        "anxious",
+        "suspicious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_004",
+      "desc": "The businessman remained unaware, sighing and not looking up. The atmosphere felt tense with low jazz and subtle movements.",
+      "date": "2024-05-17",
+      "feelings": [
+        "concerned",
+        "alert"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man seems to be targeting the businessman, possibly for theft or confrontation.",
+    "The bartender is observant but not intervening, which might mean he's waiting to see how it unfolds.",
+    "This situation feels dangerous and I should stay cautious without drawing attention."
+  ],
+  "internal_monologue": "Something's off here. That young man is too focused on the businessman's belongings. I should keep an eye on them but not get involved unless it turns violent. My hammer isn't here, but I can handle myself if needed. Stay calm, Liora.",
+  "body_actions": {
+    "head": "tilted slightly to the side, observing the scene at the bar",
+    "neck": "tense but held still",
+    "eyes": "fixed on the young man and businessman at the bar, darting between their hands and faces",
+    "mouth": "tightly closed, lips pressed into a thin line",
+    "torso": "leaning forward slightly from the waist, a low, alert posture",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "resting on the table, fingers curled loosely around the cool glass",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"f8b5db84-903c-48be-bbc6-0083af658209\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_003\",\n      \"desc\": \"The young man moved closer to the businessman, standing a few stools away and repeatedly glancing at his wrist and phone. The bartender stopped cleaning to watch him.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"anxious\", \"suspicious\"],\n      \"long_term_effect\": \"low\"\n    },\n    {\n      \"id\": \"mem_004\",\n      \"desc\": \"The businessman remained unaware, sighing and not looking up. The atmosphere felt tense with low jazz and subtle movements.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"concerned\", \"alert\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man seems to be targeting the businessman, possibly for theft or confrontation.\",\n    \"The bartender is observant but not intervening, which might mean he's waiting to see how it unfolds.\",\n    \"This situation feels dangerous and I should stay cautious without drawing attention.\"\n  ],\n  \"internal_monologue\": \"Something's off here. That young man is too focused on the businessman's belongings. I should keep an eye on them but not get involved unless it turns violent. My hammer isn't here, but I can handle myself if needed. Stay calm, Liora.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"f8b5db84-903c-48be-bbc6-0083af658209\", \"timestamp\": \"2026-04-04T00:24:28.836234\", \"body\": {\"head\": \"tilted slightly to the side, observing the scene at the bar\", \"neck\": \"tense but held still\", \"eyes\": \"fixed on the young man and businessman at the bar, darting between their hands and faces\", \"mouth\": \"tightly closed, lips pressed into a thin line\", \"torso\": \"leaning forward slightly from the waist, a low, alert posture\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"resting on the table, fingers curled loosely around the cool glass\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

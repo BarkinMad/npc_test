@@ -1,0 +1,66 @@
+{
+  "tick_id": "f8b5db84-903c-48be-bbc6-0083af658209",
+  "timestamp": "2026-04-04T00:24:28.836234",
+  "npc": "DanDan",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "You've moved from the entrance toward the bar. The businessman is still staring into space, but the bartender is now looking directly at you from the far end. The man's watch and phone are clearly visible from this angle. A young woman in a booth at the back of the bar has shifted her position; you can see her now, and she seems to be watching you.",
+    "hearing": "The low jazz continues. The businessman lets out a long, shaky sigh. The bartender's towel makes a soft squeaking sound against a glass. The woman in the booth hasn't made a sound.",
+    "feel": "The floorboards are slightly uneven under your feet. The air is still cool. A slight tension in your shoulders from being watched.",
+    "smell": "Whiskey, wood polish, and now the faint scent of the bartender's cleaning solution.",
+    "taste": "Nothing yet."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bar_movement_01",
+      "desc": "Moved closer to the bar. Bartender is now staring directly at me. Businessman's watch and phone are clearly visible from this angle. A young woman in a booth at the back is now visible and seems to be watching me.",
+      "date": "2023-10-26T23:47:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued",
+        "on_edge"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "Bartender is suspicious or protective, maybe knows my type. The woman watching is either curious or a potential mark\u2014or a threat.",
+    "Businessman is still a prime target, distracted and vulnerable. His watch looks even more expensive up close.",
+    "The atmosphere has shifted; I'm being observed from multiple angles. This makes things more interesting but also riskier."
+  ],
+  "internal_monologue": "Eyes on me. Bartender's got a problem. Woman in the back... what's her deal? She's too still. The mark's right there, ripe for the taking. But now I've got an audience. Maybe I can use that. Turn it into a show. See who flinches first. The tension's delicious. Let's see how far this goes.",
+  "body_actions": {
+    "head": "tilts slightly, a slow, predatory motion as he assesses the room",
+    "neck": "tense, cords standing out slightly",
+    "eyes": "dart between the bartender, the woman in the booth, and the businessman's watch, then lock onto the businessman's face with intense focus",
+    "mouth": "a slow, unsettling smirk spreads, but he says nothing",
+    "torso": "leans forward slightly, weight on the balls of his feet, ready to move",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "fingers twitch slightly at his side, as if itching to reach out",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"f8b5db84-903c-48be-bbc6-0083af658209\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bar_movement_01\",\n      \"desc\": \"Moved closer to the bar. Bartender is now staring directly at me. Businessman's watch and phone are clearly visible from this angle. A young woman in a booth at the back is now visible and seems to be watching me.\",\n      \"date\": \"2023-10-26T23:47:00Z\",\n      \"feelings\": [\"paranoid\", \"intrigued\", \"on_edge\"],\n      \"long_term_effect\": 0.2\n    }\n  ],\n  \"opinions_formed\": [\n    \"Bartender is suspicious or protective, maybe knows my type. The woman watching is either curious or a potential mark\u2014or a threat.\",\n    \"Businessman is still a prime target, distracted and vulnerable. His watch looks even more expensive up close.\",\n    \"The atmosphere has shifted; I'm being observed from multiple angles. This makes things more interesting but also riskier.\"\n  ],\n  \"internal_monologue\": \"Eyes on me. Bartender's got a problem. Woman in the back... what's her deal? She's too still. The mark's right there, ripe for the taking. But now I've got an audience. Maybe I can use that. Turn it into a show. See who flinches first. The tension's delicious. Let's see how far this goes.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"f8b5db84-903c-48be-bbc6-0083af658209\", \"timestamp\": \"2026-04-04T00:24:28.836234\", \"body\": {\"head\": \"tilts slightly, a slow, predatory motion as he assesses the room\", \"neck\": \"tense, cords standing out slightly\", \"eyes\": \"dart between the bartender, the woman in the booth, and the businessman's watch, then lock onto the businessman's face with intense focus\", \"mouth\": \"a slow, unsettling smirk spreads, but he says nothing\", \"torso\": \"leans forward slightly, weight on the balls of his feet, ready to move\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"idle\", \"hand2\": \"fingers twitch slightly at his side, as if itching to reach out\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

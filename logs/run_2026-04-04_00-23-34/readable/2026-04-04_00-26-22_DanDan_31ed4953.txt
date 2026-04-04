@@ -1,0 +1,45 @@
+============================================================
+  TICK: 31ed4953   |   NPC: DanDan   |   2026-04-04T00:26:22.175635
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The businessman finally notices you standing there. He blinks slowly, his red-rimmed eyes focusing on your face with confusion. His hand moves instinctively to cover his phone. The bartender takes two steps closer along the bar, now standing directly across from you, watching with crossed arms. From your peripheral vision, you can see the woman in the booth hasn't moved, but her eyes are locked on this interaction.
+  HEARING    The businessman clears his throat roughly. 'Can I... help you?' he asks, voice gravelly and tired. The bartender's shoes make a soft scuffing sound on the floor as he shifts his weight. The jazz continues playing the same melancholy tune.
+  FEEL       The tension in your shoulders has spread to your jaw. Your fingers twitch once more before you consciously still them. The floorboards creak faintly under your shifting weight.
+  SMELL      The businessman's whiskey is stronger now that you're closer - oak and peat. Underneath that, the stale scent of his sweat and cheap cologne.
+  TASTE      The faint metallic taste of anticipation in your mouth.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_confrontation_01
+  Memory   : The businessman finally noticed me standing there. His eyes were red-rimmed and confused. He instinctively covered his phone. He asked if he could help me in a tired, gravelly voice.
+  Date     : 2023-10-26T23:49:00Z
+  Feelings : ['manipulative', 'on_edge', 'intrigued']
+  Effect   : 0.4
+
+  ID       : mem_bar_audience_01
+  Memory   : The bartender is now standing directly across from me, arms crossed, watching intently. The woman in the booth hasn't moved, but her eyes are locked on this interaction. I have an audience.
+  Date     : 2023-10-26T23:49:00Z
+  Feelings : ['paranoid', 'excited', 'performative']
+  Effect   : 0.3
+
+[ OPINIONS FORMED ]
+  1. The businessman is tired, distracted, and probably a little drunk. He's vulnerable.
+  2. The bartender and the woman are now invested spectators. This raises the stakes and makes the game more interesting.
+  3. His instinct to cover the phone means there's something on it he doesn't want seen. That's a pressure point.
+  4. The tension in the air is perfect. It's time to make a move.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. He's scared. They're all watching. Now, do I lean in and whisper something sinister? Or do I just smile and walk away, leaving him to wonder all night? The second option is more delicious. Let him marinate in his own paranoia. But maybe... maybe I should take the phone first. A little souvenir."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, as if studying a curious specimen
+  NECK       leans forward, bringing face closer to the businessman
+  EYES       locked intensely on the businessman's face, a predatory focus
+  MOUTH      slowly spreads into a wide, unsettling grin that doesn't reach the eyes
+  TORSO      hunched slightly forward, coiled and ready
+  ARM2       slowly, deliberately reaches toward the businessman's phone
+  HAND2      fingers curl, hovering just above the phone
+  idle       : arm1, hand1, leg1, foot1, leg2, foot2
+
+============================================================

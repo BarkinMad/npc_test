@@ -1,0 +1,67 @@
+{
+  "tick_id": "607dccdf-984b-4594-a301-78c85e01ce79",
+  "timestamp": "2026-04-04T00:30:33.274605",
+  "npc": "Liora",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The bartender doesn't back down. He crosses his arms, his posture transforming from server to bouncer\u2014broad, solid, blocking the young man's path to the businessman. The young man (DanDan) holds his ground, his tilted-head pose looking more like a challenge than curiosity now. The businessman has retreated to the shadowed wall near the hallway, looking like he wants to disappear into it. He's fumbling with his phone.",
+    "hearing": "The bartender's reply is chillingly calm. \"Or you leave. My bar, my rules.\" A tense silence follows, broken only by the jazz and the shaky rustle of the businessman's clothes as he shifts. You hear the soft creak of your own hand tightening under the table.",
+    "feel": "The cold in your leg is sharp. Your whole body is tense, a live wire. You're balanced on the balls of your feet, ready to move. The vinyl booth squeaks faintly with your slightest shift.",
+    "smell": "The stale beer and old wood smells are suddenly very pronounced, as if the tension has sharpened all your senses.",
+    "taste": "Pure, cold adrenaline, washing away the last trace of the drink."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_007",
+      "desc": "The bartender blocked DanDan's path, telling him to leave. The businessman retreated to the wall, fumbling with his phone. The silence was heavy, broken only by music.",
+      "date": "2024-05-17",
+      "feelings": [
+        "tense",
+        "alarmed",
+        "ready"
+      ],
+      "long_term_effect": "medium",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is serious and won't back down.",
+    "DanDan is stubborn and looking for a fight.",
+    "The businessman is terrified and trying to hide.",
+    "This situation is about to get physical."
+  ],
+  "internal_monologue": "He's really not backing down. The bartender's stance is solid\u2014he's used to this. DanDan's just standing there... challenging him. This is bad. The poor man by the wall is shaking. I can't just sit here. If this turns into a fight, someone's going to get hurt. My leg's cold, but the rest of me is burning up. I need to do something. Maybe if I stand up, it'll break the tension. Or maybe I'll just get in the middle of it. Think, Liora. What would Master Toren do? He'd never stand by while a bully pushed someone around. Right. Okay. On three.",
+  "body_actions": {
+    "head": "looks from the bartender to DanDan, assessing the distance and their stances",
+    "neck": "tense, corded muscles visible",
+    "eyes": "wide, focused intently on the confrontation",
+    "mouth": "set in a firm, thin line",
+    "torso": "leans forward, beginning to rise from the booth seat",
+    "arm1": "reaches out, bracing on the table for support as she stands",
+    "hand1": "flat on the tabletop, pressing down",
+    "arm2": "bent at the elbow, held slightly away from her body",
+    "hand2": "clenched into a tight fist",
+    "leg1": "pushes against the floor, bearing her weight as she stands up",
+    "foot1": "planted firmly on the ground",
+    "leg2": "follows, lifting from under the table, the cold ache sharpening",
+    "foot2": "places weight on it, testing its stability"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"607dccdf-984b-4594-a301-78c85e01ce79\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_007\",\n      \"desc\": \"The bartender blocked DanDan's path, telling him to leave. The businessman retreated to the wall, fumbling with his phone. The silence was heavy, broken only by music.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"tense\", \"alarmed\", \"ready\"],\n      \"long_term_effect\": \"medium\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is serious and won't back down.\",\n    \"DanDan is stubborn and looking for a fight.\",\n    \"The businessman is terrified and trying to hide.\",\n    \"This situation is about to get physical.\"\n  ],\n  \"internal_monologue\": \"He's really not backing down. The bartender's stance is solid\u2014he's used to this. DanDan's just standing there... challenging him. This is bad. The poor man by the wall is shaking. I can't just sit here. If this turns into a fight, someone's going to get hurt. My leg's cold, but the rest of me is burning up. I need to do something. Maybe if I stand up, it'll break the tension. Or maybe I'll just get in the middle of it. Think, Liora. What would Master Toren do? He'd never stand by while a bully pushed someone around. Right. Okay. On three.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"607dccdf-984b-4594-a301-78c85e01ce79\", \"timestamp\": \"2026-04-04T00:30:33.274605\", \"body\": {\"head\": \"looks from the bartender to DanDan, assessing the distance and their stances\", \"neck\": \"tense, corded muscles visible\", \"eyes\": \"wide, focused intently on the confrontation\", \"mouth\": \"set in a firm, thin line\", \"torso\": \"leans forward, beginning to rise from the booth seat\", \"arm1\": \"reaches out, bracing on the table for support as she stands\", \"hand1\": \"flat on the tabletop, pressing down\", \"arm2\": \"bent at the elbow, held slightly away from her body\", \"hand2\": \"clenched into a tight fist\", \"leg1\": \"pushes against the floor, bearing her weight as she stands up\", \"foot1\": \"planted firmly on the ground\", \"leg2\": \"follows, lifting from under the table, the cold ache sharpening\", \"foot2\": \"places weight on it, testing its stability\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

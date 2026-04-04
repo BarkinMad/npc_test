@@ -1,0 +1,81 @@
+{
+  "tick_id": "7174678e-65cf-49e5-a445-e505a74f7932",
+  "timestamp": "2026-04-04T00:23:34.122210",
+  "npc": "Liora",
+  "situation": "liora_bar_01",
+  "sensory_input": {
+    "situation_name": "liora_bar_01",
+    "sight": "You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room \u2014 the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in \u2014 dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He's not looking at the bartender. He's looking at the businessman. Something about the way he's standing doesn't sit right.",
+    "hearing": "Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.",
+    "feel": "The booth seat under you, slightly worn vinyl. Tired from a long day. Drink cool in your hand.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Your drink."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_001",
+      "desc": "Young man entered the bar, looking intently at the heavyset businessman. His posture seemed tense and focused.",
+      "date": "2024-05-17",
+      "feelings": [
+        "alert",
+        "uneasy"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_002",
+      "desc": "Businessman at the bar appeared lost in thought, nursing a whiskey and unaware of the newcomer's attention.",
+      "date": "2024-05-17",
+      "feelings": [
+        "observant",
+        "concerned"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's entrance feels deliberate, not like a regular patron. His focus on the businessman raises suspicion.",
+    "The businessman seems vulnerable, distracted, and possibly an easy target.",
+    "This situation might escalate; staying alert is wise."
+  ],
+  "internal_monologue": "Just wanted to unwind after a long day at the forge, but now this... That young man doesn't look right. Why is he staring like that? Master Toren always said to trust my instincts when something feels off. Maybe I should keep an eye on them. Hope it's nothing, but my gut says otherwise.",
+  "body_actions": {
+    "head": "tilts slightly, watching the young man's movements from across the room",
+    "neck": "tensed, turning head slowly to follow the young man",
+    "eyes": "narrowed, focused intently on the interaction between the young man and the businessman",
+    "mouth": "pressed into a thin, concerned line",
+    "torso": "leans forward slightly in the booth, shoulders squared",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "resting on the table near her drink, fingers lightly curled",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"7174678e-65cf-49e5-a445-e505a74f7932\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_001\",\n      \"desc\": \"Young man entered the bar, looking intently at the heavyset businessman. His posture seemed tense and focused.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"alert\", \"uneasy\"],\n      \"long_term_effect\": \"low\"\n    },\n    {\n      \"id\": \"mem_002\",\n      \"desc\": \"Businessman at the bar appeared lost in thought, nursing a whiskey and unaware of the newcomer's attention.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"observant\", \"concerned\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man's entrance feels deliberate, not like a regular patron. His focus on the businessman raises suspicion.\",\n    \"The businessman seems vulnerable, distracted, and possibly an easy target.\",\n    \"This situation might escalate; staying alert is wise.\"\n  ],\n  \"internal_monologue\": \"Just wanted to unwind after a long day at the forge, but now this... That young man doesn't look right. Why is he staring like that? Master Toren always said to trust my instincts when something feels off. Maybe I should keep an eye on them. Hope it's nothing, but my gut says otherwise.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"7174678e-65cf-49e5-a445-e505a74f7932\", \"timestamp\": \"2026-04-04T00:23:34.122210\", \"body\": {\"head\": \"tilts slightly, watching the young man's movements from across the room\", \"neck\": \"tensed, turning head slowly to follow the young man\", \"eyes\": \"narrowed, focused intently on the interaction between the young man and the businessman\", \"mouth\": \"pressed into a thin, concerned line\", \"torso\": \"leans forward slightly in the booth, shoulders squared\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"idle\", \"hand2\": \"resting on the table near her drink, fingers lightly curled\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

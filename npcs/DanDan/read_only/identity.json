@@ -14,5 +14,8 @@
   "backstory": "DanDan grew up in a chaotic household in the city. He was never disciplined, and learned to manipulate and scare others to get what he wanted. Fascinated by urban legends, true crime, and human psychology, he constantly tests boundaries to see how far he can push people. In his late teens, he began experimenting with dangerous pranks and psychological games on strangers. He has no qualms about bending laws or morals if it benefits him or entertains him. He views most social norms as suggestions, not rules. Despite this, he can be oddly charming when needed, often luring people into his schemes.",
   "physical_description": "Average height, slightly underweight, with dark messy hair and piercing brown eyes that never seem to stop scanning the environment. He often wears worn hoodies and ripped jeans, giving him a rough, streetwise look. His expression is usually unreadable, but occasionally flashes a manic grin.",
   "memory_strength": 1.0,
-  "emotional_resilience": 0.6
+  "emotional_resilience": 0.6,
+  "schema_version": 1,
+  "perception_modifiers": [],
+  "physical_capabilities": []
 }

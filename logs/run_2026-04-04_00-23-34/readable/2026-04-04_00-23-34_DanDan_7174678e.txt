@@ -1,0 +1,38 @@
+============================================================
+  TICK: 7174678e   |   NPC: DanDan   |   2026-04-04T00:23:34.122210
+  SCENE: The Mark 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_entrance_01
+  Memory   : Entered a quiet, dimly lit bar late at night. Bartender is distant, cleaning glasses. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, nursing a whiskey. He has an expensive watch and his phone is face-down on the bar.
+  Date     : 2023-10-26T23:45:00Z
+  Feelings : ['curious', 'calculating', 'amused']
+  Effect   : 0.3
+
+[ OPINIONS FORMED ]
+  1. The man at the bar is a perfect mark—tired, distracted, and looks like he has money.
+  2. The bartender isn't paying attention, which creates an opportunity.
+  3. The environment is controlled and isolated, ideal for a little game.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. Just one guy, drowning his sorrows. Expensive watch, nice suit... probably had a bad day at the office. He's not even looking at his phone. He's checked out. The bartender doesn't care. This is almost too easy. Let's see how far I can push this. Should I sit next to him? Start a conversation? Or just... observe for now. The watch is nice. Really nice. I wonder how he'd react if it just... disappeared. Or maybe something more fun. A story. A little psychological nudge. See if I can get a rise out of him. His posture says 'defeated.' That's a good starting point. Defeated people are either too cautious or too careless. Which one are you, Mr. Fancy Watch?"
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, observing the man from across the room
+  NECK       tense, holding the tilted position
+  EYES       narrowed, scanning the man's suit, watch, and phone with predatory focus
+  MOUTH      set in a faint, knowing smirk
+  TORSO      leans casually against the doorframe
+  ARM1       crossed over chest
+  HAND1      taps a slow, irregular rhythm against own bicep
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

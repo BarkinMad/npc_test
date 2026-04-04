@@ -1,0 +1,66 @@
+{
+  "tick_id": "320354fc-e466-4b5a-bc8a-a2fb4acc351d",
+  "timestamp": "2026-04-04T00:27:57.169417",
+  "npc": "Liora",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The young man's hand moves toward the phone. The businessman reacts with a jerky, protective movement, covering it. The bartender steps fully into the space between them, his body angled toward the young man, a clear physical intervention. The young man's eerie grin remains, but his eyes flick to the bartender. The businessman is scrambling off his stool, putting the bar between himself and the young man.",
+    "hearing": "The bartender's firm command: \"Hey. That's enough.\" A heavy, relieved exhale from the businessman. The loud, sudden scrape of wood on wood as the stool is pushed back. Your own heartbeat is loud in your ears.",
+    "feel": "The vinyl of the booth creaks under your shifted weight. Your hand is still clamped under the table edge, a dull ache starting in your knuckles. The cold spot on your thigh has spread.",
+    "smell": "The scents of the bar are unchanged but feel secondary to the visual tension.",
+    "taste": "The lingering bitterness of your drink, now mixed with a coppery tang of adrenaline."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_006",
+      "desc": "The young man reached for the businessman's phone. The businessman jerked and covered it protectively. The bartender physically intervened, stepping between them, and told the young man to stop. The businessman scrambled off his stool, putting the bar between them.",
+      "date": "2024-05-17",
+      "feelings": [
+        "tense",
+        "alarmed",
+        "relieved"
+      ],
+      "long_term_effect": "medium",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man is definitely a threat; he was trying to take the phone.",
+    "The bartender is in control of the situation and willing to protect his customers.",
+    "The businessman is scared but now out of immediate reach."
+  ],
+  "internal_monologue": "He actually went for it. My hand hurts from gripping the table. The bartender handled that well, but the young man doesn't look deterred, just... recalculating. This isn't over. I should stay low, keep watching. My drink's gone warm and bitter.",
+  "body_actions": {
+    "head": "Turns slightly, eyes locked on the confrontation at the bar.",
+    "neck": "Tense, muscles taut.",
+    "eyes": "Wide, darting between the young man, the bartender, and the businessman.",
+    "mouth": "Lips pressed into a thin line, breath held.",
+    "torso": "Leaning forward slightly, braced against the table edge.",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "Clamped under the table edge, knuckles white.",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"320354fc-e466-4b5a-bc8a-a2fb4acc351d\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_006\",\n      \"desc\": \"The young man reached for the businessman's phone. The businessman jerked and covered it protectively. The bartender physically intervened, stepping between them, and told the young man to stop. The businessman scrambled off his stool, putting the bar between them.\",\n      \"date\": \"2024-05-17\",\n      \"feelings\": [\"tense\", \"alarmed\", \"relieved\"],\n      \"long_term_effect\": \"medium\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man is definitely a threat; he was trying to take the phone.\",\n    \"The bartender is in control of the situation and willing to protect his customers.\",\n    \"The businessman is scared but now out of immediate reach.\"\n  ],\n  \"internal_monologue\": \"He actually went for it. My hand hurts from gripping the table. The bartender handled that well, but the young man doesn't look deterred, just... recalculating. This isn't over. I should stay low, keep watching. My drink's gone warm and bitter.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"320354fc-e466-4b5a-bc8a-a2fb4acc351d\", \"timestamp\": \"2026-04-04T00:27:57.169417\", \"body\": {\"head\": \"Turns slightly, eyes locked on the confrontation at the bar.\", \"neck\": \"Tense, muscles taut.\", \"eyes\": \"Wide, darting between the young man, the bartender, and the businessman.\", \"mouth\": \"Lips pressed into a thin line, breath held.\", \"torso\": \"Leaning forward slightly, braced against the table edge.\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"idle\", \"hand2\": \"Clamped under the table edge, knuckles white.\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

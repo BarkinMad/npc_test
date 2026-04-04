@@ -1,0 +1,38 @@
+============================================================
+  TICK: 31ed4953   |   NPC: Liora   |   2026-04-04T00:26:22.175635
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The businessman has finally noticed the young man. He looks up with a tired, confused expression, his body language defensive as he covers his phone. The young man hasn't moved from his predatory stance. The bartender has closed the distance along the bar, now standing directly opposite the young man with his arms crossed - a clear barrier. The young man's smirk has faded to a blank, intense stare.
+  HEARING    The businessman's rough voice carries clearly: 'Can I... help you?' The young man doesn't respond immediately. The bartender lets out a soft breath. The ice in your drink shifts with a faint clink as you adjust your grip.
+  FEEL       Your fingers have tightened around your glass. The vinyl booth feels suddenly less comfortable. A cold spot where condensation from your drink has seeped through to your thigh.
+  SMELL      The same bar smells - whiskey, polish, old beer - but they feel sharper, more present now.
+  TASTE      The bitter aftertaste of your drink is stronger as you swallow nervously.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_005
+  Memory   : The businessman noticed the young man, looking tired and defensive as he covered his phone. The young man didn't respond, his smirk gone. The bartender moved between them, arms crossed.
+  Date     : 2024-05-17
+  Feelings : ['tense', 'apprehensive']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man is definitely up to no good. He's not here for a friendly chat.
+  2. The bartender is trying to defuse the situation. Good on him.
+  3. This is about to get worse. I should be ready to move.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, it's happening. The businessman finally saw him. That 'can I help you?' sounded more like 'stay away from me.' And the kid just... stares. No smirk anymore, just cold. The bartender putting himself in the middle is brave, but is it enough? My hand is too tight on this glass. I need to breathe. This isn't my fight, but I can't just watch someone get hurt. What would Master Toren do? He'd probably have a hammer handy. I don't even have a dagger. Just... stay calm, Liora. Watch. Be ready."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly, watching the confrontation intently
+  NECK       tense, muscles slightly corded
+  EYES       wide, darting between the young man, the bartender, and the businessman
+  MOUTH      tightly pressed into a thin line, holding breath
+  TORSO      leaning forward slightly from the booth, weight shifted to the balls of the feet
+  ARM2       bent at the elbow, hand gripping the edge of the table
+  HAND2      fingers curled tightly under the table's lip, knuckles white
+  idle       : arm1, hand1, leg1, foot1, leg2, foot2
+
+============================================================

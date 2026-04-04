@@ -12,6 +12,7 @@ from engine.world_controller import generate_next_situations_multi
 from engine.prompts import build_think_prompt, build_act_prompt
 from engine.validation import validate_think, validate_act
 from engine.repositories import NPCRepository, SceneRepository, SimulationStateRepository, LogRepository
+from engine.memory.manager import MemoryManager
 
 # ============================================================
 #  PATHS
@@ -66,18 +67,26 @@ def timestamp_now():
 # ============================================================
 #  CHARACTER TICK
 # ============================================================
-def run_character_tick(ctx: "TickContext", input_data: "NPCTickInput", repo: NPCRepository):
+def run_character_tick(ctx: "TickContext", input_data: "NPCTickInput", repo: NPCRepository, mem_mgr: MemoryManager):
     npc_name = input_data.npc_name
     sensory_packet = input_data.sensory_packet
     tick_id = ctx.tick_id
     timestamp = ctx.timestamp
 
-    identity           = repo.load_identity(npc_name)
-    memories           = repo.load_memories(npc_name)
-    long_term_memories = repo.load_long_term_memories(npc_name)
+    # 1. load
+    identity = repo.load_identity(npc_name)
+    
+    # 2. decay
+    mem_mgr.run_decay(npc_name)
+    
+    # 3. retrieve
+    stms, ltms = mem_mgr.get_context_memories(npc_name)
 
-    # --- THINK ---
-    think_prompt = build_think_prompt(identity, sensory_packet, memories, long_term_memories, tick_id)
+    # 4. bias (subconscious) - TODO in phase 5
+
+    # 5. build prompt → THINK
+    mem_dict = {"short_term_memories": stms}
+    think_prompt = build_think_prompt(identity, sensory_packet, mem_dict, ltms, tick_id)
     think_output, think_debug = llm_call_with_validation(
         think_prompt,
         lambda data: validate_think(data, tick_id),
@@ -89,10 +98,13 @@ def run_character_tick(ctx: "TickContext", input_data: "NPCTickInput", repo: NPC
         logging.error(f"[{npc_name}] THINK returned None after validation")
         raise Exception(f"[{npc_name}] THINK returned None after validation")
 
-    memories["short_term_memories"].extend(think_output.get("memories_updated", []))
-    repo.save_memories(npc_name, memories)
+    # 6. append memories
+    mem_mgr.add_memories(npc_name, think_output.get("memories_updated", []))
+    
+    # 7. promote
+    mem_mgr.run_promotion(npc_name)
 
-    # --- ACT ---
+    # 8. build prompt → ACT
     act_prompt = build_act_prompt(identity, sensory_packet, think_output, tick_id, timestamp)
     act_output, act_debug = llm_call_with_validation(
         act_prompt,
@@ -253,6 +265,7 @@ def main():
 
     npc_repo = NPCRepository(_ROOT)
     log_repo = LogRepository(RUN_DIR)
+    mem_mgr = MemoryManager(npc_repo, config)
 
     for tick_num in range(start_tick, num_ticks + 1):
         logging.info(f"--- TICK {tick_num}/{num_ticks} ---")
@@ -266,7 +279,7 @@ def main():
             try:
                 ctx = TickContext(tick_id=tick_id, timestamp=timestamp)
                 tick_input = NPCTickInput(npc_name=npc_name, sensory_packet=current_situations[npc_name])
-                tick_output = run_character_tick(ctx, tick_input, npc_repo)
+                tick_output = run_character_tick(ctx, tick_input, npc_repo, mem_mgr)
                 think_output = tick_output.think_output
                 act_output = tick_output.act_output
                 debug_info = tick_output.debug_info

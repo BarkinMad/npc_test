@@ -1,0 +1,37 @@
+============================================================
+  TICK: f8b5db84   |   NPC: DanDan   |   2026-04-04T00:24:28.836234
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You've moved from the entrance toward the bar. The businessman is still staring into space, but the bartender is now looking directly at you from the far end. The man's watch and phone are clearly visible from this angle. A young woman in a booth at the back of the bar has shifted her position; you can see her now, and she seems to be watching you.
+  HEARING    The low jazz continues. The businessman lets out a long, shaky sigh. The bartender's towel makes a soft squeaking sound against a glass. The woman in the booth hasn't made a sound.
+  FEEL       The floorboards are slightly uneven under your feet. The air is still cool. A slight tension in your shoulders from being watched.
+  SMELL      Whiskey, wood polish, and now the faint scent of the bartender's cleaning solution.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_movement_01
+  Memory   : Moved closer to the bar. Bartender is now staring directly at me. Businessman's watch and phone are clearly visible from this angle. A young woman in a booth at the back is now visible and seems to be watching me.
+  Date     : 2023-10-26T23:47:00Z
+  Feelings : ['paranoid', 'intrigued', 'on_edge']
+  Effect   : 0.2
+
+[ OPINIONS FORMED ]
+  1. Bartender is suspicious or protective, maybe knows my type. The woman watching is either curious or a potential mark—or a threat.
+  2. Businessman is still a prime target, distracted and vulnerable. His watch looks even more expensive up close.
+  3. The atmosphere has shifted; I'm being observed from multiple angles. This makes things more interesting but also riskier.
+
+[ INTERNAL MONOLOGUE ]
+  "Eyes on me. Bartender's got a problem. Woman in the back... what's her deal? She's too still. The mark's right there, ripe for the taking. But now I've got an audience. Maybe I can use that. Turn it into a show. See who flinches first. The tension's delicious. Let's see how far this goes."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, a slow, predatory motion as he assesses the room
+  NECK       tense, cords standing out slightly
+  EYES       dart between the bartender, the woman in the booth, and the businessman's watch, then lock onto the businessman's face with intense focus
+  MOUTH      a slow, unsettling smirk spreads, but he says nothing
+  TORSO      leans forward slightly, weight on the balls of his feet, ready to move
+  HAND2      fingers twitch slightly at his side, as if itching to reach out
+  idle       : arm1, hand1, arm2, leg1, foot1, leg2, foot2
+
+============================================================

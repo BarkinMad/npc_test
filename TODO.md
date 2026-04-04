@@ -51,14 +51,14 @@
 ## PHASE 3 — Memory System
 > Unified schema and memory lifecycle. Prerequisite for subconscious layer.
 
-- [ ] Design unified `MemoryRecord` schema — single schema for STM + LTM with fields: `storage`, `significance`, `freshness`, `decay_rate`, `emotional_valence`, `schema_version`.
-- [ ] Write one-time migration script: convert existing `memories.json` + `long_term_memories.json` to new schema.
-- [ ] Add `schema_version` field to all JSON files (identity, memories, world state, logs).
-- [ ] Create `engine/memory_manager.py` with: `load()`, `save()`, `get_context_memories()`, `run_decay()`, `run_promotion()`. **Ensure `run_promotion()` significance scoring uses a deterministic engine heuristic, NOT an LLM call.**
-- [ ] Integrate `MemoryManager` into NPC tick pipeline.
-- [ ] Decompose `run_character_tick()` into explicit 10-step composable pipeline: load → decay → retrieve → bias → build prompt → THINK → build prompt → ACT → append memories → promote → save atomically.
-- [ ] Split `world_controller.py` into distinct responsibilities: physics resolver (deterministic), world narrator LLM (language), validation (schema only).
-- [ ] Extend `identity.json` with `perception_modifiers`, `physical_capabilities`, and `schema_version`.
+- [x] Design unified `MemoryRecord` schema — single schema for STM + LTM with fields: `storage`, `significance`, `freshness`, `decay_rate`, `emotional_valence`, `schema_version`.
+- [x] Write one-time migration script: convert existing `memories.json` + `long_term_memories.json` to new schema.
+- [x] Add `schema_version` field to all JSON files (identity, memories, world state, logs).
+- [x] Create `engine/memory_manager.py` with: `load()`, `save()`, `get_context_memories()`, `run_decay()`, `run_promotion()`. **Ensure `run_promotion()` significance scoring uses a deterministic engine heuristic, NOT an LLM call.**
+- [x] Integrate `MemoryManager` into NPC tick pipeline.
+- [x] Decompose `run_character_tick()` into explicit 10-step composable pipeline: load → decay → retrieve → bias → build prompt → THINK → build prompt → ACT → append memories → promote → save atomically.
+- [x] Split `world_controller.py` into distinct responsibilities: physics resolver (deterministic), world narrator LLM (language), validation (schema only).
+- [x] Extend `identity.json` with `perception_modifiers`, `physical_capabilities`, and `schema_version`.
 
 ---
 

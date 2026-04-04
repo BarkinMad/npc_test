@@ -1,0 +1,44 @@
+{
+  "short_term_memories": [
+    {
+      "id": "stm_001",
+      "desc": "Entered a quiet, dimly lit bar late at night. Spotted a businessman alone at the bar, looking tired and vulnerable, with an expensive watch and phone.",
+      "date": "2025-04-08T03:15:00Z",
+      "feelings": [
+        "Intrigued",
+        "Opportunistic"
+      ],
+      "long_term_effect": "Potential target identified for manipulation or a 'game'."
+    },
+    {
+      "id": "stm_002",
+      "desc": "Observed the businessman's posture and lack of awareness. He hasn't looked up, seems disconnected. The bartender is ignoring everyone.",
+      "date": "2025-04-08T03:16:00Z",
+      "feelings": [
+        "Calculating",
+        "Excited"
+      ],
+      "long_term_effect": "Confirms theory that people in distress are easier to influence. Environment is perfect for an experiment."
+    },
+    {
+      "id": "stm_003",
+      "desc": "Sat down a few stools away from the businessman. The scent of his expensive whiskey is strong. He's so deep in his own head he hasn't registered my presence at all. His posture screams 'easy mark'.",
+      "date": "2025-04-08T03:17:00Z",
+      "feelings": [
+        "Anticipatory",
+        "Controlled"
+      ],
+      "long_term_effect": "Reinforces the belief that isolation and distress make people perfect targets for manipulation."
+    },
+    {
+      "id": "stm_004",
+      "desc": "Noticed the expensive watch again. It's a Rolex. His phone is a new model, probably full of personal data. He's careless with his valuables when he's distracted. The bartender is completely tuned out.",
+      "date": "2025-04-08T03:17:30Z",
+      "feelings": [
+        "Greedy",
+        "Scheming"
+      ],
+      "long_term_effect": "High-value target identified. Potential for material gain or a more complex psychological game."
+    }
+  ]
+}

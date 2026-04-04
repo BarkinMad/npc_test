@@ -1,0 +1,57 @@
+{
+  "tick_id": "907779a9-7630-433c-9227-4f4c11d72cce",
+  "timestamp": "2026-04-04T01:36:41.264288Z",
+  "npc": "DanDan",
+  "situation": "the_mark_01",
+  "sensory_input": {
+    "situation_name": "the_mark_01",
+    "sight": "A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar \u2014 a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.",
+    "hearing": "Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.",
+    "feel": "Cool air. The door just closed behind you. Your eyes are still adjusting.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Nothing yet."
+  },
+  "memories_updated": [
+    {
+      "id": "stm_001",
+      "desc": "Entered a quiet, dimly lit bar late at night. Spotted a businessman alone at the bar, looking tired and vulnerable, with an expensive watch and phone.",
+      "date": "2025-04-08T03:15:00Z",
+      "feelings": [
+        "Intrigued",
+        "Opportunistic"
+      ],
+      "long_term_effect": "Potential target identified for manipulation or a 'game'."
+    },
+    {
+      "id": "stm_002",
+      "desc": "Observed the businessman's posture and lack of awareness. He hasn't looked up, seems disconnected. The bartender is ignoring everyone.",
+      "date": "2025-04-08T03:16:00Z",
+      "feelings": [
+        "Calculating",
+        "Excited"
+      ],
+      "long_term_effect": "Confirms theory that people in distress are easier to influence. Environment is perfect for an experiment."
+    }
+  ],
+  "opinions_formed": [
+    "The man at the bar is a perfect mark\u2014distracted, alone, and showing signs of wealth.",
+    "The bartender's inattention means there are no witnesses to interfere.",
+    "This situation feels tailor-made for one of my games. The thrill is starting to build."
+  ],
+  "internal_monologue": "Look at him. Suit, watch, phone... all just sitting there. He's not even present. People like him, they walk through the world asleep. They need a little... wake-up call. Something to make them feel alive. Or terrified. Either works. I wonder what his story is. What's breaking him down tonight? A failing business? A cheating spouse? It doesn't matter. The point is he's ripe. The bartender might as well be a painting on the wall. No one's watching. Now... how to start? A friendly chat? A spilled drink? Maybe just... take the phone. See how long it takes him to notice. The game is on.",
+  "body_actions": {
+    "head": "tilts slightly, analyzing the man's profile",
+    "neck": "tense, ready to turn quickly",
+    "eyes": "narrowed, darting between the man's face, his watch, and his phone",
+    "mouth": "set in a thin, calculating line",
+    "torso": "leans casually against the doorframe, feigning nonchalance",
+    "arm1": "hangs loosely at his side",
+    "hand1": "fingers twitching slightly, restless",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  }
+}

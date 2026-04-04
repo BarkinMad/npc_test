@@ -1,0 +1,44 @@
+============================================================
+  TICK: 907779a9   |   NPC: DanDan   |   2026-04-04T01:36:41.264288Z
+  SCENE: The Mark 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_001
+  Memory   : Entered a quiet, dimly lit bar late at night. Spotted a businessman alone at the bar, looking tired and vulnerable, with an expensive watch and phone.
+  Date     : 2025-04-08T03:15:00Z
+  Feelings : ['Intrigued', 'Opportunistic']
+  Effect   : Potential target identified for manipulation or a 'game'.
+
+  ID       : stm_002
+  Memory   : Observed the businessman's posture and lack of awareness. He hasn't looked up, seems disconnected. The bartender is ignoring everyone.
+  Date     : 2025-04-08T03:16:00Z
+  Feelings : ['Calculating', 'Excited']
+  Effect   : Confirms theory that people in distress are easier to influence. Environment is perfect for an experiment.
+
+[ OPINIONS FORMED ]
+  1. The man at the bar is a perfect mark—distracted, alone, and showing signs of wealth.
+  2. The bartender's inattention means there are no witnesses to interfere.
+  3. This situation feels tailor-made for one of my games. The thrill is starting to build.
+
+[ INTERNAL MONOLOGUE ]
+  "Look at him. Suit, watch, phone... all just sitting there. He's not even present. People like him, they walk through the world asleep. They need a little... wake-up call. Something to make them feel alive. Or terrified. Either works. I wonder what his story is. What's breaking him down tonight? A failing business? A cheating spouse? It doesn't matter. The point is he's ripe. The bartender might as well be a painting on the wall. No one's watching. Now... how to start? A friendly chat? A spilled drink? Maybe just... take the phone. See how long it takes him to notice. The game is on."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, analyzing the man's profile
+  NECK       tense, ready to turn quickly
+  EYES       narrowed, darting between the man's face, his watch, and his phone
+  MOUTH      set in a thin, calculating line
+  TORSO      leans casually against the doorframe, feigning nonchalance
+  ARM1       hangs loosely at his side
+  HAND1      fingers twitching slightly, restless
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

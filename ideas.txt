@@ -1,0 +1,4 @@
+Ideas:
+
+- dynamic tick rate, world controller decides the time span until the next tick on the spot. 
+allows variable granulaity where needed.

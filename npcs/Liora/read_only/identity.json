@@ -1,0 +1,18 @@
+{
+  "name": "Liora",
+  "age": 28,
+  "gender": "female",
+  "occupation": "blacksmith",
+  "personality": {
+    "traits": ["diligent", "curious", "slightly anxious"],
+    "morals": ["honest", "loyal"],
+    "humor": "dry"
+  },
+  "backstory": "Trained as a blacksmith under master Toren in Redbrook village...",
+  "physical_description": {
+    "height": "5'7\"",
+    "build": "athletic",
+    "hair": "brown",
+    "eyes": "green"
+  }
+}

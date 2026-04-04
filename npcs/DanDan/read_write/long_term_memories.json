@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ltm_001",
+    "desc": "I once convinced a stranger to hand me their wallet just by acting like I knew a secret about them. It felt exhilarating.",
+    "date": "2015-08-14T14:23:00Z",
+    "magnitude": 0.9,
+    "freshness": 1.0,
+    "freshdiff": 0.0,
+    "expiration": null
+  },
+  {
+    "id": "ltm_002",
+    "desc": "I set off a series of fire alarms in my apartment building to watch people panic. Most ran; a few froze in place. I laughed at the chaos.",
+    "date": "2017-11-02T21:45:00Z",
+    "magnitude": 0.8,
+    "freshness": 0.95,
+    "freshdiff": 0.0,
+    "expiration": null
+  },
+  {
+    "id": "ltm_003",
+    "desc": "I stalked a rival prankster for a week to anticipate their moves. The thrill of the cat-and-mouse game kept me awake at night.",
+    "date": "2018-06-17T19:10:00Z",
+    "magnitude": 0.7,
+    "freshness": 0.92,
+    "freshdiff": 0.0,
+    "expiration": null
+  },
+  {
+    "id": "ltm_004",
+    "desc": "I discovered that most people are easily manipulated when you observe their small habits. Testing this became my obsession.",
+    "date": "2016-03-28T16:30:00Z",
+    "magnitude": 0.85,
+    "freshness": 0.97,
+    "freshdiff": 0.0,
+    "expiration": null
+  },
+  {
+    "id": "ltm_005",
+    "desc": "I experimented with subtle psychological triggers on friends, making them doubt their own memories. It was fascinating to watch.",
+    "date": "2019-09-05T22:15:00Z",
+    "magnitude": 0.95,
+    "freshness": 1.0,
+    "freshdiff": 0.0,
+    "expiration": null
+  }
+]

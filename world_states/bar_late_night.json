@@ -1,0 +1,36 @@
+{
+  "name": "bar_late_night",
+  "tick_duration_seconds": 90,
+  "setting": "A quiet bar in the city, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back.",
+  "time_of_day": "late night, around 11pm",
+  "atmosphere": "Quiet, slow. Jazz playing low. The kind of place where people come to be alone in public.",
+  "player_npcs": {
+    "DanDan": {
+      "position": "near the bar entrance, moving toward the bar",
+      "description": "Young man, dark messy hair, worn hoodie. Currently focused on the businessman."
+    },
+    "Liora": {
+      "position": "booth at the back of the bar, can see the whole room",
+      "description": "Young woman, athletic build, brown hair, green eyes. Sitting alone with a drink, watching the room."
+    }
+  },
+  "world_characters": [
+    {
+      "id": "bartender",
+      "description": "Male, 40s. Dries glasses slowly. Not unfriendly but not interested. Will engage if spoken to directly. Has started watching the room more closely.",
+      "current_state": "At the far end of the bar, glancing over occasionally."
+    },
+    {
+      "id": "businessman",
+      "description": "Heavyset man, 50s. Rolex, loosened tie, no wedding ring — pale indent where it used to be. Red-rimmed eyes. Wife left him this morning after 31 years. Came here to sit with it.",
+      "current_state": "Nursing a whiskey at the bar, staring at nothing, phone face-down."
+    }
+  ],
+  "rules": [
+    "Characters only react to what they can observe — not internal thoughts.",
+    "DanDan and Liora can see each other from across the bar.",
+    "Liora has a clear sightline to the whole bar from her booth.",
+    "DanDan cannot see Liora's booth clearly from the entrance.",
+    "The bartender becomes more attentive if anything unusual happens."
+  ]
+}

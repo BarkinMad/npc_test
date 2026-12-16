@@ -1,0 +1,38 @@
+============================================================
+  TICK: 00ce3c21   |   NPC: Liora   |   2026-04-04T01:42:53.432188
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves to the far end of the bar, wiping the surface with a cloth. The businessman at the bar is motionless, looking down at his glass. The young man near the entrance has stopped drumming his fingers. He shifts his weight on the stool, his posture less tense. His smirk is gone, replaced by a neutral expression as he watches the businessman.
+  HEARING    Distant traffic sounds from the street. The low thrum of the bar's neon sign. A soft sigh from the direction of the businessman.
+  FEEL       The slightly rough, worn texture of the vinyl booth seat. The cool surface of the laminate table under her arm.
+  SMELL      Stale cigarette smoke embedded in the upholstery, mixed with the scent of spilled soda.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_003
+  Memory   : The young man has stopped his nervous finger-drumming and his smirk is gone. His posture is less tense, and he is now watching the motionless businessman with a neutral expression.
+  Date     : 2024-05-15T23:49:00Z
+  Feelings : ['extremely curious', 'anxious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The dynamic between the young man and the businessman has shifted. The young man's initial energy and impatience have settled into focused observation.
+  2. The businessman seems deeply troubled or resigned, based on his stillness and sigh.
+  3. This feels like a quiet, tense prelude to something. My curiosity is piqued, but my anxiety tells me to stay out of it.
+
+[ INTERNAL MONOLOGUE ]
+  "He's stopped fidgeting. That's... interesting. When someone that wound-up goes completely still, it usually means they're about to make a move. And the big guy at the bar... he's not just drinking, he's waiting. For what? For *him*? I shouldn't be watching this. I should mind my own business. But what *is* their business? It's like watching two elements heat up in a crucible, waiting to see which one reacts first."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly, leaning forward just a fraction
+  NECK       Taut, holding the head in its tilted, observant position
+  EYES       Narrowed slightly, focused on the young man near the entrance
+  MOUTH      Pressed into a thin line
+  TORSO      Leaning forward slightly against the table
+  ARM1       Resting on the table, elbow bent
+  HAND1      Fingers tapping a slow, absent-minded rhythm on the laminate
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

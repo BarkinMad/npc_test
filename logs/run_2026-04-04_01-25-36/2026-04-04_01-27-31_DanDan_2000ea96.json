@@ -1,0 +1,81 @@
+{
+  "tick_id": "2000ea96-7d84-41a0-8792-05be9a6d3219",
+  "timestamp": "2026-04-04T01:27:31.512628",
+  "npc": "DanDan",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The bar area is dimly lit with a few patrons scattered about. The businessman at the bar is still nursing his whiskey, his phone face-down. The bartender continues drying glasses slowly. From the doorway, you can see the woman in the back booth has leaned forward slightly, her eyes tracking movement toward your position.",
+    "hearing": "Low background music plays from hidden speakers. The clink of glassware from the bartender. Muffled conversations from a few other patrons. The door mechanism makes a soft click behind you as it settles.",
+    "feel": "A slight draft from the partially open door touches the back of your neck. The cool metal of the door handle is still against your palm.",
+    "smell": "Stale beer, cleaning solution, and faint cigarette smoke from outside.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_woman_booth_observation",
+      "desc": "A woman in a back booth has noticed my entrance. She's leaning forward, her eyes are tracking something toward me. She's alert and watching.",
+      "date": "2025-04-11T23:47:00Z",
+      "feelings": [
+        "cautious",
+        "annoyed",
+        "paranoid"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_atmosphere_details",
+      "desc": "The bar is dim, quiet, with low music and muffled conversations. There's a draft from the door. The smell is stale beer and cleaning solution. The bartender is still slow and distracted.",
+      "date": "2025-04-11T23:47:00Z",
+      "feelings": [
+        "assessing",
+        "familiar comfort"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The woman in the booth is a potential problem. She's observant, which makes her either a witness or a threat. Need to be aware of her.",
+    "The environment is still good for my plan\u2014distracted bartender, isolated mark\u2014but that woman adds a variable. She might need to be accounted for."
+  ],
+  "internal_monologue": "Okay, the mark is still ripe. But who's the woman? Is she with someone? Is she alone and just nosy? She's watching... that's not good. Maybe she's just jumpy. Or maybe she's seen me do this before. No, stay calm. The mark hasn't moved. His phone is right there. The bartender isn't looking. But her eyes... I don't like being watched. Maybe I should make her look away. Create a distraction? Or just proceed and see if she does anything. She's in the back, she'd have to get up and come all the way over to stop me. By then, it'd be done. Yeah. Proceed, but keep her in my periphery. If she moves, I adjust.",
+  "body_actions": {
+    "head": "Turns slowly to the left, scanning the bar area casually, then returns to a neutral forward position.",
+    "neck": "Tenses slightly, ready to turn quickly if needed.",
+    "eyes": "Dart quickly from the mark's phone on the bar to the woman in the back booth, then back to the phone. A brief, calculating glance at the bartender.",
+    "mouth": "Tightens into a thin, focused line.",
+    "torso": "Leans slightly forward, weight shifting onto the balls of the feet.",
+    "arm1": "Hangs loosely at side, but muscles are coiled.",
+    "hand1": "Fingers flex and curl slightly, as if preparing to grab.",
+    "arm2": "Remains at side, relaxed but ready.",
+    "hand2": "Idle.",
+    "leg1": "Bent slightly at the knee, ready to move.",
+    "foot1": "Pivots inward slightly on the floor.",
+    "leg2": "Idle.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"2000ea96-7d84-41a0-8792-05be9a6d3219\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_woman_booth_observation\",\n      \"desc\": \"A woman in a back booth has noticed my entrance. She's leaning forward, her eyes are tracking something toward me. She's alert and watching.\",\n      \"date\": \"2025-04-11T23:47:00Z\",\n      \"feelings\": [\"cautious\", \"annoyed\", \"paranoid\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_bar_atmosphere_details\",\n      \"desc\": \"The bar is dim, quiet, with low music and muffled conversations. There's a draft from the door. The smell is stale beer and cleaning solution. The bartender is still slow and distracted.\",\n      \"date\": \"2025-04-11T23:47:00Z\",\n      \"feelings\": [\"assessing\", \"familiar comfort\"],\n      \"long_term_effect\": 0.2\n    }\n  ],\n  \"opinions_formed\": [\n    \"The woman in the booth is a potential problem. She's observant, which makes her either a witness or a threat. Need to be aware of her.\",\n    \"The environment is still good for my plan\u2014distracted bartender, isolated mark\u2014but that woman adds a variable. She might need to be accounted for.\"\n  ],\n  \"internal_monologue\": \"Okay, the mark is still ripe. But who's the woman? Is she with someone? Is she alone and just nosy? She's watching... that's not good. Maybe she's just jumpy. Or maybe she's seen me do this before. No, stay calm. The mark hasn't moved. His phone is right there. The bartender isn't looking. But her eyes... I don't like being watched. Maybe I should make her look away. Create a distraction? Or just proceed and see if she does anything. She's in the back, she'd have to get up and come all the way over to stop me. By then, it'd be done. Yeah. Proceed, but keep her in my periphery. If she moves, I adjust.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"2000ea96-7d84-41a0-8792-05be9a6d3219\",\n  \"timestamp\": \"2026-04-04T01:27:31.512628\",\n  \"body\": {\n    \"head\": \"Turns slowly to the left, scanning the bar area casually, then returns to a neutral forward position.\",\n    \"neck\": \"Tenses slightly, ready to turn quickly if needed.\",\n    \"eyes\": \"Dart quickly from the mark's phone on the bar to the woman in the back booth, then back to the phone. A brief, calculating glance at the bartender.\",\n    \"mouth\": \"Tightens into a thin, focused line.\",\n    \"torso\": \"Leans slightly forward, weight shifting onto the balls of the feet.\",\n    \"arm1\": \"Hangs loosely at side, but muscles are coiled.\",\n    \"hand1\": \"Fingers flex and curl slightly, as if preparing to grab.\",\n    \"arm2\": \"Remains at side, relaxed but ready.\",\n    \"hand2\": \"Idle.\",\n    \"leg1\": \"Bent slightly at the knee, ready to move.\",\n    \"foot1\": \"Pivots inward slightly on the floor.\",\n    \"leg2\": \"Idle.\",\n    \"foot2\": \"Idle.\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

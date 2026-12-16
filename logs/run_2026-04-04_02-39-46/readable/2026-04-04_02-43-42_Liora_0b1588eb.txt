@@ -1,0 +1,43 @@
+============================================================
+  TICK: 0b1588eb   |   NPC: Liora   |   2026-04-04T02:43:42.184423
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender has stepped between the businessman and the intense young man, leaning on the bar and wiping it down. The businessman finally shifts, turning his head away from the young man. The young man's smirk has faded slightly, his eyes now locked on the bartender's back.
+  HEARING    The bartender's voice, low and firm: 'Another one, sir? Or are you good?' The clink of a glass being picked up. The continued jazz music.
+  FEEL       The smooth, cool surface of the glass in my hand.
+  SMELL      Whiskey, old wood, and a hint of perfume from a previous patron.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m4
+  Memory   : The bartender physically interposed himself between the businessman and the young man. The businessman turned away, breaking the confrontation. The young man's smirk faded as he stared at the bartender's back.
+  Date     : 2025-05-21T23:45:15Z
+  Feelings : ['anxious', 'curious', 'playful']
+  Effect   : Will remember the bartender's skill at defusing tension. Reinforces observation of non-verbal power dynamics.
+
+[ OPINIONS FORMED ]
+  1. The bartender is good at his job; he saw the problem and stepped in without making a scene.
+  2. The businessman is backing down, or at least disengaging. He seems more afraid than angry.
+  3. The young man is focused, but his target shifted from the businessman to the bartender. The power dynamic just changed.
+
+[ INTERNAL MONOLOGUE ]
+  "Smart move by the barkeep. Body language says it all: the big guy folds, the kid recalibrates. Like watching an alloy cool under stress—will it hold or fracture? The playful part of me wants to see what happens next, but the anxious part is glad someone's in control. Dry thought: 'Another one, sir?' is a great line. Polite, firm, gives an out. I should remember that."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly to the side, observing the bartender and the young man.
+  NECK       Relaxed, allowing the head to turn.
+  EYES       Narrowed in focused curiosity, darting between the bartender's back and the young man's face.
+  MOUTH      A faint, dry smile plays at the corners.
+  TORSO      Leaning forward slightly over the bar, drawn into the scene.
+  ARM1       Idle.
+  HAND1      Idle.
+  ARM2       Resting on the bar, elbow bent.
+  HAND2      Holds the cool glass loosely, index finger tapping lightly, rhythmlessly on the side.
+  LEG1       Idle.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

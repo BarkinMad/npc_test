@@ -1,0 +1,45 @@
+============================================================
+  TICK: 2000ea96   |   NPC: Liora   |   2026-04-04T01:27:31.512628
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man at the entrance remains in the doorway, his weight shifted forward. His eyes are moving across the bar area. The businessman at the bar hasn't changed position. The bartender continues drying glasses. From the booth, you have a clear view of the entrance and most of the bar.
+  HEARING    Low background music. The bartender's cloth moving against glass. The faint hum of refrigeration units. The door at the entrance makes a soft click as it settles into its frame.
+  FEEL       The cool vinyl of the booth seat against your legs. The wooden table surface under your elbows.
+  SMELL      Stale beer and the faint citrus scent of cleaning solution.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_bar_02
+  Memory   : The young man in the hoodie is still at the entrance, intently watching the businessman. He seems focused and tense, leaning forward.
+  Date     : 2024-04-12T23:46:00Z
+  Feelings : ['curious', 'anxious']
+  Effect   : low
+
+  ID       : stm_bar_03
+  Memory   : The bar is quiet. The bartender is cleaning glasses, and the businessman hasn't moved. The atmosphere feels still and tense.
+  Date     : 2024-04-12T23:46:00Z
+  Feelings : ['anxious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man seems like he's waiting for something or someone, maybe the businessman.
+  2. The quiet in the bar feels unnatural; it's too still for a normal evening.
+  3. I'm starting to feel like I'm witnessing something I shouldn't be.
+
+[ INTERNAL MONOLOGUE ]
+  "That kid hasn't moved. He's watching that businessman like a hawk. This isn't just a casual drink. The air feels thick. My curiosity is screaming, but my anxiety is telling me to slip out the back. This reminds me of waiting for my mom outside the courthouse—that same tense stillness before something bad happens. Maybe I should just finish my drink and leave quietly."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly down, angled toward the entrance but trying not to be obvious
+  NECK       tense, muscles slightly taut
+  EYES       darting between the young man and the businessman, pupils slightly dilated
+  MOUTH      lips pressed together in a thin line
+  TORSO      leaning forward slightly over the table, shoulders hunched
+  ARM1       resting on the table, elbow bent
+  HAND1      fingers tapping a nervous, irregular rhythm on the table surface
+  LEG1       crossed over leg2, foot bouncing slightly
+  idle       : arm2, hand2, foot1, leg2, foot2
+
+============================================================

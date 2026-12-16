@@ -1,0 +1,81 @@
+{
+  "tick_id": "a2baaffd-ae3e-4cb8-8fc3-dc76e7a12fa1",
+  "timestamp": "2026-04-04T01:20:51.149265",
+  "npc": "DanDan",
+  "situation": "the_mark_01",
+  "sensory_input": {
+    "situation_name": "the_mark_01",
+    "sight": "A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar \u2014 a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.",
+    "hearing": "Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.",
+    "feel": "Cool air. The door just closed behind you. Your eyes are still adjusting.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Nothing yet."
+  },
+  "memories_updated": [
+    {
+      "id": "mark_01_initial_observation",
+      "desc": "Entered a quiet, dimly lit bar late at night. Saw a heavyset businessman in a suit, alone, nursing a whiskey. He looks tired, distracted, and wealthy (expensive watch). Bartender is indifferent.",
+      "date": "2024-11-06",
+      "feelings": [
+        "curiosity",
+        "opportunistic thrill"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mark_01_target_details",
+      "desc": "Target's phone is face-down on the bar. He hasn't noticed my presence. His posture and expression suggest vulnerability, loneliness, or exhaustion. Perfect state for manipulation.",
+      "date": "2024-11-06",
+      "feelings": [
+        "calculation",
+        "anticipation"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "This man is a perfect mark. He's alone, distracted, and wearing signs of wealth. He's not paying attention to his surroundings.",
+    "The bartender is not a threat. The environment is controlled and isolated. This is a good place to start a game.",
+    "I need to approach carefully. Use charm first, then see how he reacts. Test his boundaries."
+  ],
+  "internal_monologue": "Perfect. Just what I was looking for. A lonely, rich guy drowning in his own thoughts. He's not even looking at his phone. He's completely open. I can feel it... this is going to be fun. Let's see how far he'll bend. Start with a friendly smile, a casual question. See if he's gullible, or if he has a spine. Either way, I'll find a way in.",
+  "body_actions": {
+    "head": "tilts slightly to the left, scanning the man up and down",
+    "neck": "tensed, ready to react",
+    "eyes": "narrowed, intensely focused on the man's face and hands, watching for micro-expressions",
+    "mouth": "curls into a disarming, lopsided smile",
+    "torso": "leans casually against the bar, angled toward the man",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "rests on the bar, fingers drumming a slow, erratic rhythm",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"a2baaffd-ae3e-4cb8-8fc3-dc76e7a12fa1\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mark_01_initial_observation\",\n      \"desc\": \"Entered a quiet, dimly lit bar late at night. Saw a heavyset businessman in a suit, alone, nursing a whiskey. He looks tired, distracted, and wealthy (expensive watch). Bartender is indifferent.\",\n      \"date\": \"2024-11-06\",\n      \"feelings\": [\"curiosity\", \"opportunistic thrill\"],\n      \"long_term_effect\": 0.3\n    },\n    {\n      \"id\": \"mark_01_target_details\",\n      \"desc\": \"Target's phone is face-down on the bar. He hasn't noticed my presence. His posture and expression suggest vulnerability, loneliness, or exhaustion. Perfect state for manipulation.\",\n      \"date\": \"2024-11-06\",\n      \"feelings\": [\"calculation\", \"anticipation\"],\n      \"long_term_effect\": 0.5\n    }\n  ],\n  \"opinions_formed\": [\n    \"This man is a perfect mark. He's alone, distracted, and wearing signs of wealth. He's not paying attention to his surroundings.\",\n    \"The bartender is not a threat. The environment is controlled and isolated. This is a good place to start a game.\",\n    \"I need to approach carefully. Use charm first, then see how he reacts. Test his boundaries.\"\n  ],\n  \"internal_monologue\": \"Perfect. Just what I was looking for. A lonely, rich guy drowning in his own thoughts. He's not even looking at his phone. He's completely open. I can feel it... this is going to be fun. Let's see how far he'll bend. Start with a friendly smile, a casual question. See if he's gullible, or if he has a spine. Either way, I'll find a way in.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"a2baaffd-ae3e-4cb8-8fc3-dc76e7a12fa1\",\n  \"timestamp\": \"2026-04-04T01:20:51.149265\",\n  \"body\": {\n    \"head\": \"tilts slightly to the left, scanning the man up and down\",\n    \"neck\": \"tensed, ready to react\",\n    \"eyes\": \"narrowed, intensely focused on the man's face and hands, watching for micro-expressions\",\n    \"mouth\": \"curls into a disarming, lopsided smile\",\n    \"torso\": \"leans casually against the bar, angled toward the man\",\n    \"arm1\": \"idle\",\n    \"hand1\": \"idle\",\n    \"arm2\": \"rests on the bar, fingers drumming a slow, erratic rhythm\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "tick_id": "72005822-2034-49ee-85b6-dad034d58f18",
+  "timestamp": "2026-04-04T01:29:06.612292",
+  "npc": "Liora",
+  "situation": "auto_tick_3",
+  "sensory_input": {
+    "situation_name": "auto_tick_3",
+    "sight": "The young man by the entrance is standing still, his weight shifted forward. He is looking in the general direction of the bar. The businessman at the bar remains slumped over his drink. The bartender is polishing a glass.",
+    "hearing": "The quiet murmur of the bar's music. The bartender's soft movements. The sound of a foot scuffing the floor near the entrance.",
+    "feel": "The cool, smooth surface of the laminate table under her forearm. The slight pressure of her crossed leg.",
+    "smell": "Old wood, cleaning solution, and the distant smell of whiskey.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "stm_bar_04",
+      "desc": "The young man's posture is tense and ready. He scuffed his foot, a small sound of impatience or preparation. The bar's stillness feels like a held breath.",
+      "date": "2024-04-12T23:47:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The kid at the door isn't just watching; he's waiting for something. The scuff of his foot is a tell.",
+    "The bartender is either oblivious or choosing to ignore the tension. Polishing that glass is a deliberate act of not looking.",
+    "This quiet is the worst kind. It's the quiet before a mistake happens. I know that quiet."
+  ],
+  "internal_monologue": "Foot scuff. That's not idle shifting. He's ready to move. My mom used to get that same coiled-spring look right before she'd do something stupid that'd land her back inside. The bartender's playing dumb. Smart. Don't get involved. But... what's the kid's play? Robbery? Personal grudge? The businessman is too drunk to be a good target. Maybe it's not about money. Curiosity is a damn itch. Stay still. Watch. Learn.",
+  "body_actions": {
+    "head": "Tilted slightly, turned about 30 degrees toward the entrance, chin slightly down",
+    "neck": "Tense, muscles subtly engaged",
+    "eyes": "Narrowed, focused intently on the young man by the entrance, tracking his slightest movements",
+    "mouth": "Lips pressed together in a thin line, corners slightly downturned",
+    "torso": "Leaning forward just a few inches from the back of the chair, core subtly braced",
+    "arm1": "Forearm resting on the table, but with slight tension in the bicep",
+    "hand1": "Fingers curled loosely, thumb gently tapping the table surface in a slow, rhythmic pattern",
+    "arm2": "Idle",
+    "hand2": "Idle",
+    "leg1": "Crossed over leg2, but foot not swinging - held still",
+    "foot1": "Idle",
+    "leg2": "Idle",
+    "foot2": "Idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"72005822-2034-49ee-85b6-dad034d58f18\",\n  \"memories_updated\": [\n    {\n      \"id\": \"stm_bar_04\",\n      \"desc\": \"The young man's posture is tense and ready. He scuffed his foot, a small sound of impatience or preparation. The bar's stillness feels like a held breath.\",\n      \"date\": \"2024-04-12T23:47:00Z\",\n      \"feelings\": [\"anxious\", \"curious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The kid at the door isn't just watching; he's waiting for something. The scuff of his foot is a tell.\",\n    \"The bartender is either oblivious or choosing to ignore the tension. Polishing that glass is a deliberate act of not looking.\",\n    \"This quiet is the worst kind. It's the quiet before a mistake happens. I know that quiet.\"\n  ],\n  \"internal_monologue\": \"Foot scuff. That's not idle shifting. He's ready to move. My mom used to get that same coiled-spring look right before she'd do something stupid that'd land her back inside. The bartender's playing dumb. Smart. Don't get involved. But... what's the kid's play? Robbery? Personal grudge? The businessman is too drunk to be a good target. Maybe it's not about money. Curiosity is a damn itch. Stay still. Watch. Learn.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"72005822-2034-49ee-85b6-dad034d58f18\",\n    \"timestamp\": \"2026-04-04T01:29:06.612292\",\n    \"body\": {\n        \"head\": \"Tilted slightly, turned about 30 degrees toward the entrance, chin slightly down\",\n        \"neck\": \"Tense, muscles subtly engaged\",\n        \"eyes\": \"Narrowed, focused intently on the young man by the entrance, tracking his slightest movements\",\n        \"mouth\": \"Lips pressed together in a thin line, corners slightly downturned\",\n        \"torso\": \"Leaning forward just a few inches from the back of the chair, core subtly braced\",\n        \"arm1\": \"Forearm resting on the table, but with slight tension in the bicep\",\n        \"hand1\": \"Fingers curled loosely, thumb gently tapping the table surface in a slow, rhythmic pattern\",\n        \"arm2\": \"Idle\",\n        \"hand2\": \"Idle\",\n        \"leg1\": \"Crossed over leg2, but foot not swinging - held still\",\n        \"foot1\": \"Idle\",\n        \"leg2\": \"Idle\",\n        \"foot2\": \"Idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

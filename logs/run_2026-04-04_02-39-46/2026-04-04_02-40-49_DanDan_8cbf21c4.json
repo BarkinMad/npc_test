@@ -1,0 +1,82 @@
+{
+  "tick_id": "8cbf21c4-af10-4b0d-add1-fcf67a0f2300",
+  "timestamp": "2026-04-04T02:40:49.527096",
+  "npc": "DanDan",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The businessman at the bar shifts on his stool, turning his head to look directly at you. His brow is slightly furrowed. The bartender moves closer, wiping down the bar near the businessman and glancing between the two of you. The figure in the back booth remains leaning forward, watching.",
+    "hearing": "The low hum of music, the clink of a glass being set down by the bartender. The businessman clears his throat softly.",
+    "feel": "The cool air from the door behind you. The fabric of your jacket against your arms.",
+    "smell": "The stale scent of old beer, cleaning solution, and faint cologne.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_businessman_notices",
+      "desc": "The businessman turned and looked directly at me, his brow furrowed. He seems to be aware of my presence now, maybe suspicious. The bartender moved closer, watching us both.",
+      "date": "2023-10-27T23:47:00Z",
+      "feelings": [
+        "alert",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_shadow_watcher",
+      "desc": "A figure in the back booth is leaning forward, watching the interaction between me and the businessman. Could be a friend, a threat, or just a curious bystander. Adds another variable.",
+      "date": "2023-10-27T23:47:00Z",
+      "feelings": [
+        "paranoid",
+        "calculating"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The mark is no longer distracted; he's aware of me. That makes things more interesting but riskier.",
+    "The bartender is paying attention. He might intervene if things escalate, so I need to be careful or charming.",
+    "The watcher in the booth is an unknown. Could be an opportunity for a bigger game, or a problem to neutralize.",
+    "The atmosphere feels tense now. Good\u2014tension makes people easier to manipulate if I play it right."
+  ],
+  "internal_monologue": "He's looking. Good. Means he's engaged. The frown... suspicion, maybe fear. Perfect. The bartender's hovering, protective. Annoying. And someone's watching from the shadows. Who are you? Friend of his? Another player? Doesn't matter. More eyes mean more pressure on him. Time to decide: push harder, or switch to charm? Let's see how he reacts to a smile. Or maybe a threat disguised as a joke. Yeah. Keep him off-balance.",
+  "body_actions": {
+    "head": "tilts slightly to the side, a predatory curiosity in the angle",
+    "neck": "tense but controlled, ready to move quickly",
+    "eyes": "lock onto the businessman's, unblinking, with a faint glint of amusement",
+    "mouth": "curls into a slow, unsettling smile that doesn't reach the eyes",
+    "torso": "leans forward just a fraction, invading space without fully committing",
+    "arm1": "rests casually on the bar, fingers tapping a slow, irregular rhythm",
+    "hand1": "drumming lightly on the bar surface, restless",
+    "arm2": "hangs loosely at the side, but the elbow is slightly bent, ready",
+    "hand2": "fingers twitch slightly, as if itching to gesture",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"8cbf21c4-af10-4b0d-add1-fcf67a0f2300\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_businessman_notices\",\n      \"desc\": \"The businessman turned and looked directly at me, his brow furrowed. He seems to be aware of my presence now, maybe suspicious. The bartender moved closer, watching us both.\",\n      \"date\": \"2023-10-27T23:47:00Z\",\n      \"feelings\": [\"alert\", \"intrigued\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_shadow_watcher\",\n      \"desc\": \"A figure in the back booth is leaning forward, watching the interaction between me and the businessman. Could be a friend, a threat, or just a curious bystander. Adds another variable.\",\n      \"date\": \"2023-10-27T23:47:00Z\",\n      \"feelings\": [\"paranoid\", \"calculating\"],\n      \"long_term_effect\": 0.3\n    }\n  ],\n  \"opinions_formed\": [\n    \"The mark is no longer distracted; he's aware of me. That makes things more interesting but riskier.\",\n    \"The bartender is paying attention. He might intervene if things escalate, so I need to be careful or charming.\",\n    \"The watcher in the booth is an unknown. Could be an opportunity for a bigger game, or a problem to neutralize.\",\n    \"The atmosphere feels tense now. Good\u2014tension makes people easier to manipulate if I play it right.\"\n  ],\n  \"internal_monologue\": \"He's looking. Good. Means he's engaged. The frown... suspicion, maybe fear. Perfect. The bartender's hovering, protective. Annoying. And someone's watching from the shadows. Who are you? Friend of his? Another player? Doesn't matter. More eyes mean more pressure on him. Time to decide: push harder, or switch to charm? Let's see how he reacts to a smile. Or maybe a threat disguised as a joke. Yeah. Keep him off-balance.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"8cbf21c4-af10-4b0d-add1-fcf67a0f2300\",\n    \"timestamp\": \"2026-04-04T02:40:49.527096\",\n    \"body\": {\n        \"head\": \"tilts slightly to the side, a predatory curiosity in the angle\",\n        \"neck\": \"tense but controlled, ready to move quickly\",\n        \"eyes\": \"lock onto the businessman's, unblinking, with a faint glint of amusement\",\n        \"mouth\": \"curls into a slow, unsettling smile that doesn't reach the eyes\",\n        \"torso\": \"leans forward just a fraction, invading space without fully committing\",\n        \"arm1\": \"rests casually on the bar, fingers tapping a slow, irregular rhythm\",\n        \"hand1\": \"drumming lightly on the bar surface, restless\",\n        \"arm2\": \"hangs loosely at the side, but the elbow is slightly bent, ready\",\n        \"hand2\": \"fingers twitch slightly, as if itching to gesture\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

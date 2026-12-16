@@ -1,0 +1,97 @@
+{
+  "tick_id": "e94848c3-0c85-479b-8bce-c33f2a16fdfb",
+  "timestamp": "2026-04-04T02:45:20.754871",
+  "npc": "DanDan",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The businessman's shoulders tense slightly. The bartender stops drying the glass and turns, leaning his elbows on the bar, looking directly at NPC_1. The bartender's expression is neutral, but his gaze is steady and assessing. The woman in the back booth shifts her weight, her head tilting as she watches the bartender's movement.",
+    "hearing": "The low hum of the bar's ventilation system. The businessman lets out a long, quiet sigh. The bartender clears his throat softly.",
+    "feel": "The smooth, cool surface of the bar under the fingertips of the hand resting there. The faint vibration of a subwoofer from music playing somewhere deeper in the building.",
+    "smell": "The stale, lingering scent of old beer and pine-scented cleaner.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bartender_assessing",
+      "desc": "The bartender stopped cleaning and turned to lean on the bar, looking directly at me with a steady, neutral, assessing gaze. He's not just watching anymore; he's actively evaluating me.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "provoked",
+        "assessed"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_sighs",
+      "desc": "The businessman let out a long, quiet sigh after the bartender positioned himself. He's tense and trying to calm himself, a clear sign of distress.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_tilts_head",
+      "desc": "The woman in the back booth shifted her weight and tilted her head, watching the bartender's movement. She's tracking the power dynamic, not just the conflict.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is the real obstacle now. He's decided to protect the mark, making him the new primary target.",
+    "The mark is scared and relying on the bartender for safety. His sigh is a victory, but the game has changed.",
+    "The woman is too interested. She's not just a bystander; she's analyzing the situation like a player."
+  ],
+  "internal_monologue": "Perfect. The bartender took the bait. He thinks he's in control now, standing guard. But he just made himself the center of the game. The mark is trembling, a little sigh of fear. And the woman... she's studying us. Is she with him? Cops? Just a freak like me? Doesn't matter. The board is set. Time to see how loyal this bartender really is, or how easily he breaks.",
+  "body_actions": {
+    "head": "Tilts very slightly, chin pointing towards the bartender",
+    "neck": "Relaxed, but muscles subtly tensed",
+    "eyes": "Locked onto the bartender's gaze, unblinking and intense",
+    "mouth": "Forms a faint, slow, unsettling smile that doesn't reach the eyes",
+    "torso": "Leans forward an inch over the bar, invading the space",
+    "arm1": "Idle",
+    "hand1": "Idle",
+    "arm2": "Idle",
+    "hand2": "Idle",
+    "leg1": "Idle",
+    "foot1": "Idle",
+    "leg2": "Idle",
+    "foot2": "Idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"e94848c3-0c85-479b-8bce-c33f2a16fdfb\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bartender_assessing\",\n      \"desc\": \"The bartender stopped cleaning and turned to lean on the bar, looking directly at me with a steady, neutral, assessing gaze. He's not just watching anymore; he's actively evaluating me.\",\n      \"date\": \"2023-10-27T23:50:00Z\",\n      \"feelings\": [\"provoked\", \"assessed\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_mark_sighs\",\n      \"desc\": \"The businessman let out a long, quiet sigh after the bartender positioned himself. He's tense and trying to calm himself, a clear sign of distress.\",\n      \"date\": \"2023-10-27T23:50:00Z\",\n      \"feelings\": [\"satisfied\", \"calculating\"],\n      \"long_term_effect\": 0.5\n    },\n    {\n      \"id\": \"mem_woman_tilts_head\",\n      \"desc\": \"The woman in the back booth shifted her weight and tilted her head, watching the bartender's movement. She's tracking the power dynamic, not just the conflict.\",\n      \"date\": \"2023-10-27T23:50:00Z\",\n      \"feelings\": [\"paranoid\", \"intrigued\"],\n      \"long_term_effect\": 0.4\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is the real obstacle now. He's decided to protect the mark, making him the new primary target.\",\n    \"The mark is scared and relying on the bartender for safety. His sigh is a victory, but the game has changed.\",\n    \"The woman is too interested. She's not just a bystander; she's analyzing the situation like a player.\"\n  ],\n  \"internal_monologue\": \"Perfect. The bartender took the bait. He thinks he's in control now, standing guard. But he just made himself the center of the game. The mark is trembling, a little sigh of fear. And the woman... she's studying us. Is she with him? Cops? Just a freak like me? Doesn't matter. The board is set. Time to see how loyal this bartender really is, or how easily he breaks.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"e94848c3-0c85-479b-8bce-c33f2a16fdfb\", \"timestamp\": \"2026-04-04T02:45:20.754871\", \"body\": {\"head\": \"Tilts very slightly, chin pointing towards the bartender\", \"neck\": \"Relaxed, but muscles subtly tensed\", \"eyes\": \"Locked onto the bartender's gaze, unblinking and intense\", \"mouth\": \"Forms a faint, slow, unsettling smile that doesn't reach the eyes\", \"torso\": \"Leans forward an inch over the bar, invading the space\", \"arm1\": \"Idle\", \"hand1\": \"Idle\", \"arm2\": \"Idle\", \"hand2\": \"Idle\", \"leg1\": \"Idle\", \"foot1\": \"Idle\", \"leg2\": \"Idle\", \"foot2\": \"Idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "tick_id": "1f5a800f-4213-4746-9818-3fee875e2642",
+  "timestamp": "2026-04-04T01:01:47.029204",
+  "npc": "DanDan",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The woman in the booth has frozen completely at your stare. Her eyes are locked on yours, wide and unblinking. Her knuckles are white around her glass. The businessman remains motionless, staring at his whiskey, unaware of the silent exchange happening behind him. The bartender has moved slightly closer, now about halfway down the bar, still polishing a glass but his movements have slowed, his eyes occasionally flicking between you and the woman.",
+    "hearing": "The slow saxophone continues, the notes hanging in the air. The businessman's shallow breathing is the closest sound. The woman's whispered 'shit' was barely audible but reached you clearly. The soft hum of the refrigerator continues. Your own fingers have stopped drumming on the bar, leaving a brief silence before the ambient noise fills in.",
+    "feel": "The cool metal of the bar counter against your thigh where you lean. Your smirk has relaxed back to a neutral expression, but your jaw remains tight. Your right hand in your pocket feels warm, fingers now completely still. The tension in your shoulders has eased slightly as you hold your position.",
+    "smell": "The whiskey scent remains strong, mixed with the businessman's cologne. The faint smell of stale beer from the empty glass nearby. A whiff of lemon cleaner from the bar surface where it was recently wiped.",
+    "taste": "Dry air, still with that metallic hint. Your mouth feels slightly dry from holding the smirk."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_dandan_04",
+      "desc": "The woman in the booth is completely frozen, staring at me with wide, unblinking eyes. Her knuckles are white around her glass. The businessman remains oblivious, motionless. The bartender has moved closer and is watching us, his movements slowed. The tension is palpable, held in the silence between saxophone notes.",
+      "date": "2023-10-27T02:18:00Z",
+      "feelings": [
+        "paranoid",
+        "assessed",
+        "pushed"
+      ],
+      "long_term_effect": "The woman's reaction confirms her as a direct witness and potential threat. The bartender's increased vigilance is a new complication.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The woman is terrified but locked on. She's not going to look away or intervene unless I move. She's a statue of fear.",
+    "The businessman is a perfect, oblivious mark. His distress is a wall between him and the world.",
+    "The bartender is now a factor. He's close enough to see and hear trouble. The game just got a referee."
+  ],
+  "internal_monologue": "She's frozen solid. Good. Fear is a better lock than any door. The mark hasn't twitched. The music's dragging everything out. Bartender's getting curious... too curious. Can't do anything flashy now. Too many eyes. But standing here doing nothing is its own kind of move. Let them sweat. Let them wonder what the guy in the hoodie is planning. Sometimes the threat is louder when it's silent.",
+  "body_actions": {
+    "head": "Tilts very slightly, almost imperceptibly, to one side, maintaining direct eye contact with the woman.",
+    "neck": "Tense, holding the head perfectly still.",
+    "eyes": "Unblinking, locked on the woman's eyes with an intense, predatory stare.",
+    "mouth": "Neutral, a faint, cold smirk playing at the very corners.",
+    "torso": "Leans slightly against the bar counter, relaxed but coiled.",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "Slowly closes into a fist inside the hoodie pocket.",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"1f5a800f-4213-4746-9818-3fee875e2642\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_dandan_04\",\n      \"desc\": \"The woman in the booth is completely frozen, staring at me with wide, unblinking eyes. Her knuckles are white around her glass. The businessman remains oblivious, motionless. The bartender has moved closer and is watching us, his movements slowed. The tension is palpable, held in the silence between saxophone notes.\",\n      \"date\": \"2023-10-27T02:18:00Z\",\n      \"feelings\": [\"paranoid\", \"assessed\", \"pushed\"],\n      \"long_term_effect\": \"The woman's reaction confirms her as a direct witness and potential threat. The bartender's increased vigilance is a new complication.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The woman is terrified but locked on. She's not going to look away or intervene unless I move. She's a statue of fear.\",\n    \"The businessman is a perfect, oblivious mark. His distress is a wall between him and the world.\",\n    \"The bartender is now a factor. He's close enough to see and hear trouble. The game just got a referee.\"\n  ],\n  \"internal_monologue\": \"She's frozen solid. Good. Fear is a better lock than any door. The mark hasn't twitched. The music's dragging everything out. Bartender's getting curious... too curious. Can't do anything flashy now. Too many eyes. But standing here doing nothing is its own kind of move. Let them sweat. Let them wonder what the guy in the hoodie is planning. Sometimes the threat is louder when it's silent.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"1f5a800f-4213-4746-9818-3fee875e2642\",\n    \"timestamp\": \"2026-04-04T01:01:47.029204\",\n    \"body\": {\n        \"head\": \"Tilts very slightly, almost imperceptibly, to one side, maintaining direct eye contact with the woman.\",\n        \"neck\": \"Tense, holding the head perfectly still.\",\n        \"eyes\": \"Unblinking, locked on the woman's eyes with an intense, predatory stare.\",\n        \"mouth\": \"Neutral, a faint, cold smirk playing at the very corners.\",\n        \"torso\": \"Leans slightly against the bar counter, relaxed but coiled.\",\n        \"arm1\": \"idle\",\n        \"hand1\": \"idle\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"Slowly closes into a fist inside the hoodie pocket.\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

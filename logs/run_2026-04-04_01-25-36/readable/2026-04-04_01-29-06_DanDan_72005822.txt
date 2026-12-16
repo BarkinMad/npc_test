@@ -1,0 +1,42 @@
+============================================================
+  TICK: 72005822   |   NPC: DanDan   |   2026-04-04T01:29:06.612292
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender continues to dry a glass with a white cloth. The businessman at the bar has not moved, his phone remains face-down. The woman in the back booth is leaning forward over the table, her head tilted down. Her fingers are tapping on the table surface.
+  HEARING    The low hum of the bar's ventilation system. The soft clink of glass from the bartender. The faint, irregular tapping sound from the back booth.
+  FEEL       The cool, slightly damp air from the entrance door behind him. The firm, slightly sticky floor under his shoes.
+  SMELL      The lingering scent of stale beer, disinfectant, and faint cologne.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_tapping_watching
+  Memory   : The woman in the back booth is tapping her fingers, leaning forward, head down. She's not just alert; she's actively monitoring something—probably me. The tapping is irregular, like a signal or nervous energy. She's a potential complication.
+  Date     : 2025-04-11T23:48:00Z
+  Feelings : ['paranoid', 'irritated', 'assessing']
+  Effect   : 0.3
+
+  ID       : mem_bar_stasis
+  Memory   : The bar is frozen. Bartender still drying the same glass, motionless. Businessman hasn't moved an inch. The whole scene feels like a paused video. The only movement is the woman's tapping and the draft from the door.
+  Date     : 2025-04-11T23:48:00Z
+  Feelings : ['uneasy', 'suspicious', 'bored']
+  Effect   : 0.2
+
+[ OPINIONS FORMED ]
+  1. The woman is too focused. She's not just a casual patron; she's watching something specific, and I'm likely the target. Could be a cop, a rival, or just a nosy civilian. Either way, she's a problem.
+  2. The stillness of the bartender and the mark is unnatural. It feels staged, like I'm being set up or observed. My paranoia is spiking, but maybe that's exactly what someone wants.
+  3. The tapping from the booth is grating. It's the only real sound. It feels like a countdown or a distraction. I need to decide if I confront the situation or abort the plan on the mark.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, this is getting weird. The mark is a statue. The bartender's a statue. But the woman... she's live. Tapping, watching. She knows I'm here. Is she with him? Waiting for me to make a move? This feels like a trap. Or maybe I'm just seeing patterns where there aren't any. But that's how they get you—you doubt your own instincts. No. The air's wrong. The vibe is off. Time to pivot. Maybe the woman is the new game. Or maybe it's time to just... disappear. See what happens when I break the script."
+
+[ BODY ACTIONS ]
+  HEAD       turns slowly to the left, scanning the room's perimeter
+  NECK       tense, muscles slightly corded
+  EYES       darting between the woman in the booth, the businessman, and the bartender, pupils slightly dilated
+  MOUTH      set in a thin, tight line
+  TORSO      leans back slightly from the bar, creating distance
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

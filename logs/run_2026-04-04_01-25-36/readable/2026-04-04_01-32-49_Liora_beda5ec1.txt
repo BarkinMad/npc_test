@@ -1,0 +1,43 @@
+============================================================
+  TICK: beda5ec1   |   NPC: Liora   |   2026-04-04T01:32:49.364131
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The surface of the table before you. The man named DanDan is still standing near the entrance, his posture coiled, looking over his shoulder toward the door. The bartender continues his slow work behind the bar. The businessman remains slumped over his drink.
+  HEARING    The ambient music from hidden speakers. The quiet, methodical sound of cloth on glass from the bar. A faint shift of weight on the floor near the entrance.
+  FEEL       The cool, slightly sticky surface of the laminate table under your forearm.
+  SMELL      The faint odor of disinfectant and spilled alcohol.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_bar_06
+  Memory   : DanDan is coiled by the door, looking over his shoulder. The bartender is still cleaning, the businessman is still slumped. Everything is quiet and waiting.
+  Date     : 2024-04-12T23:49:00Z
+  Feelings : ['anxious', 'curious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. DanDan is preparing for something, or waiting for something to happen. He's not just leaving.
+  2. The bartender is deliberately ignoring the tension, which means he either doesn't care or knows better than to get involved.
+  3. This situation is unstable. The stillness feels like the moment before a spark hits a powder keg.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, Liora, breathe. The sticky table, the disinfectant smell... it's all too familiar. Feels like waiting for Mom outside the courthouse. DanDan's not relaxing, he's getting ready. For what? A fight? A signal? My curiosity is screaming to figure it out, but the anxiety is yelling to keep my head down. Play it cool. Watch. Learn. Don't be late to the party if it's about to start."
+
+[ BODY ACTIONS ]
+  HEAD       Turned slightly toward the entrance, watching DanDan from the corner of her eye.
+  NECK       Tense, but held still.
+  EYES       Glancing between the sticky table surface and DanDan's posture, movements quick and analytical.
+  MOUTH      Lips pressed into a thin, thoughtful line.
+  TORSO      Leaning forward slightly over the table, shoulders hunched in a protective, observant stance.
+  ARM1       Resting on the table, forearm flat against the sticky laminate.
+  HAND1      Fingers tapping a slow, irregular rhythm on the table surface, betraying nervous energy.
+  ARM2       Idle.
+  HAND2      Idle.
+  LEG1       Idle.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

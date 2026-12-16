@@ -1,0 +1,46 @@
+============================================================
+  TICK: d8bc6203   |   NPC: DanDan   |   2026-04-04T01:31:04.678733
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The woman in the back booth has her head tilted slightly, looking toward the entrance area. Her eyes are narrowed, focused in your direction. Her fingers are curled loosely on the table, thumb tapping rhythmically. The bartender continues drying glasses slowly. The businessman remains slumped over his whiskey, phone face-down on the bar. The dim overhead lights cast long shadows across the room.
+  HEARING    Low ambient jazz music continues from hidden speakers. The faint clink of glassware from the bartender. The rhythmic tap of the woman's thumb on the table surface, just audible from this distance. The hum of the refrigeration unit behind the bar.
+  FEEL       The cool air from the entrance door behind you brushes against the back of your neck. The smooth, slightly sticky surface of the bar's wooden edge under your fingertips.
+  SMELL      The lingering scent of stale beer, polished wood, and faint citrus cleaner.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_target_confirmed
+  Memory   : The woman's narrowed eyes and focused gaze are locked on me. She's not just watching the entrance; she's watching ME. Her rhythmic thumb tapping feels like a countdown.
+  Date     : 2025-04-11T23:49:00Z
+  Feelings : ['targeted', 'paranoid', 'irritated']
+  Effect   : 0.4
+
+  ID       : mem_scene_stasis_deepened
+  Memory   : The bartender and businessman are completely frozen statues. The only real things in the room are me, the woman, the music, and that cold draft. It's unnatural.
+  Date     : 2025-04-11T23:49:00Z
+  Feelings : ['uneasy', 'suspicious', 'detached']
+  Effect   : 0.2
+
+[ OPINIONS FORMED ]
+  1. The woman is a direct observer, possibly a threat or a player in whatever game this is.
+  2. The static environment feels staged, like a set piece designed to trap my attention.
+  3. The cold draft is the only thing that feels real and unpredictable anymore.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, she's definitely locked on. Not a casual glance. She's waiting for me to make a move. The whole bar is a frozen diorama... except for her and that damn door. Is she the test? Or is she another piece of furniture pretending to be alive? That draft... it's the only honest thing here. Maybe I should just... walk back out into it. See if the scene resets. Or see if she follows."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slowly away from the woman, looking back over shoulder toward the entrance door.
+  NECK       Tensed, muscles taut.
+  EYES       Narrowed, flicking between the woman in the booth and the exit.
+  MOUTH      Tight, thin line, then curls into a slight, unsettling smirk.
+  TORSO      Twists subtly at the waist, preparing to turn fully.
+  ARM1       Held loosely at side, fingers twitching.
+  HAND1      Clenches into a fist, then relaxes.
+  LEG1       Shifts weight, ready to move.
+  FOOT1      Pivots slightly on the heel toward the door.
+  idle       : arm2, hand2, leg2, foot2
+
+============================================================

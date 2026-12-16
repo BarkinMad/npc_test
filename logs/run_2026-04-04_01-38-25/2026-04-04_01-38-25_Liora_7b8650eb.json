@@ -1,0 +1,64 @@
+{
+  "tick_id": "7b8650eb-5eee-404a-8c7d-70d22d2342e5",
+  "timestamp": "2026-04-04T01:38:25.534330",
+  "npc": "Liora",
+  "situation": "liora_bar",
+  "sensory_input": {
+    "situation_name": "liora_bar",
+    "sight": "You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room \u2014 the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in \u2014 dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He is not looking at the bartender. He is looking at the businessman.",
+    "hearing": "Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.",
+    "feel": "The booth seat under you, slightly worn vinyl. Drink cool in your hand.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Your drink."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_001",
+      "desc": "Observed a young man in a worn hoodie enter the bar late at night. He stopped just inside the door and is intently watching the heavyset businessman at the bar, not the bartender.",
+      "date": "2024-05-15T23:47:00Z",
+      "feelings": [
+        "curious",
+        "slightly anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's entrance feels purposeful, not casual. His focus on the businessman suggests a specific intent, which puts me on edge.",
+    "The atmosphere in the bar just shifted from quiet to tense."
+  ],
+  "internal_monologue": "Huh. New guy. Doesn't look like he's here for a drink. He's zeroed in on the suit at the bar like a hawk. Mom's voice in my head: 'Mind your business, Liora.' But my business is figuring out why things are the way they are. That's a puzzle. Is he waiting for him? Owing him? This feels like the start of something... not good. My drink's getting warm. Should I leave? No. Too curious. And too late to clock in anywhere now anyway.",
+  "body_actions": {
+    "head": "tilted slightly, observing the doorway and the young man",
+    "neck": "tense, but held still",
+    "eyes": "narrowed, fixed on the young man, then flicking to the businessman and back",
+    "mouth": "pursed in a thin line of concentration",
+    "torso": "leaning forward slightly against the booth table",
+    "arm1": "resting on the table near the drink",
+    "hand1": "tapping a slow, quiet rhythm on the tabletop with her fingers",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\"tick_id\": \"7b8650eb-5eee-404a-8c7d-70d22d2342e5\", \"memories_updated\": [{\"id\": \"mem_001\", \"desc\": \"Observed a young man in a worn hoodie enter the bar late at night. He stopped just inside the door and is intently watching the heavyset businessman at the bar, not the bartender.\", \"date\": \"2024-05-15T23:47:00Z\", \"feelings\": [\"curious\", \"slightly anxious\"], \"long_term_effect\": \"low\"}], \"opinions_formed\": [\"The young man's entrance feels purposeful, not casual. His focus on the businessman suggests a specific intent, which puts me on edge.\", \"The atmosphere in the bar just shifted from quiet to tense.\"], \"internal_monologue\": \"Huh. New guy. Doesn't look like he's here for a drink. He's zeroed in on the suit at the bar like a hawk. Mom's voice in my head: 'Mind your business, Liora.' But my business is figuring out why things are the way they are. That's a puzzle. Is he waiting for him? Owing him? This feels like the start of something... not good. My drink's getting warm. Should I leave? No. Too curious. And too late to clock in anywhere now anyway.\"}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"7b8650eb-5eee-404a-8c7d-70d22d2342e5\", \"timestamp\": \"2026-04-04T01:38:25.534330\", \"body\": {\"head\": \"tilted slightly, observing the doorway and the young man\", \"neck\": \"tense, but held still\", \"eyes\": \"narrowed, fixed on the young man, then flicking to the businessman and back\", \"mouth\": \"pursed in a thin line of concentration\", \"torso\": \"leaning forward slightly against the booth table\", \"arm1\": \"resting on the table near the drink\", \"hand1\": \"tapping a slow, quiet rhythm on the tabletop with her fingers\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

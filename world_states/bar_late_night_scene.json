@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "name": "bar_late_night",
+  "description": "A quiet bar in the city, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back.",
+  "ambient_sounds": "Quiet, slow jazz playing low. Clinking of glasses.",
+  "ambient_smells": "Stale beer, old wood, faint smoke.",
+  "temperature": "cool, air-conditioned",
+  "zones": {
+    "entrance": {
+      "name": "Entrance",
+      "description": "The front door area. Dimly lit.",
+      "connected_to": ["bar_area"]
+    },
+    "bar_area": {
+      "name": "Bar Area",
+      "description": "The main wooden bar. Bartender works here.",
+      "connected_to": ["entrance", "back_booths"]
+    },
+    "back_booths": {
+      "name": "Back Booths",
+      "description": "Darker, quieter seating at the back of the room.",
+      "connected_to": ["bar_area"]
+    }
+  },
+  "visibility_graph": {
+    "entrance": ["bar_area"],
+    "bar_area": ["entrance", "back_booths"],
+    "back_booths": ["bar_area"]
+  }
+}

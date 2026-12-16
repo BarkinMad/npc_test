@@ -1,0 +1,88 @@
+{
+  "tick_id": "6082660b-c695-4ae9-9e98-552b26a04058",
+  "timestamp": "2026-04-04T02:39:46.450516",
+  "npc": "DanDan",
+  "situation": "the_mark",
+  "sensory_input": {
+    "situation_name": "the_mark",
+    "sight": "A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar \u2014 a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.",
+    "hearing": "Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.",
+    "feel": "Cool air. The door just closed behind you. Your eyes are still adjusting.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Nothing yet."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_enter_bar",
+      "desc": "Entered a quiet, mostly empty bar late at night. The lighting was dim and amber. A heavyset businessman in his 50s was sitting alone at the bar, nursing a whiskey and looking distracted. He had an expensive watch and his phone was face-down on the bar.",
+      "date": "2023-10-27T23:45:00Z",
+      "feelings": [
+        "curious",
+        "calculating"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_observe_mark",
+      "desc": "The man at the bar hasn't looked up since I entered. He seems tired, distracted, and possibly vulnerable. His expensive watch and suit jacket suggest he has money. He's a perfect mark.",
+      "date": "2023-10-27T23:46:00Z",
+      "feelings": [
+        "opportunistic",
+        "amused"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    {
+      "target": "The businessman",
+      "opinion": "He's tired, distracted, and probably had a long day. His guard is down. The expensive watch means he's got disposable income or wants to look like he does. Perfect target for a little game.",
+      "confidence": 0.85
+    },
+    {
+      "target": "The environment",
+      "opinion": "Quiet, dim, the bartender isn't paying attention. It's an ideal setting. No witnesses, easy to control the narrative. Feels like a stage just waiting for a performance.",
+      "confidence": 0.9
+    }
+  ],
+  "internal_monologue": "Perfect. Just perfect. A lonely, tired man with a shiny watch. He hasn't even noticed me yet. His phone is right there... face down. Probably waiting for a call that isn't coming. The bartender couldn't care less. This is almost too easy. Let's see what kind of story he's telling himself. A failed deal? A fight with the wife? Doesn't matter. He's radiating 'please distract me.' And I'm so happy to oblige. Time to turn on the charm. A little concern, a little shared commiseration about late nights... see how deep the rabbit hole goes.",
+  "body_actions": {
+    "head": "tilts slightly to the side, observing the businessman with a faint, unreadable expression",
+    "neck": "relaxed, but subtly tense as if ready to move",
+    "eyes": "narrowed slightly, scanning the businessman's posture, watch, and phone, then darting once to the bartender",
+    "mouth": "curls into a small, unsettling half-smile",
+    "torso": "leans forward just a bit, closing the distance without being overt",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"6082660b-c695-4ae9-9e98-552b26a04058\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_enter_bar\",\n      \"desc\": \"Entered a quiet, mostly empty bar late at night. The lighting was dim and amber. A heavyset businessman in his 50s was sitting alone at the bar, nursing a whiskey and looking distracted. He had an expensive watch and his phone was face-down on the bar.\",\n      \"date\": \"2023-10-27T23:45:00Z\",\n      \"feelings\": [\"curious\", \"calculating\"],\n      \"long_term_effect\": 0.3\n    },\n    {\n      \"id\": \"mem_observe_mark\",\n      \"desc\": \"The man at the bar hasn't looked up since I entered. He seems tired, distracted, and possibly vulnerable. His expensive watch and suit jacket suggest he has money. He's a perfect mark.\",\n      \"date\": \"2023-10-27T23:46:00Z\",\n      \"feelings\": [\"opportunistic\", \"amused\"],\n      \"long_term_effect\": 0.5\n    }\n  ],\n  \"opinions_formed\": [\n    {\n      \"target\": \"The businessman\",\n      \"opinion\": \"He's tired, distracted, and probably had a long day. His guard is down. The expensive watch means he's got disposable income or wants to look like he does. Perfect target for a little game.\",\n      \"confidence\": 0.85\n    },\n    {\n      \"target\": \"The environment\",\n      \"opinion\": \"Quiet, dim, the bartender isn't paying attention. It's an ideal setting. No witnesses, easy to control the narrative. Feels like a stage just waiting for a performance.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"internal_monologue\": \"Perfect. Just perfect. A lonely, tired man with a shiny watch. He hasn't even noticed me yet. His phone is right there... face down. Probably waiting for a call that isn't coming. The bartender couldn't care less. This is almost too easy. Let's see what kind of story he's telling himself. A failed deal? A fight with the wife? Doesn't matter. He's radiating 'please distract me.' And I'm so happy to oblige. Time to turn on the charm. A little concern, a little shared commiseration about late nights... see how deep the rabbit hole goes.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"6082660b-c695-4ae9-9e98-552b26a04058\",\n  \"timestamp\": \"2026-04-04T02:39:46.450516\",\n  \"body\": {\n    \"head\": \"tilts slightly to the side, observing the businessman with a faint, unreadable expression\",\n    \"neck\": \"relaxed, but subtly tense as if ready to move\",\n    \"eyes\": \"narrowed slightly, scanning the businessman's posture, watch, and phone, then darting once to the bartender\",\n    \"mouth\": \"curls into a small, unsettling half-smile\",\n    \"torso\": \"leans forward just a bit, closing the distance without being overt\",\n    \"arm1\": \"idle\",\n    \"hand1\": \"idle\",\n    \"arm2\": \"idle\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

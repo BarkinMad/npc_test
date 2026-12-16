@@ -1,0 +1,35 @@
+============================================================
+  TICK: 6346cc12   |   NPC: Liora   |   2026-04-04T00:56:55.920598
+  SCENE: Liora Bar 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room — the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in — dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He's not looking at the bartender. He's looking at the businessman. Something about the way he's standing doesn't sit right.
+  HEARING    Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.
+  FEEL       The booth seat under you, slightly worn vinyl. Tired from a long day. Drink cool in your hand.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Your drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_01
+  Memory   : In a quiet bar, saw a young man in a hoodie enter and fixate on a heavyset businessman at the bar. His posture seemed tense and off.
+  Date     : 2024-05-27T23:45:00Z
+  Feelings : ['Anxious', 'Curious']
+  Effect   : Low
+
+[ OPINIONS FORMED ]
+  1. The young man seems on edge, maybe looking for trouble. The businessman looks like an easy, distracted target. This could get messy.
+
+[ INTERNAL MONOLOGUE ]
+  "Great. Just what I need after a long shift. A kid who looks like he's about to do something stupid. My mother's voice in my head says 'don't get involved, it's not your problem.' But the way he's staring... it's not right. Should I say something to the bartender? Mind my own business? Ugh. Maybe I'll just watch. Finish my drink and see what happens."
+
+[ BODY ACTIONS ]
+  HEAD       turned slightly toward the door, tracking the young man's movements
+  NECK       tense
+  EYES       narrowed, fixed on the interaction between the young man and the businessman
+  MOUTH      set in a thin, concerned line
+  TORSO      leaned forward slightly in the booth
+  HAND1      holding the drink, fingers tightening slightly around the glass
+  idle       : arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

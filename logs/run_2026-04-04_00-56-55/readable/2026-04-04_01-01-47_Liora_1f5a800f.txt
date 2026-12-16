@@ -1,0 +1,39 @@
+============================================================
+  TICK: 1f5a800f   |   NPC: Liora   |   2026-04-04T01:01:47.029204
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man has stopped drumming his fingers on the bar. His smirk faded as quickly as it appeared, replaced by a cold, neutral expression. He's still staring directly at you, his gaze unwavering. His hand remains in his pocket. The businessman continues to stare blankly at his whiskey, completely oblivious. The bartender has moved closer, now standing about ten feet away, watching the young man with subtle suspicion while pretending to polish glasses.
+  HEARING    The slow jazz saxophone continues. The businessman lets out another quiet sigh. The refrigerator hums steadily. Your own breathing sounds loud in your ears as you realize you've been holding it. The young man's fingers stopped tapping, leaving a noticeable gap in the soundscape.
+  FEEL       Your grip on the glass is so tight your hand is starting to ache. The condensation has made your palm slippery. Your legs are still tense, ready to spring up. The vinyl booth creaks again as you shift your weight slightly, unable to remain completely still. Your heart is pounding against your ribs.
+  SMELL      Whiskey scent is still strong. The lemon cleaner smell from the bar. Your own drink's aroma - gin and tonic - rising from your glass.
+  TASTE      The bitterness of the warm gin is strong on your tongue. You realize you haven't taken a sip in over a minute.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_04
+  Memory   : The young man stopped drumming his fingers and his smirk faded. His hand is still in his pocket, and he's staring directly at me with a cold, neutral expression. The bartender has moved closer, watching him suspiciously.
+  Date     : 2024-05-27T23:46:00Z
+  Feelings : ['Anxious', 'Curious']
+  Effect   : Low
+
+[ OPINIONS FORMED ]
+  1. The young man is deliberately trying to intimidate or communicate something to me.
+  2. The bartender is aware of the potential threat and is subtly positioning himself.
+  3. The businessman is completely unaware of the danger he's in, which makes him vulnerable.
+
+[ INTERNAL MONOLOGUE ]
+  "He's staring at me now. Why? Does he think I saw something? Or is he warning me to stay out of it? The bartender sees it too. My hand is cramping from gripping the glass so tight. I need to stay calm, but I'm ready to move if this escalates. What's in his pocket? A weapon? My curiosity is fighting with my anxiety. I want to know what's happening, but I don't want to get hurt."
+
+[ BODY ACTIONS ]
+  HEAD       Turns very slightly to maintain a better peripheral view of the young man and the bartender
+  NECK       Stiff, tendons slightly taut
+  EYES       Flick between the young man and the bartender, then down to her own drink, in a short, anxious cycle
+  MOUTH      Lips pressed into a thin line, corners slightly downturned
+  TORSO      Leaning forward a few inches, coiled and ready to move
+  HAND1      Slowly, deliberately loosens her grip on the glass, flexing her fingers once to relieve the cramp
+  LEG1       Tense, foot planted firmly on the floor
+  LEG2       Tense, foot planted firmly on the floor
+  idle       : arm1, arm2, hand2, foot1, foot2
+
+============================================================

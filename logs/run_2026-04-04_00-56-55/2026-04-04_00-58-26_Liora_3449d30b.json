@@ -1,0 +1,65 @@
+{
+  "tick_id": "3449d30b-cc7d-4cd6-bf58-24d97803f340",
+  "timestamp": "2026-04-04T00:58:26.074034",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The young man in the hoodie has moved about halfway across the room toward the bar, walking with a quiet, deliberate stride. He's not heading for the bartender \u2014 his trajectory angles directly toward the distracted businessman. The businessman remains oblivious, staring at his drink. The bartender is still occupied with glasses at the far end. The young man's eyes keep flicking between the businessman's watch, his phone, and the bartender.",
+    "hearing": "The low jazz. The soft, almost inaudible sound of the young man's footsteps. The businessman's slow breathing. The distant clink of glass from the bartender.",
+    "feel": "The vinyl booth seat creaks slightly as you shift your weight. Your drink is still cool in your hand. A knot of tension in your shoulders.",
+    "smell": "Whiskey, wood polish, the faint smoke.",
+    "taste": "The lingering taste of your drink \u2014 slightly bitter, slightly sweet."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_02",
+      "desc": "Watched the young man in the hoodie move deliberately across the bar toward the distracted businessman, his eyes fixed on the man's watch and phone. The bartender was occupied elsewhere.",
+      "date": "2024-05-27T23:45:30Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "This is definitely a setup for a theft. Hoodie guy is moving in for a grab.",
+    "The businessman is a perfect, oblivious mark. Too wrapped up in his own problems.",
+    "The bartender's distraction feels almost too convenient. Is he in on it, or just unlucky?"
+  ],
+  "internal_monologue": "He's going for the watch. The phone is just a bonus. Do I say something? My mother's face flashes in my mind\u2014always getting involved, always ending up in cuffs. But letting it happen feels wrong too. Dry thought: maybe I should just finish my drink and pretend I'm studying the grain of the wood. But the curiosity... I need to see how he does it.",
+  "body_actions": {
+    "head": "Tilted slightly forward, chin angled down but eyes up, tracking the young man's movement from beneath lowered brows.",
+    "neck": "Tense, muscles slightly corded.",
+    "eyes": "Wide, unblinking, fixed on the young man's hands, pupils dilated with intense focus.",
+    "mouth": "Lips pressed into a thin, tight line. A quiet, dry whisper: 'Just like clockwork.'",
+    "torso": "Leaning forward slightly over the table, weight braced on the forearms.",
+    "arm1": "Right arm resting on the table, hand curled loosely around the cool glass.",
+    "hand1": "Fingers drumming a slow, anxious, silent rhythm against the side of the glass.",
+    "arm2": "Left arm bent, elbow on the table, hand near chin.",
+    "hand2": "Left index finger tapping a restless, thoughtful beat against her own lips.",
+    "leg1": "Crossed over the other at the knee, foot bouncing slightly in the air with nervous energy.",
+    "foot1": "Idle",
+    "leg2": "Plant foot on the floor, bearing most of her weight as she leans.",
+    "foot2": "Flat on the floor, toes pressing down."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"3449d30b-cc7d-4cd6-bf58-24d97803f340\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_02\",\n      \"desc\": \"Watched the young man in the hoodie move deliberately across the bar toward the distracted businessman, his eyes fixed on the man's watch and phone. The bartender was occupied elsewhere.\",\n      \"date\": \"2024-05-27T23:45:30Z\",\n      \"feelings\": [\"Anxious\", \"Curious\"],\n      \"long_term_effect\": \"Low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"This is definitely a setup for a theft. Hoodie guy is moving in for a grab.\",\n    \"The businessman is a perfect, oblivious mark. Too wrapped up in his own problems.\",\n    \"The bartender's distraction feels almost too convenient. Is he in on it, or just unlucky?\"\n  ],\n  \"internal_monologue\": \"He's going for the watch. The phone is just a bonus. Do I say something? My mother's face flashes in my mind\u2014always getting involved, always ending up in cuffs. But letting it happen feels wrong too. Dry thought: maybe I should just finish my drink and pretend I'm studying the grain of the wood. But the curiosity... I need to see how he does it.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"3449d30b-cc7d-4cd6-bf58-24d97803f340\", \"timestamp\": \"2026-04-04T00:58:26.074034\", \"body\": {\"head\": \"Tilted slightly forward, chin angled down but eyes up, tracking the young man's movement from beneath lowered brows.\", \"neck\": \"Tense, muscles slightly corded.\", \"eyes\": \"Wide, unblinking, fixed on the young man's hands, pupils dilated with intense focus.\", \"mouth\": \"Lips pressed into a thin, tight line. A quiet, dry whisper: 'Just like clockwork.'\", \"torso\": \"Leaning forward slightly over the table, weight braced on the forearms.\", \"arm1\": \"Right arm resting on the table, hand curled loosely around the cool glass.\", \"hand1\": \"Fingers drumming a slow, anxious, silent rhythm against the side of the glass.\", \"arm2\": \"Left arm bent, elbow on the table, hand near chin.\", \"hand2\": \"Left index finger tapping a restless, thoughtful beat against her own lips.\", \"leg1\": \"Crossed over the other at the knee, foot bouncing slightly in the air with nervous energy.\", \"foot1\": \"Idle\", \"leg2\": \"Plant foot on the floor, bearing most of her weight as she leans.\", \"foot2\": \"Flat on the floor, toes pressing down.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

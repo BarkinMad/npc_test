@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "stm_bar_01",
+      "desc": "In a quiet bar. A young man in a worn hoodie entered and is intently watching a heavyset businessman at the bar.",
+      "date": "2024-04-12T23:45:00Z",
+      "feelings": [
+        "curious",
+        "slightly anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_02",
+      "desc": "The young man in the hoodie is still at the entrance, intently watching the businessman. He seems focused and tense, leaning forward.",
+      "date": "2024-04-12T23:46:00Z",
+      "feelings": [
+        "curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_03",
+      "desc": "The bar is quiet. The bartender is cleaning glasses, and the businessman hasn't moved. The atmosphere feels still and tense.",
+      "date": "2024-04-12T23:46:00Z",
+      "feelings": [
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_04",
+      "desc": "The young man's posture is tense and ready. He scuffed his foot, a small sound of impatience or preparation. The bar's stillness feels like a held breath.",
+      "date": "2024-04-12T23:47:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_05",
+      "desc": "The young man's head is on a slow, deliberate scan of the room. His eyes keep landing on me, the businessman, and the bartender. He's leaning back from the bar now, like he's creating distance or bracing.",
+      "date": "2024-04-12T23:48:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_06",
+      "desc": "DanDan is coiled by the door, looking over his shoulder. The bartender is still cleaning, the businessman is still slumped. Everything is quiet and waiting.",
+      "date": "2024-04-12T23:49:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

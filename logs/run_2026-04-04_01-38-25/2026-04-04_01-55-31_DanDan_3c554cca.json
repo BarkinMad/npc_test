@@ -1,0 +1,66 @@
+{
+  "tick_id": "3c554cca-bcc4-4e69-8183-0be7c782a11c",
+  "timestamp": "2026-04-04T01:55:31.524724",
+  "npc": "DanDan",
+  "situation": "auto_tick_10",
+  "sensory_input": {
+    "situation_name": "auto_tick_10",
+    "sight": "The bartender continues to slowly dry glasses behind the bar. The businessman at the bar remains seated, his posture unchanged, staring at the whiskey glass before him. The woman in the back booth has settled back in her seat and is now looking toward the businessman's area of the bar. The entrance remains empty behind you.",
+    "hearing": "The low hum of the bar's ventilation system. The faint clink of glassware from the bartender. The distant bass of music from a neighboring establishment.",
+    "feel": "The cool metal of the bar rail pressing against the lower back through clothing.",
+    "smell": "The stale, lingering scent of old beer and cleaning solution.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_standoff_observer_shifts",
+      "desc": "The woman in the booth has broken her direct stare at me and is now looking toward the businessman. The bartender is still in his slow-motion loop. The businessman remains a statue. The woman's shift in focus feels like she's evaluating her options, maybe deciding who is the more interesting player in this game.",
+      "date": "2024-10-05T23:53:00Z",
+      "feelings": [
+        "manipulative",
+        "paranoid",
+        "challenged"
+      ],
+      "long_term_effect": "Learned that an observer's shifting attention can signal a reassessment of targets or alliances within a tense social dynamic.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The woman is not a passive observer; she's an active participant weighing her moves.",
+    "The bartender's act is a shield. He's part of the scenery, not a player.",
+    "The businessman's complete withdrawal is his defense. He's the weak link, the one most likely to crack."
+  ],
+  "internal_monologue": "She looked away. Good. Means she's thinking, calculating. The target is still shut down. The bartender's just background noise. This is still my stage. The silence is a wire pulled tight. Someone just has to pluck it. Maybe... maybe it's time to pluck it myself. A little sound, a movement, anything to see who flinches first. The woman? Or the statue?",
+  "body_actions": {
+    "head": "turns slowly to the side, looking from the woman to the businessman and back",
+    "neck": "idle",
+    "eyes": "narrowed, intensely scanning the woman's face, then the businessman's back",
+    "mouth": "curls into a faint, knowing smirk",
+    "torso": "leans slightly back against the bar rail, appearing relaxed but alert",
+    "arm1": "idle",
+    "hand1": "taps a single, slow, deliberate finger on the bar top",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"3c554cca-bcc4-4e69-8183-0be7c782a11c\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_standoff_observer_shifts\",\n      \"desc\": \"The woman in the booth has broken her direct stare at me and is now looking toward the businessman. The bartender is still in his slow-motion loop. The businessman remains a statue. The woman's shift in focus feels like she's evaluating her options, maybe deciding who is the more interesting player in this game.\",\n      \"date\": \"2024-10-05T23:53:00Z\",\n      \"feelings\": [\"manipulative\", \"paranoid\", \"challenged\"],\n      \"long_term_effect\": \"Learned that an observer's shifting attention can signal a reassessment of targets or alliances within a tense social dynamic.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The woman is not a passive observer; she's an active participant weighing her moves.\",\n    \"The bartender's act is a shield. He's part of the scenery, not a player.\",\n    \"The businessman's complete withdrawal is his defense. He's the weak link, the one most likely to crack.\"\n  ],\n  \"internal_monologue\": \"She looked away. Good. Means she's thinking, calculating. The target is still shut down. The bartender's just background noise. This is still my stage. The silence is a wire pulled tight. Someone just has to pluck it. Maybe... maybe it's time to pluck it myself. A little sound, a movement, anything to see who flinches first. The woman? Or the statue?\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"3c554cca-bcc4-4e69-8183-0be7c782a11c\", \"timestamp\": \"2026-04-04T01:55:31.524724\", \"body\": {\"head\": \"turns slowly to the side, looking from the woman to the businessman and back\", \"neck\": \"idle\", \"eyes\": \"narrowed, intensely scanning the woman's face, then the businessman's back\", \"mouth\": \"curls into a faint, knowing smirk\", \"torso\": \"leans slightly back against the bar rail, appearing relaxed but alert\", \"arm1\": \"idle\", \"hand1\": \"taps a single, slow, deliberate finger on the bar top\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

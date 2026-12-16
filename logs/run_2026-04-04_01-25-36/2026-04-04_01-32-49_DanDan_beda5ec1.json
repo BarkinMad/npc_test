@@ -1,0 +1,65 @@
+{
+  "tick_id": "beda5ec1-14f3-440c-93c2-dfe133eeb094",
+  "timestamp": "2026-04-04T01:32:49.364131",
+  "npc": "DanDan",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The bar area ahead, the bartender drying a glass. The businessman at the bar hasn't moved. Liora is still sitting in the back booth, her head lowered slightly, fingers drumming on the table. The entrance door is to your back.",
+    "hearing": "The low hum of the bar's music. The clink of glassware from the bartender. The faint, irregular tapping of fingers on a table surface from the booth area.",
+    "feel": "The cool, dry air of the bar on exposed skin. The slight give of the worn floor mat underfoot.",
+    "smell": "The lingering scent of stale beer and old wood polish.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_woman_lockdown_confirmed",
+      "desc": "Her head is lowered, but her focus is absolute. The drumming fingers are a dead giveaway\u2014she's locked onto me, waiting. This isn't casual observation; it's a stakeout. I'm the subject.",
+      "date": "2025-04-11T23:49:30Z",
+      "feelings": [
+        "targeted",
+        "paranoid",
+        "irritated"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The woman isn't just a complication; she's an active threat. Her posture and behavior scream 'professional watcher' or someone with a very specific, hostile interest in me.",
+    "The static scene with the bartender and businessman is now background noise. The only real dynamic in the room is the silent, tense standoff between me and her."
+  ],
+  "internal_monologue": "Okay. She's not blinking. This is a problem. Do I walk out? That's what she expects. Or do I walk right up to her booth and ask what her deal is? That's more fun. More... unpredictable. Let's see how she handles a direct confrontation. The game just changed.",
+  "body_actions": {
+    "head": "tilts very slightly to one side, a predatory curiosity",
+    "neck": "tense, but held still",
+    "eyes": "locked directly on Liora's eyes from across the room, unblinking",
+    "mouth": "curls into a slow, unsettling, lopsided grin",
+    "torso": "turns to fully face the back booth, abandoning the bar",
+    "arm1": "hangs loosely at side",
+    "hand1": "idle",
+    "arm2": "hangs loosely at side",
+    "hand2": "idle",
+    "leg1": "begins a slow, deliberate stride towards the back booth",
+    "foot1": "places foot down softly, deliberately",
+    "leg2": "follows in a measured pace",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"beda5ec1-14f3-440c-93c2-dfe133eeb094\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_woman_lockdown_confirmed\",\n      \"desc\": \"Her head is lowered, but her focus is absolute. The drumming fingers are a dead giveaway\u2014she's locked onto me, waiting. This isn't casual observation; it's a stakeout. I'm the subject.\",\n      \"date\": \"2025-04-11T23:49:30Z\",\n      \"feelings\": [\"targeted\", \"paranoid\", \"irritated\"],\n      \"long_term_effect\": 0.4\n    }\n  ],\n  \"opinions_formed\": [\n    \"The woman isn't just a complication; she's an active threat. Her posture and behavior scream 'professional watcher' or someone with a very specific, hostile interest in me.\",\n    \"The static scene with the bartender and businessman is now background noise. The only real dynamic in the room is the silent, tense standoff between me and her.\"\n  ],\n  \"internal_monologue\": \"Okay. She's not blinking. This is a problem. Do I walk out? That's what she expects. Or do I walk right up to her booth and ask what her deal is? That's more fun. More... unpredictable. Let's see how she handles a direct confrontation. The game just changed.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"beda5ec1-14f3-440c-93c2-dfe133eeb094\", \"timestamp\": \"2026-04-04T01:32:49.364131\", \"body\": {\"head\": \"tilts very slightly to one side, a predatory curiosity\", \"neck\": \"tense, but held still\", \"eyes\": \"locked directly on Liora's eyes from across the room, unblinking\", \"mouth\": \"curls into a slow, unsettling, lopsided grin\", \"torso\": \"turns to fully face the back booth, abandoning the bar\", \"arm1\": \"hangs loosely at side\", \"hand1\": \"idle\", \"arm2\": \"hangs loosely at side\", \"hand2\": \"idle\", \"leg1\": \"begins a slow, deliberate stride towards the back booth\", \"foot1\": \"places foot down softly, deliberately\", \"leg2\": \"follows in a measured pace\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

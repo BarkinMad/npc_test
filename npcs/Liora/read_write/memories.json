@@ -2,46 +2,145 @@
   "schema_version": 1,
   "memories": [
     {
-      "id": "mem_001",
-      "desc": "Young man entered the bar, looking intently at the heavyset businessman. His posture seemed tense and focused.",
-      "date": "2024-05-17",
+      "id": "m1",
+      "desc": "In a quiet bar, late at night. A young man in a worn hoodie entered and is staring intently at a heavyset businessman nursing a whiskey at the bar.",
+      "date": "2025-05-21T23:45:00Z",
       "feelings": [
-        "alert",
-        "uneasy"
+        "curious",
+        "anxious"
       ],
-      "long_term_effect": "low",
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
       "storage": "STM",
       "significance": 0.5,
-      "freshness": 0.6000000000000001,
+      "freshness": 1.3877787807814457e-16,
       "decay_rate": 0.1,
       "emotional_valence": 0.0,
       "schema_version": 1
     },
     {
-      "id": "mem_002",
-      "desc": "Businessman at the bar appeared lost in thought, nursing a whiskey and unaware of the newcomer's attention.",
-      "date": "2024-05-17",
+      "id": "m1",
+      "desc": "In a quiet bar, late at night. A young man in a worn hoodie entered and is staring intently at a heavyset businessman nursing a whiskey at the bar.",
+      "date": "2025-05-21T23:45:00Z",
       "feelings": [
-        "observant",
-        "concerned"
+        "curious",
+        "anxious"
       ],
-      "long_term_effect": "low",
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
       "storage": "STM",
       "significance": 0.5,
-      "freshness": 0.6000000000000001,
+      "freshness": 0.10000000000000014,
       "decay_rate": 0.1,
       "emotional_valence": 0.0,
       "schema_version": 1
     },
     {
-      "id": "mem_003",
-      "desc": "The young man moved closer to the businessman, standing a few stools away and repeatedly glancing at his wrist and phone. The bartender stopped cleaning to watch him.",
-      "date": "2024-05-17",
+      "id": "m2",
+      "desc": "The young man broke his stare at the businessman to look at the bartender. The businessman turned to face him more directly. The bartender noticed the tension and asked if everything was alright.",
+      "date": "2025-05-21T23:45:05Z",
       "feelings": [
         "anxious",
-        "suspicious"
+        "playful"
       ],
-      "long_term_effect": "low",
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.10000000000000014,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m3",
+      "desc": "The bartender moved to stand near the businessman and young man, wiping the counter. The businessman turned his head away, while the young man maintained his fixed stare.",
+      "date": "2025-05-21T23:45:10Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m4",
+      "desc": "The bartender physically interposed himself between the businessman and the young man. The businessman turned away, breaking the confrontation. The young man's smirk faded as he stared at the bartender's back.",
+      "date": "2025-05-21T23:45:15Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "playful"
+      ],
+      "long_term_effect": "Will remember the bartender's skill at defusing tension. Reinforces observation of non-verbal power dynamics.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m5",
+      "desc": "The bartender stopped his task and turned to face the young man, posture open but expression guarded. The businessman dropped his head briefly, then straightened, gripping his whiskey glass tightly enough to turn his knuckles white.",
+      "date": "2025-05-21T23:45:20Z",
+      "feelings": [
+        "curious",
+        "anxious"
+      ],
+      "long_term_effect": "Adds detail to the bartender's conflict management style and the businessman's stress level.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m6",
+      "desc": "The bartender broke eye contact with the man at the entrance, moved down the bar, and stopped near the businessman. The businessman finally looked up, his shoulders dropping slightly as he made eye contact with the bartender. The man at the entrance kept his unsettling smile, watching.",
+      "date": "2025-05-21T23:45:25Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "Adds to observation of non-verbal communication and power dynamics in tense situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m7",
+      "desc": "The bartender stopped his task, looking between the man at the entrance and the businessman, and placed a glass down with a soft click. The businessman was motionless, fixated on his glass, while the man at the entrance maintained his leaning posture and smirk.",
+      "date": "2025-05-21T23:45:30Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "playful"
+      ],
+      "long_term_effect": "Adds to observation of silent standoffs and the effectiveness of a bartender's subtle interventions.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m8",
+      "desc": "The bartender walked over to the hooded man, wiping the bar in front of him. The man's smirk faded slightly as he looked down at the cloth. The businessman straightened up to watch the interaction.",
+      "date": "2025-05-21T23:45:35Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "playful"
+      ],
+      "long_term_effect": "Adds to observation of how subtle, non-verbal actions can shift power dynamics in tense situations.",
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.7000000000000001,
@@ -50,30 +149,15 @@
       "schema_version": 1
     },
     {
-      "id": "mem_004",
-      "desc": "The businessman remained unaware, sighing and not looking up. The atmosphere felt tense with low jazz and subtle movements.",
-      "date": "2024-05-17",
+      "id": "m9",
+      "desc": "The bartender positioned himself between the hooded man and my booth, his back to me in a defensive posture. He asked the man, 'Everything alright here?' in a low, calm voice. The hooded man's unsettling smile faltered in response.",
+      "date": "2025-05-21T23:45:40Z",
       "feelings": [
-        "concerned",
-        "alert"
+        "anxious",
+        "extremely curious",
+        "extremely playful"
       ],
-      "long_term_effect": "low",
-      "storage": "STM",
-      "significance": 0.5,
-      "freshness": 0.7000000000000001,
-      "decay_rate": 0.1,
-      "emotional_valence": 0.0,
-      "schema_version": 1
-    },
-    {
-      "id": "mem_005",
-      "desc": "The businessman noticed the young man, looking tired and defensive as he covered his phone. The young man didn't respond, his smirk gone. The bartender moved between them, arms crossed.",
-      "date": "2024-05-17",
-      "feelings": [
-        "tense",
-        "apprehensive"
-      ],
-      "long_term_effect": "low",
+      "long_term_effect": "Reinforces observation of the bartender's protective instincts and tactical positioning in tense situations. Adds to understanding of how a calm, direct question can disrupt an aggressor's demeanor.",
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.8,
@@ -82,15 +166,15 @@
       "schema_version": 1
     },
     {
-      "id": "mem_006",
-      "desc": "The young man reached for the businessman's phone. The businessman jerked and covered it protectively. The bartender physically intervened, stepping between them, and told the young man to stop. The businessman scrambled off his stool, putting the bar between them.",
-      "date": "2024-05-17",
+      "id": "m10",
+      "desc": "The bartender stopped polishing glasses and turned to face the hooded man, asking 'You waiting on something?' His voice was firm. The hooded man maintained his silent grin. The businessman squared his shoulders at the bar, and a glass was set down heavily.",
+      "date": "2025-05-21T23:45:45Z",
       "feelings": [
-        "tense",
-        "alarmed",
-        "relieved"
+        "anxious",
+        "extremely curious",
+        "extremely playful"
       ],
-      "long_term_effect": "medium",
+      "long_term_effect": "Highlights the bartender's direct, challenging approach to ambiguous threats. Reinforces the observation that the businessman is preparing for conflict, even while not directly addressed.",
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.9,
@@ -99,15 +183,15 @@
       "schema_version": 1
     },
     {
-      "id": "mem_007",
-      "desc": "The bartender blocked DanDan's path, telling him to leave. The businessman retreated to the wall, fumbling with his phone. The silence was heavy, broken only by music.",
-      "date": "2024-05-17",
+      "id": "m11",
+      "desc": "The bartender's firm question hung in the air. The hooded man's silent grin didn't waver, but his eyes flickered slightly. The businessman squared his shoulders, a heavy glass being set down on the bar with a solid 'thunk' that cut through the low jazz.",
+      "date": "2025-05-21T23:45:50Z",
       "feelings": [
-        "tense",
-        "alarmed",
-        "ready"
+        "anxious",
+        "extremely curious",
+        "extremely playful"
       ],
-      "long_term_effect": "medium",
+      "long_term_effect": "Highlights the use of a definitive sound (the glass) as a punctuation mark in a tense standoff. Reinforces that silence and stillness can be more unnerving than shouting.",
       "storage": "STM",
       "significance": 0.5,
       "freshness": 1.0,

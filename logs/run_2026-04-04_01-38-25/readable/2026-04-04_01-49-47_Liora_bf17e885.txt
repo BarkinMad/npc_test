@@ -1,0 +1,38 @@
+============================================================
+  TICK: bf17e885   |   NPC: Liora   |   2026-04-04T01:49:47.543130
+  SCENE: Auto Tick 7
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man at the bar continues leaning back against his stool, maintaining eye contact. His finger continues its rhythmic tapping on the bar. The businessman a few stools down is still staring at his drink. The bartender has moved to wiping down a section of the bar with a damp cloth.
+  HEARING    The faint, distant bass from a song in another room, the quiet scrape of the bartender's cloth on wood, the soft tap-tap-tap from the bar.
+  FEEL       The cool, condensation-damp surface of the glass against her fingers. The slight stickiness of the laminate table under her forearm.
+  SMELL      Stale beer, artificial lemon cleaner, and the faint, sweet scent of her own perfume.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_007
+  Memory   : The young man maintains his posture and eye contact. His finger-tapping continues, a soft, constant rhythm on the bar. The bartender is cleaning, and the businessman is still frozen. The atmosphere is thick with unspoken tension.
+  Date     : 2024-05-15T23:53:00Z
+  Feelings : ['extremely curious', 'anxious', 'extremely playful']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. This young man is either incredibly patient or incredibly bored. He's not here for a drink, and he's not leaving.
+  2. The bartender's methodical cleaning feels like a deliberate performance of normalcy, ignoring the weird standoff happening in his bar.
+  3. The businessman is a statue. Whatever he's involved in, he's terrified to move a muscle.
+
+[ INTERNAL MONOLOGUE ]
+  "Tap. Tap. Tap. It's like a metronome for this whole strange scene. He's not looking away. Why is he looking at me? Part of me wants to wave, just to see what he'd do. The other part remembers my mother's stories about bars like this. Nothing good happens after midnight. But the curiosity... it's itchy. What's the alloy here? Hardened fear in the businessman, cold, watchful steel in the young man, and me, just... observing the reaction."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly, a quizzical, almost playful angle as she meets the young man's stare.
+  NECK       Tense, but held still.
+  EYES       Widened slightly, intensely focused on the young man's finger tapping on the bar, then flicking up to meet his gaze directly.
+  MOUTH      A faint, dry smirk tugs at one corner. She murmurs under her breath, just loud enough for herself. say: 'Hardness test...'
+  TORSO      Leans forward slightly, propping her weight on her forearm on the table.
+  ARM2       Resting on the table, fingers of her free hand beginning to tap a slow, mirroring rhythm against the laminate surface.
+  HAND2      Tapping fingers in a deliberate, measured counterpoint to the man's tapping.
+  idle       : arm1, hand1, leg1, foot1, leg2, foot2
+
+============================================================

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mem_bar_arrival",
+      "desc": "Entered a quiet, dimly lit bar late at night. Bartender is disengaged. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, wearing an expensive watch, with his phone on the bar.",
+      "date": "2024-10-05T23:45:00Z",
+      "feelings": [
+        "curious",
+        "calculating",
+        "alert"
+      ],
+      "long_term_effect": "A potential target identified in a vulnerable, isolated setting.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.10000000000000014,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_observer",
+      "desc": "A woman with dark hair is seated in a back booth, leaning forward and observing the room intently. She appears to be watching both the businessman and this spot near the entrance. Her posture suggests focused attention.",
+      "date": "2024-10-05T23:46:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued",
+        "on edge"
+      ],
+      "long_term_effect": "Awareness of a potential observer or unknown variable in the environment.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_change",
+      "desc": "The woman in the back booth has stopped drumming her fingers and is now just watching, motionless. Her intense focus feels more deliberate, like she's waiting for something specific to happen.",
+      "date": "2024-10-05T23:47:00Z",
+      "feelings": [
+        "paranoid",
+        "suspicious"
+      ],
+      "long_term_effect": "Increased wariness of being observed or set up.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_stillness",
+      "desc": "The bar has gone unnervingly quiet. The businessman has stopped fidgeting, and even the ambient noise seems to have dropped. The atmosphere feels heavy and charged, like the calm before a storm.",
+      "date": "2024-10-05T23:47:00Z",
+      "feelings": [
+        "on edge",
+        "excited",
+        "calculating"
+      ],
+      "long_term_effect": "Association of sudden stillness in social settings with potential for opportunity or danger.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_charged_silence",
+      "desc": "The bar is dead silent. The businessman is frozen, the woman is frozen, even the bartender's movements feel slow and deliberate. The air feels thick, like everyone is holding their breath. It's too perfect, too staged.",
+      "date": "2024-10-05T23:48:00Z",
+      "feelings": [
+        "paranoid",
+        "excited",
+        "manipulative"
+      ],
+      "long_term_effect": "Deepened belief that extreme stillness in others is a sign of a setup or a psychological game already in play.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_target_lock",
+      "desc": "The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore. What does she want?",
+      "date": "2024-10-05T23:48:00Z",
+      "feelings": [
+        "suspicious",
+        "intrigued",
+        "on edge"
+      ],
+      "long_term_effect": "Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_target_stares_at_bottles",
+      "desc": "The businessman is now staring rigidly at the back of the liquor bottles behind the bar. He's completely still, not even looking at his phone. It's like he's trying to shut out the whole room.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "calculating",
+        "intrigued"
+      ],
+      "long_term_effect": "Noted that extreme withdrawal can be a sign of psychological vulnerability or a deliberate, suspicious act.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_slow_motion",
+      "desc": "The bartender is drying a single glass, moving with an unnerving slowness. It's not casual; it feels like a performance, like he's pretending to be busy while listening to everything.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "paranoid",
+        "suspicious"
+      ],
+      "long_term_effect": "Increased distrust of people who perform mundane tasks with exaggerated care as a cover.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_target_rigid_withdrawal",
+      "desc": "The businessman is now staring rigidly at the back of the liquor bottles, completely still, not even looking at his phone. It's like he's trying to shut out the whole room.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "calculating",
+        "intrigued"
+      ],
+      "long_term_effect": "Noted that extreme withdrawal can be a sign of psychological vulnerability or a deliberate, suspicious act.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_performance",
+      "desc": "The bartender is drying a single glass, moving with an unnerving slowness. It's not casual; it feels like a performance, like he's pretending to be busy while listening to everything.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "paranoid",
+        "suspicious"
+      ],
+      "long_term_effect": "Increased distrust of people who perform mundane tasks with exaggerated care as a cover.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_direct_stare",
+      "desc": "The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore.",
+      "date": "2024-10-05T23:48:00Z",
+      "feelings": [
+        "suspicious",
+        "intrigued",
+        "on edge"
+      ],
+      "long_term_effect": "Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_smirk_tap",
+      "desc": "The woman in the booth is now watching me with a slight smirk and a bouncing foot. She's rotating her glass but not drinking. It feels like she's amused by the situation, maybe by my own stillness, or she's waiting for me to make a move.",
+      "date": "2024-10-05T23:50:00Z",
+      "feelings": [
+        "manipulative",
+        "challenged",
+        "intrigued"
+      ],
+      "long_term_effect": "Noted that amusement and non-verbal cues (smirk, fidgeting) can be a form of psychological engagement or bait.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_waiting_game",
+      "desc": "The woman in the booth is leaning forward, tapping her fingers on the table, her eyes directed at the bar. She's not just watching; she's waiting. For me? For him? Her smirk and fidgeting feel like a cat watching a mouse, but which of us is which?",
+      "date": "2024-10-05T23:51:00Z",
+      "feelings": [
+        "manipulative",
+        "challenged",
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": "Understood that being observed by a seemingly amused third party adds a layer of psychological complexity and potential competition to a situation.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_tension_crescendo",
+      "desc": "The room is frozen. The woman is staring down, the bartender is stuck in a loop, the businessman is a statue. The silence isn't just quiet; it's thick, like a held breath. The tapping is gone. Everyone is waiting for something to break. It's perfect.",
+      "date": "2024-10-05T23:52:00Z",
+      "feelings": [
+        "manipulative",
+        "excited",
+        "paranoid"
+      ],
+      "long_term_effect": "Recognized the psychological power of a prolonged, shared silence as a tool to heighten tension and force others to act.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_standoff_observer_shifts",
+      "desc": "The woman in the booth has broken her direct stare at me and is now looking toward the businessman. The bartender is still in his slow-motion loop. The businessman remains a statue. The woman's shift in focus feels like she's evaluating her options, maybe deciding who is the more interesting player in this game.",
+      "date": "2024-10-05T23:53:00Z",
+      "feelings": [
+        "manipulative",
+        "paranoid",
+        "challenged"
+      ],
+      "long_term_effect": "Learned that an observer's shifting attention can signal a reassessment of targets or alliances within a tense social dynamic.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

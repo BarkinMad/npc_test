@@ -1,0 +1,41 @@
+============================================================
+  TICK: 6346cc12   |   NPC: DanDan   |   2026-04-04T00:56:55.920598
+  SCENE: The Mark 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_dandan_01
+  Memory   : Entered a quiet, dimly lit bar late at night. Bartender was distracted at the far end. One other patron: a heavyset man in his 50s in a suit, wearing an expensive watch, drinking whiskey alone. He seemed lost in thought, not paying attention to his surroundings. His phone was face-down on the bar.
+  Date     : 2023-10-27T02:15:00Z
+  Feelings : ['intrigued', 'calculating', 'slightly amused']
+  Effect   : Potential target identified for observation or a game.
+
+[ OPINIONS FORMED ]
+  1. The man at the bar is distracted and vulnerable. A perfect mark.
+  2. The environment is isolated enough for a test. The bartender isn't watching.
+  3. His expensive watch and suit suggest he has money, but his posture suggests he's tired or troubled. That's a useful combination.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. Just one guy, drowning his sorrows. Expensive taste but sloppy posture. Phone right there, not even looking at it. He's not seeing anything around him. This is too easy. Let's see how far we can go before he even notices I'm here. Should I sit right next to him? Or give him some space first, let him get comfortable being alone? The watch... that's a nice piece. But maybe the phone is the easier play. He's not paying attention. This is going to be fun."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, observing the man from across the room
+  NECK       tenses subtly, ready to move
+  EYES       scan the man, the phone, the watch, and the bartender in a quick, predatory pattern
+  MOUTH      curls into a faint, unsettling smirk
+  TORSO      turns slowly toward the bar, leaning slightly forward
+  ARM1       hangs loosely at side, fingers twitching
+  HAND1      fidgets with the edge of the hoodie pocket
+  LEG1       takes a slow, deliberate step toward the bar
+  FOOT1      places weight on the ball of the foot
+  LEG2       follows, moving with a quiet, cautious stride
+  idle       : arm2, hand2, foot2
+
+============================================================

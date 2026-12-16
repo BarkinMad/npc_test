@@ -1,0 +1,65 @@
+{
+  "tick_id": "ab836592-39c0-472a-be26-b3428216ef9e",
+  "timestamp": "2026-04-04T01:39:59.703926",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "From the back booth vantage point: The entrance area shows a young man in dark clothing leaning casually against the bar several stools away from the businessman. The young man's head is tilted, his eyes moving across the bar area. The businessman remains at the bar, phone face-down, whiskey untouched. The bartender continues drying glasses methodically. The young man's fingers are drumming silently on the bar surface.",
+    "hearing": "Quiet jazz music. The occasional clink of glassware. The low hum of ambient bar noise. No speech.",
+    "feel": "Slightly sticky vinyl of the booth seat against the back of the thighs. Cool surface of the table under the forearm.",
+    "smell": "Old beer, fried food from earlier service, faint cigarette smoke embedded in the upholstery.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_002",
+      "desc": "The young man in dark clothing is now leaning against the bar several stools away from the businessman. He is scanning the room, and his fingers are drumming silently on the bar surface, suggesting impatience or nervous energy.",
+      "date": "2024-05-15T23:48:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's behavior is odd and deliberate; he's not here for a casual drink.",
+    "The businessman seems oblivious or is deliberately ignoring his surroundings, which could be dangerous.",
+    "The atmosphere in the bar feels charged, like something is about to happen."
+  ],
+  "internal_monologue": "Hmm, the kid's fingers are drumming. Nervous tic? He's watching the man at the bar, not the door. This isn't a social call. The businessman hasn't touched his drink... is he waiting for something too? This feels like the prelude to a transaction, or worse. I should stay very still. My curiosity is screaming, but my anxiety is telling me to keep my head down. Play it safe, Liora. Watch and learn, don't get involved.",
+  "body_actions": {
+    "head": "tilted slightly to the side, observing the scene with intense curiosity",
+    "neck": "tense, muscles slightly taut",
+    "eyes": "fixed on the interaction between the young man and the businessman, flicking between them",
+    "mouth": "parted slightly, breath held",
+    "torso": "leaning forward slightly over the table, trying to be inconspicuous",
+    "arm1": "resting on the table, elbow bent",
+    "hand1": "fingers lightly drumming on the sticky vinyl surface, mirroring the young man's nervous energy",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "crossed under the table",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"ab836592-39c0-472a-be26-b3428216ef9e\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_002\",\n      \"desc\": \"The young man in dark clothing is now leaning against the bar several stools away from the businessman. He is scanning the room, and his fingers are drumming silently on the bar surface, suggesting impatience or nervous energy.\",\n      \"date\": \"2024-05-15T23:48:00Z\",\n      \"feelings\": [\"extremely curious\", \"anxious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man's behavior is odd and deliberate; he's not here for a casual drink.\",\n    \"The businessman seems oblivious or is deliberately ignoring his surroundings, which could be dangerous.\",\n    \"The atmosphere in the bar feels charged, like something is about to happen.\"\n  ],\n  \"internal_monologue\": \"Hmm, the kid's fingers are drumming. Nervous tic? He's watching the man at the bar, not the door. This isn't a social call. The businessman hasn't touched his drink... is he waiting for something too? This feels like the prelude to a transaction, or worse. I should stay very still. My curiosity is screaming, but my anxiety is telling me to keep my head down. Play it safe, Liora. Watch and learn, don't get involved.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"ab836592-39c0-472a-be26-b3428216ef9e\", \"timestamp\": \"2026-04-04T01:39:59.703926\", \"body\": {\"head\": \"tilted slightly to the side, observing the scene with intense curiosity\", \"neck\": \"tense, muscles slightly taut\", \"eyes\": \"fixed on the interaction between the young man and the businessman, flicking between them\", \"mouth\": \"parted slightly, breath held\", \"torso\": \"leaning forward slightly over the table, trying to be inconspicuous\", \"arm1\": \"resting on the table, elbow bent\", \"hand1\": \"fingers lightly drumming on the sticky vinyl surface, mirroring the young man's nervous energy\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"crossed under the table\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

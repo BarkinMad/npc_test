@@ -1,0 +1,43 @@
+============================================================
+  TICK: 6082660b   |   NPC: Liora   |   2026-04-04T02:39:46.450516
+  SCENE: Liora Bar
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room — the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in — dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He is not looking at the bartender. He is looking at the businessman.
+  HEARING    Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.
+  FEEL       The booth seat under you, slightly worn vinyl. Drink cool in your hand.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Your drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m1
+  Memory   : In a quiet bar, late at night. A young man in a worn hoodie entered and is staring intently at a heavyset businessman nursing a whiskey at the bar.
+  Date     : 2025-05-21T23:45:00Z
+  Feelings : ['curious', 'anxious']
+  Effect   : Might influence future assumptions about tense social situations.
+
+[ OPINIONS FORMED ]
+  1. The bar is quiet, almost too quiet. The atmosphere feels tense, like something is about to happen.
+  2. The young man who just entered looks out of place and his focus on the businessman is suspicious.
+  3. The businessman seems lost in his own world, unaware he's being watched.
+
+[ INTERNAL MONOLOGUE ]
+  "Hmm. Just wanted a quiet drink to unwind after the shift. Now this. That kid looks... hungry. Not for food. The way he's staring. Reminds me of guys waiting outside the courthouse when Mom was up. All that nervous energy looking for a target. Should I say something? No, mind your own business, Liora. But... the bartender's seen him too. He's stopped polishing that glass. Dry ice clinks in my drink. Just watch. See what the alloy does under stress."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly to the side, observing the young man by the door.
+  NECK       Tense, muscles slightly corded.
+  EYES       Narrowed, darting between the young man and the businessman, analyzing.
+  MOUTH      A thin, thoughtful line. No speech.
+  TORSO      Leans forward slightly in the booth, weight shifting onto elbows.
+  ARM1       Idle.
+  HAND1      Idle.
+  ARM2       Forearm on the table, hand loosely curled around the cool drink glass.
+  HAND2      Fingers tap a slow, rhythmic pattern on the glass.
+  LEG1       Idle.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

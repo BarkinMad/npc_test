@@ -2,7 +2,7 @@
   "world_state_name": "bar_late_night",
   "num_ticks": 5,
   "npcs": [
-    {"name": "DanDan", "starting_situation": "the_mark_01"},
-    {"name": "Liora",  "starting_situation": "liora_bar_01"}
+    {"name": "DanDan", "starting_situation": "the_mark"},
+    {"name": "Liora",  "starting_situation": "liora_bar"}
   ]
 }

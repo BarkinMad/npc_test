@@ -2,15 +2,302 @@
   "schema_version": 1,
   "memories": [
     {
-      "id": "mem_bar_entrance_01",
-      "desc": "Entered a quiet, dimly lit bar late at night. Bartender is distant, cleaning glasses. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, nursing a whiskey. He has an expensive watch and his phone is face-down on the bar.",
-      "date": "2023-10-26T23:45:00Z",
+      "id": "mem_enter_bar",
+      "desc": "Entered a quiet, mostly empty bar late at night. The lighting was dim and amber. A heavyset businessman in his 50s was sitting alone at the bar, nursing a whiskey and looking distracted. He had an expensive watch and his phone was face-down on the bar.",
+      "date": "2023-10-27T23:45:00Z",
       "feelings": [
         "curious",
-        "calculating",
-        "amused"
+        "calculating"
       ],
       "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_observe_mark",
+      "desc": "The man at the bar hasn't looked up since I entered. He seems tired, distracted, and possibly vulnerable. His expensive watch and suit jacket suggest he has money. He's a perfect mark.",
+      "date": "2023-10-27T23:46:00Z",
+      "feelings": [
+        "opportunistic",
+        "amused"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_businessman_notices",
+      "desc": "The businessman turned and looked directly at me, his brow furrowed. He seems to be aware of my presence now, maybe suspicious. The bartender moved closer, watching us both.",
+      "date": "2023-10-27T23:47:00Z",
+      "feelings": [
+        "alert",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.3877787807814457e-16,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_shadow_watcher",
+      "desc": "A figure in the back booth is leaning forward, watching the interaction between me and the businessman. Could be a friend, a threat, or just a curious bystander. Adds another variable.",
+      "date": "2023-10-27T23:47:00Z",
+      "feelings": [
+        "paranoid",
+        "calculating"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.3877787807814457e-16,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_watching",
+      "desc": "The bartender wiped the bar in front of the businessman and glanced at me. He's now a third party aware of the tension. He's not intervening yet, but he's watching.",
+      "date": "2023-10-27T23:48:00Z",
+      "feelings": [
+        "wary",
+        "assessed"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.10000000000000014,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_turns_away",
+      "desc": "The businessman shifted his weight and turned his head away from me after our eye contact. He's trying to disengage, maybe feeling threatened or wanting to avoid confrontation. Shows he's rattled.",
+      "date": "2023-10-27T23:48:00Z",
+      "feelings": [
+        "satisfied",
+        "provoked"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.10000000000000014,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_intervening",
+      "desc": "The bartender has positioned himself directly between me and the businessman, wiping the bar in a deliberate, protective manner. His presence is now a physical barrier, signaling he's ready to intervene if needed.",
+      "date": "2023-10-27T23:49:00Z",
+      "feelings": [
+        "provoked",
+        "assessed"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_tension",
+      "desc": "The businessman's shoulders are visibly tense, and he turned his head away slightly after hearing the glass thump. He's clearly rattled and trying to disengage, maybe feeling cornered or threatened.",
+      "date": "2023-10-27T23:49:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_alert",
+      "desc": "The woman in the back booth has shifted to a more alert posture, still watching intently. Her increased attention suggests she might be more than just a bystander\u2014possibly connected to the businessman or the bartender.",
+      "date": "2023-10-27T23:49:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_assessing",
+      "desc": "The bartender stopped cleaning and turned to lean on the bar, looking directly at me with a steady, neutral, assessing gaze. He's not just watching anymore; he's actively evaluating me.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "provoked",
+        "assessed"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_sighs",
+      "desc": "The businessman let out a long, quiet sigh after the bartender positioned himself. He's tense and trying to calm himself, a clear sign of distress.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_tilts_head",
+      "desc": "The woman in the back booth shifted her weight and tilted her head, watching the bartender's movement. She's tracking the power dynamic, not just the conflict.",
+      "date": "2023-10-27T23:50:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_moves_barrier",
+      "desc": "The bartender deliberately moved to the far end of the bar, placing himself physically between me and the businessman. He's not just watching; he's creating a physical barrier and positioning himself closer to the mark.",
+      "date": "2023-10-27T23:51:00Z",
+      "feelings": [
+        "provoked",
+        "manipulative"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_looks_at_bartender",
+      "desc": "The businessman finally turned his head to look directly at the bartender after he moved. His phone is still face-down. He's seeking reassurance or intervention from the bartender, showing he feels threatened by me.",
+      "date": "2023-10-27T23:51:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_smirk_grows",
+      "desc": "The person in the back booth is now wearing a more pronounced smirk as they watch the bartender reposition himself. They're enjoying the show and the shifting power dynamics.",
+      "date": "2023-10-27T23:51:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_silent_question",
+      "desc": "The bartender stopped drying his glass and looked directly at me, then glanced at the businessman, then back at me with a raised eyebrow. He's asking a silent question, putting the next move on me. He's not just a barrier; he's actively managing the situation and trying to gauge my intent.",
+      "date": "2023-10-27T23:52:00Z",
+      "feelings": [
+        "provoked",
+        "manipulative"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_stares_into_drink",
+      "desc": "The businessman is still staring into his drink, ignoring the bartender's silent signal. He's either trying to pretend nothing is happening or is too scared to look up. He's not seeking reassurance anymore; he's shutting down.",
+      "date": "2023-10-27T23:52:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_watcher_leaning",
+      "desc": "The person in the back booth is still leaning forward, watching. They haven't moved or changed their expression. They're a constant, silent observer, which is starting to feel less like a coincidence and more like a deliberate presence.",
+      "date": "2023-10-27T23:52:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_silent_signal",
+      "desc": "The bartender is wiping the bar deliberately near the businessman, creating a subtle but clear signal of proximity and protection. He's making his presence known without saying a word.",
+      "date": "2023-10-27T23:53:00Z",
+      "feelings": [
+        "provoked",
+        "manipulative"
+      ],
+      "long_term_effect": 0.4,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.6000000000000001,
@@ -19,15 +306,31 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_movement_01",
-      "desc": "Moved closer to the bar. Bartender is now staring directly at me. Businessman's watch and phone are clearly visible from this angle. A young woman in a booth at the back is now visible and seems to be watching me.",
-      "date": "2023-10-26T23:47:00Z",
+      "id": "mem_mark_notices_bartender",
+      "desc": "The businessman's head lifted and his eyes shifted to follow the bartender's movements. He's aware of the bartender's protective stance and is using it as an anchor point, showing he feels safer with the barrier present.",
+      "date": "2023-10-27T23:53:00Z",
       "feelings": [
-        "paranoid",
-        "intrigued",
-        "on_edge"
+        "satisfied",
+        "calculating"
       ],
-      "long_term_effect": 0.2,
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_confronts",
+      "desc": "The bartender has moved directly in front of me, physically blocking my view of the businessman. He's no longer just observing or signaling; he's confronting me directly with a silent, challenging question, forcing the next move to be mine.",
+      "date": "2023-10-27T23:54:00Z",
+      "feelings": [
+        "provoked",
+        "cornered",
+        "calculating"
+      ],
+      "long_term_effect": 0.6,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.7000000000000001,
@@ -36,15 +339,31 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_confrontation_01",
-      "desc": "The businessman finally noticed me standing there. His eyes were red-rimmed and confused. He instinctively covered his phone. He asked if he could help me in a tired, gravelly voice.",
-      "date": "2023-10-26T23:49:00Z",
+      "id": "mem_mark_retreats_further",
+      "desc": "The businessman only glanced sideways at the confrontation before returning to stare at his drink. He's actively ignoring the escalating tension, using his drink as a shield and the bartender as a wall. He's completely shut down.",
+      "date": "2023-10-27T23:54:00Z",
       "feelings": [
-        "manipulative",
-        "on_edge",
-        "intrigued"
+        "satisfied",
+        "manipulative"
       ],
-      "long_term_effect": 0.4,
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_direct_confrontation",
+      "desc": "The bartender verbally confronted me with 'You waiting on something?' His tone was firm, low, and direct. He's no longer just watching or signaling; he's actively challenging me, demanding a response and making his role as protector explicit.",
+      "date": "2023-10-27T23:55:00Z",
+      "feelings": [
+        "provoked",
+        "cornered",
+        "calculating"
+      ],
+      "long_term_effect": 0.6,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.8,
@@ -53,15 +372,14 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_audience_01",
-      "desc": "The bartender is now standing directly across from me, arms crossed, watching intently. The woman in the booth hasn't moved, but her eyes are locked on this interaction. I have an audience.",
-      "date": "2023-10-26T23:49:00Z",
+      "id": "mem_mark_glass_slam_retreat",
+      "desc": "The businessman slammed his glass down firmly on the bar just before the bartender spoke. It was a sharp, definitive sound. Combined with his posture change (feet on the floor), it signals he's bracing himself, ready to react, but he's still using the bartender as his shield.",
+      "date": "2023-10-27T23:55:00Z",
       "feelings": [
-        "paranoid",
-        "excited",
-        "performative"
+        "satisfied",
+        "manipulative"
       ],
-      "long_term_effect": 0.3,
+      "long_term_effect": 0.5,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.8,
@@ -70,13 +388,29 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_confrontation_02",
-      "desc": "Bartender stepped in and said 'That's enough.' His voice was firm and authoritative. The businessman recoiled, pushing his stool back with a loud scrape. The woman in the booth is half-standing, watching intently.",
-      "date": "2023-10-26T23:50:00Z",
+      "id": "mem_bartender_verbal_challenge",
+      "desc": "The bartender directly challenged me with 'You waiting on something?' His voice was firm, low, and left no room for evasion. He's no longer just observing or signaling; he's actively confronting me, forcing my hand and making his role as the protector of the mark explicit and undeniable.",
+      "date": "2023-10-27T23:55:10Z",
       "feelings": [
         "cornered",
-        "frustrated",
-        "amused"
+        "provoked",
+        "calculating"
+      ],
+      "long_term_effect": 0.7,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_silent_approval",
+      "desc": "The businessman didn't move or speak when the bartender challenged me. His deliberate stillness is a form of silent approval and surrender to the bartender's protection. He's handed over all agency, making the bartender the sole point of conflict.",
+      "date": "2023-10-27T23:55:10Z",
+      "feelings": [
+        "amused",
+        "disdainful"
       ],
       "long_term_effect": 0.5,
       "storage": "STM",
@@ -87,15 +421,14 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_physical_01",
-      "desc": "The bartender is very close now, a solid presence radiating heat. My own grin felt forced and stiff. The air felt charged and still.",
-      "date": "2023-10-26T23:50:00Z",
+      "id": "mem_watcher_final_judge",
+      "desc": "The person in the back booth hasn't moved. Their silent, unwavering observation now feels like they are the final judge of this entire interaction, waiting to see how it concludes. Their presence is a constant, unnerving pressure.",
+      "date": "2023-10-27T23:55:10Z",
       "feelings": [
         "paranoid",
-        "on_edge",
-        "calculating"
+        "assessed"
       ],
-      "long_term_effect": 0.4,
+      "long_term_effect": 0.6,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 0.9,
@@ -104,15 +437,15 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_standoff_01",
-      "desc": "The bartender stood his ground, arms crossed, and gave an ultimatum: apologize or leave. His voice was flat and his stare felt like a physical pressure. The businessman was backed against a wall, breathing heavily and clutching his phone in fear. The woman in the booth was fully standing, ready to move.",
-      "date": "2023-10-26T23:51:00Z",
+      "id": "mem_bartender_escalates_to_demand",
+      "desc": "The bartender leaned on the bar, looked directly at me, and demanded a choice: 'Appreciation's fine. Drinking's better. You ordering or just admiring?' He has escalated from a silent challenge to a verbal ultimatum, forcing a public commitment. His 'flat, professional' expression means this is business, not personal, which makes him more dangerous.",
+      "date": "2023-10-27T23:55:20Z",
       "feelings": [
         "cornered",
-        "frustrated",
+        "challenged",
         "calculating"
       ],
-      "long_term_effect": 0.6,
+      "long_term_effect": 0.7,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 1.0,
@@ -121,15 +454,30 @@
       "schema_version": 1
     },
     {
-      "id": "mem_bar_senses_01",
-      "desc": "The air felt thick and hot with tension. I could smell the bartender's soap and coffee scent mixed with the sour fear-sweat from the businessman across the room. My mouth tasted like dry cotton and metal.",
-      "date": "2023-10-26T23:51:00Z",
+      "id": "mem_mark_silent_alignment",
+      "desc": "The businessman turned his head to watch the bartender confront me. His movement, shifting his gaze between us, is a silent but clear alignment with the bartender. He's no longer passive; he's actively observing his protector handle the threat, confirming the bartender's role.",
+      "date": "2023-10-27T23:55:20Z",
+      "feelings": [
+        "amused",
+        "disdainful"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_watcher_unchanging_pressure",
+      "desc": "The figure in the back booth remains motionless in shadow, just watching. Their unwavering, silent observation now feels like a timer has been set. They are waiting for my response to the bartender's ultimatum, applying pressure without moving a muscle.",
+      "date": "2023-10-27T23:55:20Z",
       "feelings": [
         "paranoid",
-        "on_edge",
-        "hyperaware"
+        "assessed"
       ],
-      "long_term_effect": 0.4,
+      "long_term_effect": 0.6,
       "storage": "STM",
       "significance": 0.5,
       "freshness": 1.0,

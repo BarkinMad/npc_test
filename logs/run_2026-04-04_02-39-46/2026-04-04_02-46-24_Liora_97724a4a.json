@@ -1,0 +1,65 @@
+{
+  "tick_id": "97724a4a-a8d3-4bf2-befb-36b369c404b3",
+  "timestamp": "2026-04-04T02:46:24.679264",
+  "npc": "Liora",
+  "situation": "auto_tick_6",
+  "sensory_input": {
+    "situation_name": "auto_tick_6",
+    "sight": "The bartender breaks his gaze with the man at the entrance, takes a step back, and moves down the bar. He stops near the businessman, who finally looks up from his drink. The businessman's shoulders drop slightly as he looks at the bartender. The man at the entrance remains leaning forward, his unsettling smile still fixed in place, now watching the bartender's movement.",
+    "hearing": "The bartender's footsteps. The clink of a glass as the businessman finally sets his drink down on the bar. The faint rustle of clothing from the entrance.",
+    "feel": "The cold, damp surface of the glass under his fingertips. The firm edge of the wooden bar under his elbows.",
+    "smell": "Whiskey, polished wood, and the cool, dry air from the air conditioning vent overhead.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m6",
+      "desc": "The bartender broke eye contact with the man at the entrance, moved down the bar, and stopped near the businessman. The businessman finally looked up, his shoulders dropping slightly as he made eye contact with the bartender. The man at the entrance kept his unsettling smile, watching.",
+      "date": "2025-05-21T23:45:25Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "Adds to observation of non-verbal communication and power dynamics in tense situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is very skilled at reading the room and managing conflict without words.",
+    "The businessman seems to see the bartender as a source of safety or relief.",
+    "The man at the entrance is not just aggressive; he's patient and calculating, waiting to see how the bartender's move plays out."
+  ],
+  "internal_monologue": "Interesting. The bartender's move is subtle but decisive. He's not confronting the guy at the door head-on; he's reinforcing the businessman's position, making him feel protected. The businessman's body language... that slight drop of the shoulders... it's like he just let out a breath he was holding. The guy at the door isn't leaving. He's just watching. This isn't over. He's waiting for his next opening. The tension hasn't broken; it's just changed shape. I wonder what the businessman did to deserve that stare.",
+  "body_actions": {
+    "head": "tilted slightly to the left, watching the bartender and businessman intently",
+    "neck": "tense, muscles slightly taut",
+    "eyes": "narrowed, darting between the bartender, the businessman, and the man at the entrance",
+    "mouth": "pressed into a thin line, corners slightly downturned",
+    "torso": "leaning forward slightly, weight shifted onto elbows on the bar",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"97724a4a-a8d3-4bf2-befb-36b369c404b3\",\n  \"memories_updated\": [\n    {\n      \"id\": \"m6\",\n      \"desc\": \"The bartender broke eye contact with the man at the entrance, moved down the bar, and stopped near the businessman. The businessman finally looked up, his shoulders dropping slightly as he made eye contact with the bartender. The man at the entrance kept his unsettling smile, watching.\",\n      \"date\": \"2025-05-21T23:45:25Z\",\n      \"feelings\": [\"anxious\", \"curious\"],\n      \"long_term_effect\": \"Adds to observation of non-verbal communication and power dynamics in tense situations.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is very skilled at reading the room and managing conflict without words.\",\n    \"The businessman seems to see the bartender as a source of safety or relief.\",\n    \"The man at the entrance is not just aggressive; he's patient and calculating, waiting to see how the bartender's move plays out.\"\n  ],\n  \"internal_monologue\": \"Interesting. The bartender's move is subtle but decisive. He's not confronting the guy at the door head-on; he's reinforcing the businessman's position, making him feel protected. The businessman's body language... that slight drop of the shoulders... it's like he just let out a breath he was holding. The guy at the door isn't leaving. He's just watching. This isn't over. He's waiting for his next opening. The tension hasn't broken; it's just changed shape. I wonder what the businessman did to deserve that stare.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"97724a4a-a8d3-4bf2-befb-36b369c404b3\", \"timestamp\": \"2026-04-04T02:46:24.679264\", \"body\": {\"head\": \"tilted slightly to the left, watching the bartender and businessman intently\", \"neck\": \"tense, muscles slightly taut\", \"eyes\": \"narrowed, darting between the bartender, the businessman, and the man at the entrance\", \"mouth\": \"pressed into a thin line, corners slightly downturned\", \"torso\": \"leaning forward slightly, weight shifted onto elbows on the bar\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

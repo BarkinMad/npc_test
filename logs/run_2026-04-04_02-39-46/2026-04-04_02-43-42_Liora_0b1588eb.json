@@ -1,0 +1,66 @@
+{
+  "tick_id": "0b1588eb-5181-488e-80bb-e75bf0d3ed36",
+  "timestamp": "2026-04-04T02:43:42.184423",
+  "npc": "Liora",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The bartender has stepped between the businessman and the intense young man, leaning on the bar and wiping it down. The businessman finally shifts, turning his head away from the young man. The young man's smirk has faded slightly, his eyes now locked on the bartender's back.",
+    "hearing": "The bartender's voice, low and firm: 'Another one, sir? Or are you good?' The clink of a glass being picked up. The continued jazz music.",
+    "feel": "The smooth, cool surface of the glass in my hand.",
+    "smell": "Whiskey, old wood, and a hint of perfume from a previous patron.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m4",
+      "desc": "The bartender physically interposed himself between the businessman and the young man. The businessman turned away, breaking the confrontation. The young man's smirk faded as he stared at the bartender's back.",
+      "date": "2025-05-21T23:45:15Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "playful"
+      ],
+      "long_term_effect": "Will remember the bartender's skill at defusing tension. Reinforces observation of non-verbal power dynamics.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is good at his job; he saw the problem and stepped in without making a scene.",
+    "The businessman is backing down, or at least disengaging. He seems more afraid than angry.",
+    "The young man is focused, but his target shifted from the businessman to the bartender. The power dynamic just changed."
+  ],
+  "internal_monologue": "Smart move by the barkeep. Body language says it all: the big guy folds, the kid recalibrates. Like watching an alloy cool under stress\u2014will it hold or fracture? The playful part of me wants to see what happens next, but the anxious part is glad someone's in control. Dry thought: 'Another one, sir?' is a great line. Polite, firm, gives an out. I should remember that.",
+  "body_actions": {
+    "head": "Tilted slightly to the side, observing the bartender and the young man.",
+    "neck": "Relaxed, allowing the head to turn.",
+    "eyes": "Narrowed in focused curiosity, darting between the bartender's back and the young man's face.",
+    "mouth": "A faint, dry smile plays at the corners.",
+    "torso": "Leaning forward slightly over the bar, drawn into the scene.",
+    "arm1": "Idle.",
+    "hand1": "Idle.",
+    "arm2": "Resting on the bar, elbow bent.",
+    "hand2": "Holds the cool glass loosely, index finger tapping lightly, rhythmlessly on the side.",
+    "leg1": "Idle.",
+    "foot1": "Idle.",
+    "leg2": "Idle.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"0b1588eb-5181-488e-80bb-e75bf0d3ed36\",\n  \"memories_updated\": [\n    {\n      \"id\": \"m4\",\n      \"desc\": \"The bartender physically interposed himself between the businessman and the young man. The businessman turned away, breaking the confrontation. The young man's smirk faded as he stared at the bartender's back.\",\n      \"date\": \"2025-05-21T23:45:15Z\",\n      \"feelings\": [\"anxious\", \"curious\", \"playful\"],\n      \"long_term_effect\": \"Will remember the bartender's skill at defusing tension. Reinforces observation of non-verbal power dynamics.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is good at his job; he saw the problem and stepped in without making a scene.\",\n    \"The businessman is backing down, or at least disengaging. He seems more afraid than angry.\",\n    \"The young man is focused, but his target shifted from the businessman to the bartender. The power dynamic just changed.\"\n  ],\n  \"internal_monologue\": \"Smart move by the barkeep. Body language says it all: the big guy folds, the kid recalibrates. Like watching an alloy cool under stress\u2014will it hold or fracture? The playful part of me wants to see what happens next, but the anxious part is glad someone's in control. Dry thought: 'Another one, sir?' is a great line. Polite, firm, gives an out. I should remember that.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"0b1588eb-5181-488e-80bb-e75bf0d3ed36\", \"timestamp\": \"2026-04-04T02:43:42.184423\", \"body\": {\"head\": \"Tilted slightly to the side, observing the bartender and the young man.\", \"neck\": \"Relaxed, allowing the head to turn.\", \"eyes\": \"Narrowed in focused curiosity, darting between the bartender's back and the young man's face.\", \"mouth\": \"A faint, dry smile plays at the corners.\", \"torso\": \"Leaning forward slightly over the bar, drawn into the scene.\", \"arm1\": \"Idle.\", \"hand1\": \"Idle.\", \"arm2\": \"Resting on the bar, elbow bent.\", \"hand2\": \"Holds the cool glass loosely, index finger tapping lightly, rhythmlessly on the side.\", \"leg1\": \"Idle.\", \"foot1\": \"Idle.\", \"leg2\": \"Idle.\", \"foot2\": \"Idle.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

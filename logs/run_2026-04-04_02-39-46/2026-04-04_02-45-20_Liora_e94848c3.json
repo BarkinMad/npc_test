@@ -1,0 +1,64 @@
+{
+  "tick_id": "e94848c3-0c85-479b-8bce-c33f2a16fdfb",
+  "timestamp": "2026-04-04T02:45:20.754871",
+  "npc": "Liora",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The bartender stops polishing the glass, sets it down, and turns to face the young man near the entrance, his posture open but his expression guarded. The businessman at the bar lets his head drop forward for a second, as if gathering himself, before straightening his back. The businessman's knuckles are white where he grips his whiskey glass.",
+    "hearing": "The soft thud of a glass being set down on the bar top. The bartender clearing his throat. A faint, distant thump of bass from another room.",
+    "feel": "The cold, damp surface of the glass in hand. The smooth, worn leather of the bar stool seat.",
+    "smell": "Whiskey, stale peanuts, and a hint of ozone from the neon sign.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m5",
+      "desc": "The bartender stopped his task and turned to face the young man, posture open but expression guarded. The businessman dropped his head briefly, then straightened, gripping his whiskey glass tightly enough to turn his knuckles white.",
+      "date": "2025-05-21T23:45:20Z",
+      "feelings": [
+        "curious",
+        "anxious"
+      ],
+      "long_term_effect": "Adds detail to the bartender's conflict management style and the businessman's stress level.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is preparing for a verbal confrontation, using body language to appear non-threatening but ready.",
+    "The businessman is under significant stress, not just annoyed. His white knuckles suggest fear or anger he's trying to control."
+  ],
+  "internal_monologue": "Interesting. The barkeep is good, shifting from cleaning to a ready stance. And the big guy... that's not just irritation. That's a man holding onto his composure by a thread. The glass might break before he does. Let's see who blinks first.",
+  "body_actions": {
+    "head": "Tilted slightly to the side, observing the scene with keen interest.",
+    "neck": "Relaxed, supporting the head's slight tilt.",
+    "eyes": "Flicking between the bartender's guarded expression and the businessman's white knuckles.",
+    "mouth": "A faint, intrigued smirk playing at the corners.",
+    "torso": "Leaning forward slightly on the bar, elbows resting on the edge.",
+    "arm1": "Resting on the bar, supporting the leaning torso.",
+    "hand1": "Gently rotating the cold, damp glass on the bar top.",
+    "arm2": "Idle.",
+    "hand2": "Idle.",
+    "leg1": "Idle.",
+    "foot1": "Idle.",
+    "leg2": "Idle.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"e94848c3-0c85-479b-8bce-c33f2a16fdfb\",\n  \"memories_updated\": [\n    {\n      \"id\": \"m5\",\n      \"desc\": \"The bartender stopped his task and turned to face the young man, posture open but expression guarded. The businessman dropped his head briefly, then straightened, gripping his whiskey glass tightly enough to turn his knuckles white.\",\n      \"date\": \"2025-05-21T23:45:20Z\",\n      \"feelings\": [\"curious\", \"anxious\"],\n      \"long_term_effect\": \"Adds detail to the bartender's conflict management style and the businessman's stress level.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is preparing for a verbal confrontation, using body language to appear non-threatening but ready.\",\n    \"The businessman is under significant stress, not just annoyed. His white knuckles suggest fear or anger he's trying to control.\"\n  ],\n  \"internal_monologue\": \"Interesting. The barkeep is good, shifting from cleaning to a ready stance. And the big guy... that's not just irritation. That's a man holding onto his composure by a thread. The glass might break before he does. Let's see who blinks first.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"e94848c3-0c85-479b-8bce-c33f2a16fdfb\", \"timestamp\": \"2026-04-04T02:45:20.754871\", \"body\": {\"head\": \"Tilted slightly to the side, observing the scene with keen interest.\", \"neck\": \"Relaxed, supporting the head's slight tilt.\", \"eyes\": \"Flicking between the bartender's guarded expression and the businessman's white knuckles.\", \"mouth\": \"A faint, intrigued smirk playing at the corners.\", \"torso\": \"Leaning forward slightly on the bar, elbows resting on the edge.\", \"arm1\": \"Resting on the bar, supporting the leaning torso.\", \"hand1\": \"Gently rotating the cold, damp glass on the bar top.\", \"arm2\": \"Idle.\", \"hand2\": \"Idle.\", \"leg1\": \"Idle.\", \"foot1\": \"Idle.\", \"leg2\": \"Idle.\", \"foot2\": \"Idle.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

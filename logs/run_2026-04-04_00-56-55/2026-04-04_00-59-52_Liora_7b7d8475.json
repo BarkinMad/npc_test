@@ -1,0 +1,65 @@
+{
+  "tick_id": "7b7d8475-5584-4454-82f0-0e9484467e10",
+  "timestamp": "2026-04-04T00:59:52.204994",
+  "npc": "Liora",
+  "situation": "auto_tick_3",
+  "sensory_input": {
+    "situation_name": "auto_tick_3",
+    "sight": "The young man has reached the bar, positioning himself just behind the businessman's stool. He's standing close \u2014 too close for casual conversation. His posture is coiled, one hand near the bar's edge, the other still in his pocket. The businessman remains oblivious, staring into his whiskey. The young man's eyes are fixed on the businessman's watch, then flick up to check the bartender, who's still occupied at the far end. The young man's jaw is tight, his expression focused and predatory.",
+    "hearing": "The jazz transitions to a slower, moodier track. The businessman lets out a quiet sigh. The soft rustle of the young man's hoodie as he shifts his weight. The distant hum of the bar's refrigeration unit kicks on.",
+    "feel": "Your fingers have stopped drumming \u2014 your hand is now still, gripping the glass tightly. The cool condensation wets your palm. Your foot has stopped bouncing; your legs are tense, ready to move. The vinyl booth creaks again as you adjust slightly.",
+    "smell": "Whiskey, wood polish, the faint acrid note of the businessman's cologne now carries slightly across the room.",
+    "taste": "Your drink has warmed slightly \u2014 the bitterness is more pronounced now."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_03",
+      "desc": "The young man is now positioned right behind the businessman, coiled and ready, his hand in his pocket. The businessman is oblivious, the bartender distracted. The air feels tense and predatory.",
+      "date": "2024-05-27T23:45:45Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "This is definitely a robbery setup\u2014the young man is about to make a move.",
+    "The businessman is too drunk or distracted to notice the danger he's in.",
+    "I should stay quiet and observe; getting involved could be risky."
+  ],
+  "internal_monologue": "He's in his pocket. He's going for it. The businessman hasn't even flinched. My heart's pounding\u2014should I say something? No, stay out of it. Watch. Just watch. This is too close, too real. Mom always said don't get involved, but... damn, this feels wrong.",
+  "body_actions": {
+    "head": "tilted slightly down, angled to watch the scene from under lowered brows",
+    "neck": "taut, muscles slightly tensed",
+    "eyes": "wide, locked on the young man's hand in his pocket and the businessman's oblivious profile",
+    "mouth": "slightly parted, breath held, then whispers '...shit...'",
+    "torso": "leaning forward slightly, pressing against the table's edge",
+    "arm1": "tense, elbow on the table",
+    "hand1": "clenching the glass so tightly the knuckles are white",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "tense, foot planted firmly on the floor",
+    "foot1": "idle",
+    "leg2": "tense, coiled as if ready to stand",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"7b7d8475-5584-4454-82f0-0e9484467e10\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_03\",\n      \"desc\": \"The young man is now positioned right behind the businessman, coiled and ready, his hand in his pocket. The businessman is oblivious, the bartender distracted. The air feels tense and predatory.\",\n      \"date\": \"2024-05-27T23:45:45Z\",\n      \"feelings\": [\"Anxious\", \"Curious\"],\n      \"long_term_effect\": \"Low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"This is definitely a robbery setup\u2014the young man is about to make a move.\",\n    \"The businessman is too drunk or distracted to notice the danger he's in.\",\n    \"I should stay quiet and observe; getting involved could be risky.\"\n  ],\n  \"internal_monologue\": \"He's in his pocket. He's going for it. The businessman hasn't even flinched. My heart's pounding\u2014should I say something? No, stay out of it. Watch. Just watch. This is too close, too real. Mom always said don't get involved, but... damn, this feels wrong.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"7b7d8475-5584-4454-82f0-0e9484467e10\", \"timestamp\": \"2026-04-04T00:59:52.204994\", \"body\": {\"head\": \"tilted slightly down, angled to watch the scene from under lowered brows\", \"neck\": \"taut, muscles slightly tensed\", \"eyes\": \"wide, locked on the young man's hand in his pocket and the businessman's oblivious profile\", \"mouth\": \"slightly parted, breath held, then whispers '...shit...'\", \"torso\": \"leaning forward slightly, pressing against the table's edge\", \"arm1\": \"tense, elbow on the table\", \"hand1\": \"clenching the glass so tightly the knuckles are white\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"tense, foot planted firmly on the floor\", \"foot1\": \"idle\", \"leg2\": \"tense, coiled as if ready to stand\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

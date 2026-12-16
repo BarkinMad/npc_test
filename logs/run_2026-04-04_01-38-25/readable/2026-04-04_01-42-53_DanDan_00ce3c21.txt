@@ -1,0 +1,41 @@
+============================================================
+  TICK: 00ce3c21   |   NPC: DanDan   |   2026-04-04T01:42:53.432188
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area is quiet. The bartender finishes drying a glass and places it on a rack. The businessman at the bar takes a slow sip from his whiskey glass, his eyes fixed on the back wall. The woman in the back booth is still leaning forward, watching the bar area intently. Her fingers have stopped drumming on the table.
+  HEARING    The low hum of a refrigeration unit. The faint clink of glassware from the bartender. The soft, rhythmic tapping of the businessman's foot on the bar rail has stopped.
+  FEEL       The cool, slightly sticky surface of the lacquered bar top under fingertips. The solid pressure of the bar stool seat.
+  SMELL      Stale beer, disinfectant, and the faint trace of old whiskey.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_change
+  Memory   : The woman in the back booth has stopped drumming her fingers and is now just watching, motionless. Her intense focus feels more deliberate, like she's waiting for something specific to happen.
+  Date     : 2024-10-05T23:47:00Z
+  Feelings : ['paranoid', 'suspicious']
+  Effect   : Increased wariness of being observed or set up.
+
+  ID       : mem_bar_stillness
+  Memory   : The bar has gone unnervingly quiet. The businessman has stopped fidgeting, and even the ambient noise seems to have dropped. The atmosphere feels heavy and charged, like the calm before a storm.
+  Date     : 2024-10-05T23:47:00Z
+  Feelings : ['on edge', 'excited', 'calculating']
+  Effect   : Association of sudden stillness in social settings with potential for opportunity or danger.
+
+[ OPINIONS FORMED ]
+  1. The woman isn't just a casual observer; she's waiting for a cue or an event. Maybe she's involved with the businessman, or maybe she's watching me. Either way, she's a player.
+  2. This unnatural quiet is perfect. People are less alert when things are too still. Their guard drops. It's the best time to make a move or plant an idea.
+
+[ INTERNAL MONOLOGUE ]
+  "Too quiet. Way too quiet. It's like the whole room is holding its breath. The suit stopped tapping... he's either given up or he's decided on something. And she's just... waiting. Is she with him? Is she a cop? Private eye? Doesn't matter. The stillness is an opening. A little nudge, a wrong word in the right ear, and this whole powder keg could go off. And I'd have a front-row seat. Let's see what happens if I just... linger a little longer. The pressure's building. Someone's going to crack."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to one side, as if listening to a faint, distant sound
+  EYES       slowly scan from the businessman to the woman in the booth and back, a faint, unnerving curiosity in the gaze
+  MOUTH      twitches at the corner into a fleeting, barely-there smirk
+  TORSO      leans forward slightly, elbows resting on the bar, posture taut but relaxed
+  HAND1      fingers drum a soft, arrhythmic pattern on the bar top
+  idle       : neck, arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

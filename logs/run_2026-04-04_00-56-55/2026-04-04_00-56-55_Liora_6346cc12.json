@@ -1,0 +1,63 @@
+{
+  "tick_id": "6346cc12-a4f2-4493-956d-02fdfbf0a99e",
+  "timestamp": "2026-04-04T00:56:55.920598",
+  "npc": "Liora",
+  "situation": "liora_bar_01",
+  "sensory_input": {
+    "situation_name": "liora_bar_01",
+    "sight": "You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room \u2014 the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in \u2014 dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He's not looking at the bartender. He's looking at the businessman. Something about the way he's standing doesn't sit right.",
+    "hearing": "Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.",
+    "feel": "The booth seat under you, slightly worn vinyl. Tired from a long day. Drink cool in your hand.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Your drink."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_01",
+      "desc": "In a quiet bar, saw a young man in a hoodie enter and fixate on a heavyset businessman at the bar. His posture seemed tense and off.",
+      "date": "2024-05-27T23:45:00Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man seems on edge, maybe looking for trouble. The businessman looks like an easy, distracted target. This could get messy."
+  ],
+  "internal_monologue": "Great. Just what I need after a long shift. A kid who looks like he's about to do something stupid. My mother's voice in my head says 'don't get involved, it's not your problem.' But the way he's staring... it's not right. Should I say something to the bartender? Mind my own business? Ugh. Maybe I'll just watch. Finish my drink and see what happens.",
+  "body_actions": {
+    "head": "turned slightly toward the door, tracking the young man's movements",
+    "neck": "tense",
+    "eyes": "narrowed, fixed on the interaction between the young man and the businessman",
+    "mouth": "set in a thin, concerned line",
+    "torso": "leaned forward slightly in the booth",
+    "arm1": "idle",
+    "hand1": "holding the drink, fingers tightening slightly around the glass",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\"tick_id\": \"6346cc12-a4f2-4493-956d-02fdfbf0a99e\", \"memories_updated\": [{\"id\": \"mem_01\", \"desc\": \"In a quiet bar, saw a young man in a hoodie enter and fixate on a heavyset businessman at the bar. His posture seemed tense and off.\", \"date\": \"2024-05-27T23:45:00Z\", \"feelings\": [\"Anxious\", \"Curious\"], \"long_term_effect\": \"Low\"}], \"opinions_formed\": [\"The young man seems on edge, maybe looking for trouble. The businessman looks like an easy, distracted target. This could get messy.\"], \"internal_monologue\": \"Great. Just what I need after a long shift. A kid who looks like he's about to do something stupid. My mother's voice in my head says 'don't get involved, it's not your problem.' But the way he's staring... it's not right. Should I say something to the bartender? Mind my own business? Ugh. Maybe I'll just watch. Finish my drink and see what happens.\"}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"6346cc12-a4f2-4493 956d-02fdfbf0a99e\", \"timestamp\": \"2026-04-04T00:56:55.920598\", \"body\": {\"head\": \"turned slightly toward the door, tracking the young man's movements\", \"neck\": \"tense\", \"eyes\": \"narrowed, fixed on the interaction between the young man and the businessman\", \"mouth\": \"set in a thin, concerned line\", \"torso\": \"leaned forward slightly in the booth\", \"arm1\": \"idle\", \"hand1\": \"holding the drink, fingers tightening slightly around the glass\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

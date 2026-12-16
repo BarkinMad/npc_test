@@ -1,0 +1,49 @@
+============================================================
+  TICK: 1f662a8a   |   NPC: DanDan   |   2026-04-04T02:41:56.885181
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves down the bar, wiping the surface in front of the businessman, glancing up at you briefly. The businessman shifts his weight on the stool, turning his head slightly away from your gaze.
+  HEARING    The bartender's rag makes a soft swishing sound on the polished wood. A low hum of music from the speakers. The clink of the businessman's glass as he sets it down.
+  FEEL       The cool, smooth surface of the bar under your fingertips.
+  SMELL      A mix of stale beer, cleaning solution, and faint cologne.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_watching
+  Memory   : The bartender wiped the bar in front of the businessman and glanced at me. He's now a third party aware of the tension. He's not intervening yet, but he's watching.
+  Date     : 2023-10-27T23:48:00Z
+  Feelings : ['wary', 'assessed']
+  Effect   : 0.3
+
+  ID       : mem_mark_turns_away
+  Memory   : The businessman shifted his weight and turned his head away from me after our eye contact. He's trying to disengage, maybe feeling threatened or wanting to avoid confrontation. Shows he's rattled.
+  Date     : 2023-10-27T23:48:00Z
+  Feelings : ['satisfied', 'provoked']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is a potential witness or mild obstacle, but he's staying neutral for now.
+  2. The mark is uncomfortable. Good. Discomfort makes people predictable and easier to manipulate.
+  3. The atmosphere is tense and quiet. Perfect for keeping pressure on the mark without drawing wider attention.
+
+[ INTERNAL MONOLOGUE ]
+  "He's trying to look away. He feels the pressure. The bartender sees it too, but he's just cleaning. He won't get involved unless it gets loud. The mark is off-balance... time to decide. Push him a little more, or change tactics? Let's see how he reacts to a direct approach. A little charm, a little threat. The classic mix."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly, observing the businessman's turned head.
+  NECK       Tense, but not rigid.
+  EYES       Locked onto the businessman's profile, intense and unblinking.
+  MOUTH      Parted in a faint, knowing smirk.
+  TORSO      Leaning forward slightly over the bar, invading the businessman's personal space.
+  ARM1       Resting on the bar, elbow bent.
+  HAND1      Fingers drumming a slow, deliberate rhythm on the bar surface near the businessman.
+  ARM2       Idle.
+  HAND2      Idle.
+  LEG1       Idle.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

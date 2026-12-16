@@ -1,0 +1,36 @@
+============================================================
+  TICK: c6c929bc   |   NPC: Liora   |   2026-04-04T02:53:00.382183
+  SCENE: Auto Tick 10
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender stops polishing glasses and turns to face the hooded man by the entrance. The hooded man maintains his wide, silent grin. The businessman straightens up at the bar, his shoulders squaring.
+  HEARING    The bartender's voice, directed at the hooded man: 'You waiting on something?' The sound of a glass being set down heavily on the bar.
+  FEEL       The smooth, cool surface of the laminate table under your forearms.
+  SMELL      Old wood and spilled alcohol.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m10
+  Memory   : The bartender stopped polishing glasses and turned to face the hooded man, asking 'You waiting on something?' His voice was firm. The hooded man maintained his silent grin. The businessman squared his shoulders at the bar, and a glass was set down heavily.
+  Date     : 2025-05-21T23:45:45Z
+  Feelings : ['anxious', 'extremely curious', 'extremely playful']
+  Effect   : Highlights the bartender's direct, challenging approach to ambiguous threats. Reinforces the observation that the businessman is preparing for conflict, even while not directly addressed.
+
+[ OPINIONS FORMED ]
+  1. The bartender is the most interesting person in the room. He's not just protective; he's actively challenging a potential threat.
+  2. The hooded man's unwavering grin is unnerving. It's like a mask he refuses to drop, which makes his intentions even more suspicious.
+  3. The businessman's posture change is telling. He's not just a target; he's readying himself to be a participant if things escalate.
+
+[ INTERNAL MONOLOGUE ]
+  "He didn't ask if he needed a drink. He asked if he was 'waiting on something.' That's... specific. Is he implying the hooded man is here for the businessman? Or for him? And that glass... was that a signal? A warning? The air just got thicker than any alloy I've ever analyzed. I should probably be scared, but... I'm mostly just fascinated. How does this end?"
+
+[ BODY ACTIONS ]
+  HEAD       turns slowly from the bartender towards the hooded man, tracking the confrontation
+  NECK       tense, muscles slightly corded
+  EYES       wide, intensely focused on the interaction between bartender and hooded man, pupils dilated
+  MOUTH      parted slightly, silent
+  TORSO      leans forward slightly over the table, weight shifted onto forearms
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

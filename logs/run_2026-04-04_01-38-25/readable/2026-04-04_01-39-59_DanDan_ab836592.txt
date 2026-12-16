@@ -1,0 +1,38 @@
+============================================================
+  TICK: ab836592   |   NPC: DanDan   |   2026-04-04T01:39:59.703926
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area is dimly lit with neon signs casting blue and red reflections on polished surfaces. The businessman continues sitting at the bar, staring at nothing, his whiskey glass mostly full. His expensive watch catches the light when he shifts slightly. The bartender is still drying glasses behind the counter. In the back booths, a woman with dark hair is leaning forward against her table, watching the room. She appears to be observing both the businessman and this location near the entrance.
+  HEARING    Low jazz music plays from hidden speakers. The clink of glass as the bartender works. The faint hum of a refrigerator. No conversation.
+  FEEL       The cool, smooth surface of the bar top under the forearm. Slight vibration from the refrigeration unit through the floor.
+  SMELL      Stale beer, cleaning solution, faint hint of whiskey and old wood.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_observer
+  Memory   : A woman with dark hair is seated in a back booth, leaning forward and observing the room intently. She appears to be watching both the businessman and this spot near the entrance. Her posture suggests focused attention.
+  Date     : 2024-10-05T23:46:00Z
+  Feelings : ['paranoid', 'intrigued', 'on edge']
+  Effect   : Awareness of a potential observer or unknown variable in the environment.
+
+[ OPINIONS FORMED ]
+  1. The businessman is a prime target: distracted, isolated, wearing valuables.
+  2. The woman in the booth is a problem. She's watching. Is she with him? Is she security? Or just another predator like me?
+  3. The bartender is checked out, no threat there.
+  4. The atmosphere is perfect for a game—tense, quiet, nobody paying real attention except maybe her.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The mark hasn't moved. His watch is still there, begging to be taken. But that woman... she's a new piece on the board. Is she competition? A concerned friend? Doesn't matter. She's watching, which means I need to be careful. Maybe I can use her. Make her part of the game. Or maybe I need to scare her off first. Let's see if she reacts. Time to make a move, see who flinches."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, a slow, calculating motion
+  EYES       dart from the businessman's watch to the woman in the booth and back
+  MOUTH      curls into a faint, unsettling smirk
+  TORSO      leans forward slightly, as if preparing to move
+  HAND1      drumming fingers slowly on the bar top
+  FOOT1      tapping softly on the floor
+  idle       : neck, arm1, arm2, hand2, leg1, leg2, foot2
+
+============================================================

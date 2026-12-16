@@ -1,0 +1,42 @@
+============================================================
+  TICK: 1c07df68   |   NPC: DanDan   |   2026-04-04T02:51:51.227916
+  SCENE: Auto Tick 9
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves to stand directly in front of the hooded man, blocking his view of the back booth. The bartender raises his chin slightly, asking a silent question. The businessman glances sideways at the interaction, then returns to staring at his drink.
+  HEARING    The bartender's voice, low and calm: 'Everything alright here?' The clink of a glass being placed on the bar.
+  FEEL       The cool, slightly damp edge of the bar counter pressing against the small of his back.
+  SMELL      Stale beer, disinfectant, and the faint sweet-sour scent of spilled liquor.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_confronts
+  Memory   : The bartender has moved directly in front of me, physically blocking my view of the businessman. He's no longer just observing or signaling; he's confronting me directly with a silent, challenging question, forcing the next move to be mine.
+  Date     : 2023-10-27T23:54:00Z
+  Feelings : ['provoked', 'cornered', 'calculating']
+  Effect   : 0.6
+
+  ID       : mem_mark_retreats_further
+  Memory   : The businessman only glanced sideways at the confrontation before returning to stare at his drink. He's actively ignoring the escalating tension, using his drink as a shield and the bartender as a wall. He's completely shut down.
+  Date     : 2023-10-27T23:54:00Z
+  Feelings : ['satisfied', 'manipulative']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. The bartender has officially switched from passive observer to active participant. He's drawn a line.
+  2. The mark is now a spectator in his own little drama. The real game is between me and the bartender.
+  3. The power dynamic has shifted again. It's no longer about unsettling one guy; it's about testing the authority of the one protecting him.
+
+[ INTERNAL MONOLOGUE ]
+  "There he is. Right in my face. Making himself the center of it. The mark's just a prop now, a prize. This is more fun. Do I push the bartender? See how far his 'protection' goes? Or do I back off, make him think he won, and let the tension simmer? The watcher in the back is probably loving this... Let's see if the bartender blinks first."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly to one side, as if studying the bartender's face with detached curiosity.
+  NECK       Relaxed, showing no tension.
+  EYES       Lock onto the bartender's, a slow, deliberate blink, then a wide, unnerving stare.
+  MOUTH      Gradually stretches into a wide, manic, and utterly silent grin, teeth showing.
+  TORSO      Leans back slightly against the bar, a posture of casual challenge.
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

@@ -1,0 +1,42 @@
+============================================================
+  TICK: e94848c3   |   NPC: Liora   |   2026-04-04T02:45:20.754871
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender stops polishing the glass, sets it down, and turns to face the young man near the entrance, his posture open but his expression guarded. The businessman at the bar lets his head drop forward for a second, as if gathering himself, before straightening his back. The businessman's knuckles are white where he grips his whiskey glass.
+  HEARING    The soft thud of a glass being set down on the bar top. The bartender clearing his throat. A faint, distant thump of bass from another room.
+  FEEL       The cold, damp surface of the glass in hand. The smooth, worn leather of the bar stool seat.
+  SMELL      Whiskey, stale peanuts, and a hint of ozone from the neon sign.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m5
+  Memory   : The bartender stopped his task and turned to face the young man, posture open but expression guarded. The businessman dropped his head briefly, then straightened, gripping his whiskey glass tightly enough to turn his knuckles white.
+  Date     : 2025-05-21T23:45:20Z
+  Feelings : ['curious', 'anxious']
+  Effect   : Adds detail to the bartender's conflict management style and the businessman's stress level.
+
+[ OPINIONS FORMED ]
+  1. The bartender is preparing for a verbal confrontation, using body language to appear non-threatening but ready.
+  2. The businessman is under significant stress, not just annoyed. His white knuckles suggest fear or anger he's trying to control.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The barkeep is good, shifting from cleaning to a ready stance. And the big guy... that's not just irritation. That's a man holding onto his composure by a thread. The glass might break before he does. Let's see who blinks first."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly to the side, observing the scene with keen interest.
+  NECK       Relaxed, supporting the head's slight tilt.
+  EYES       Flicking between the bartender's guarded expression and the businessman's white knuckles.
+  MOUTH      A faint, intrigued smirk playing at the corners.
+  TORSO      Leaning forward slightly on the bar, elbows resting on the edge.
+  ARM1       Resting on the bar, supporting the leaning torso.
+  HAND1      Gently rotating the cold, damp glass on the bar top.
+  ARM2       Idle.
+  HAND2      Idle.
+  LEG1       Idle.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

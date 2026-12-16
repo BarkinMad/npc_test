@@ -1,0 +1,65 @@
+{
+  "tick_id": "1f5a800f-4213-4746-9818-3fee875e2642",
+  "timestamp": "2026-04-04T01:01:47.029204",
+  "npc": "Liora",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The young man has stopped drumming his fingers on the bar. His smirk faded as quickly as it appeared, replaced by a cold, neutral expression. He's still staring directly at you, his gaze unwavering. His hand remains in his pocket. The businessman continues to stare blankly at his whiskey, completely oblivious. The bartender has moved closer, now standing about ten feet away, watching the young man with subtle suspicion while pretending to polish glasses.",
+    "hearing": "The slow jazz saxophone continues. The businessman lets out another quiet sigh. The refrigerator hums steadily. Your own breathing sounds loud in your ears as you realize you've been holding it. The young man's fingers stopped tapping, leaving a noticeable gap in the soundscape.",
+    "feel": "Your grip on the glass is so tight your hand is starting to ache. The condensation has made your palm slippery. Your legs are still tense, ready to spring up. The vinyl booth creaks again as you shift your weight slightly, unable to remain completely still. Your heart is pounding against your ribs.",
+    "smell": "Whiskey scent is still strong. The lemon cleaner smell from the bar. Your own drink's aroma - gin and tonic - rising from your glass.",
+    "taste": "The bitterness of the warm gin is strong on your tongue. You realize you haven't taken a sip in over a minute."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_04",
+      "desc": "The young man stopped drumming his fingers and his smirk faded. His hand is still in his pocket, and he's staring directly at me with a cold, neutral expression. The bartender has moved closer, watching him suspiciously.",
+      "date": "2024-05-27T23:46:00Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man is deliberately trying to intimidate or communicate something to me.",
+    "The bartender is aware of the potential threat and is subtly positioning himself.",
+    "The businessman is completely unaware of the danger he's in, which makes him vulnerable."
+  ],
+  "internal_monologue": "He's staring at me now. Why? Does he think I saw something? Or is he warning me to stay out of it? The bartender sees it too. My hand is cramping from gripping the glass so tight. I need to stay calm, but I'm ready to move if this escalates. What's in his pocket? A weapon? My curiosity is fighting with my anxiety. I want to know what's happening, but I don't want to get hurt.",
+  "body_actions": {
+    "head": "Turns very slightly to maintain a better peripheral view of the young man and the bartender",
+    "neck": "Stiff, tendons slightly taut",
+    "eyes": "Flick between the young man and the bartender, then down to her own drink, in a short, anxious cycle",
+    "mouth": "Lips pressed into a thin line, corners slightly downturned",
+    "torso": "Leaning forward a few inches, coiled and ready to move",
+    "arm1": "idle",
+    "hand1": "Slowly, deliberately loosens her grip on the glass, flexing her fingers once to relieve the cramp",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "Tense, foot planted firmly on the floor",
+    "foot1": "idle",
+    "leg2": "Tense, foot planted firmly on the floor",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n    \"tick_id\": \"1f5a800f-4213-4746-9818-3fee875e2642\",\n    \"memories_updated\": [\n        {\n            \"id\": \"mem_04\",\n            \"desc\": \"The young man stopped drumming his fingers and his smirk faded. His hand is still in his pocket, and he's staring directly at me with a cold, neutral expression. The bartender has moved closer, watching him suspiciously.\",\n            \"date\": \"2024-05-27T23:46:00Z\",\n            \"feelings\": [\"Anxious\", \"Curious\"],\n            \"long_term_effect\": \"Low\"\n        }\n    ],\n    \"opinions_formed\": [\n        \"The young man is deliberately trying to intimidate or communicate something to me.\",\n        \"The bartender is aware of the potential threat and is subtly positioning himself.\",\n        \"The businessman is completely unaware of the danger he's in, which makes him vulnerable.\"\n    ],\n    \"internal_monologue\": \"He's staring at me now. Why? Does he think I saw something? Or is he warning me to stay out of it? The bartender sees it too. My hand is cramping from gripping the glass so tight. I need to stay calm, but I'm ready to move if this escalates. What's in his pocket? A weapon? My curiosity is fighting with my anxiety. I want to know what's happening, but I don't want to get hurt.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"1f5a800f-4213-4746-9818-3fee875e2642\", \"timestamp\": \"2026-04-04T01:01:47.029204\", \"body\": {\"head\": \"Turns very slightly to maintain a better peripheral view of the young man and the bartender\", \"neck\": \"Stiff, tendons slightly taut\", \"eyes\": \"Flick between the young man and the bartender, then down to her own drink, in a short, anxious cycle\", \"mouth\": \"Lips pressed into a thin line, corners slightly downturned\", \"torso\": \"Leaning forward a few inches, coiled and ready to move\", \"arm1\": \"idle\", \"hand1\": \"Slowly, deliberately loosens her grip on the glass, flexing her fingers once to relieve the cramp\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"Tense, foot planted firmly on the floor\", \"foot1\": \"idle\", \"leg2\": \"Tense, foot planted firmly on the floor\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

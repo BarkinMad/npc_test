@@ -1,0 +1,38 @@
+============================================================
+  TICK: 288562a3   |   NPC: Liora   |   2026-04-04T01:46:29.225925
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man near the entrance is leaning back against the bar, looking directly back at this booth. His expression is a small, fixed smirk. His hand is curled around the bar edge, motionless. The businessman is a few stools down, posture stiff, eyes fixed ahead. The bartender is wiping a glass, gaze lowered to his task.
+  HEARING    The ambient hum of the bar. The quiet scrape of cloth on glass from the bartender. The sound of her own fingers drumming softly on the tabletop.
+  FEEL       The hard, slightly sticky surface of the laminate table under the fingertips of the left hand. The pressure of the table edge against the forearms.
+  SMELL      Cleaning solution, old upholstery, and a hint of spilled alcohol.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_005
+  Memory   : The young man near the entrance is leaning back against the bar, looking directly at my booth with a fixed smirk. The businessman is stiff and staring ahead. The bartender is focused on wiping a glass, ignoring everyone.
+  Date     : 2024-05-15T23:51:00Z
+  Feelings : ['extremely curious', 'anxious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's direct, smirking gaze feels targeted. This is no longer just observation; it feels like a challenge or a signal.
+  2. The bartender's deliberate avoidance of eye contact and focus on a menial task suggests he's aware of the tension and wants no part of it.
+  3. The businessman's rigid posture and fixed stare ahead imply he's either terrified or waiting for something to happen. He's the center of this.
+
+[ INTERNAL MONOLOGUE ]
+  "He's looking right at me now. That smirk isn't friendly. It's... playful. Like he knows I'm watching and he's enjoying it. The bartender is pretending we're not here. The businessman is a statue. This is a tableau, and I'm part of it now. My curiosity is screaming, but the anxiety is a cold weight in my stomach. What's the play here? What's the next move?"
+
+[ BODY ACTIONS ]
+  HEAD       Tilts very slightly to the side, maintaining eye contact with the young man
+  NECK       Tense, muscles slightly taut
+  EYES       Narrowed slightly, locked on the young man's smirk
+  MOUTH      Presses lips into a thin, tight line
+  TORSO      Leans forward just a fraction, weight shifting toward the table
+  ARM1       Bent at elbow, forearm resting on table edge
+  HAND1      Fingers stop drumming, curl inward against the sticky laminate
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

@@ -1,0 +1,52 @@
+============================================================
+  TICK: 0b1588eb   |   NPC: DanDan   |   2026-04-04T02:43:42.184423
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender has moved directly in front of the businessman, wiping the bar with a cloth. The businessman's shoulders have tensed, his head turning a fraction away from me. The woman in the back booth is still watching, her posture more alert.
+  HEARING    The low hum of jazz music. The sharp *thump* of a glass being set down heavily by the bartender. A soft sigh from the businessman.
+  FEEL       The cool, slightly sticky surface of the bar under my resting hand.
+  SMELL      Stale beer, whiskey, and the faint chemical scent of cleaner.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_intervening
+  Memory   : The bartender has positioned himself directly between me and the businessman, wiping the bar in a deliberate, protective manner. His presence is now a physical barrier, signaling he's ready to intervene if needed.
+  Date     : 2023-10-27T23:49:00Z
+  Feelings : ['provoked', 'assessed']
+  Effect   : 0.4
+
+  ID       : mem_mark_tension
+  Memory   : The businessman's shoulders are visibly tense, and he turned his head away slightly after hearing the glass thump. He's clearly rattled and trying to disengage, maybe feeling cornered or threatened.
+  Date     : 2023-10-27T23:49:00Z
+  Feelings : ['satisfied', 'calculating']
+  Effect   : 0.5
+
+  ID       : mem_woman_alert
+  Memory   : The woman in the back booth has shifted to a more alert posture, still watching intently. Her increased attention suggests she might be more than just a bystander—possibly connected to the businessman or the bartender.
+  Date     : 2023-10-27T23:49:00Z
+  Feelings : ['paranoid', 'intrigued']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is now actively protecting the businessman, which means I've successfully created enough tension to draw his intervention.
+  2. The businessman is scared and trying to avoid confrontation, making him a weaker target but still potentially manipulable if isolated.
+  3. The woman in the back is likely a threat or an ally to the others; her alertness means she's invested in the situation, not just curious.
+  4. The environment is turning hostile; the bartender's protective stance and the thump of the glass are clear warnings to back off.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The bartender’s making his move—playing bodyguard now. Mark’s tense, trying to look away like that’ll make me disappear. And that woman in the back... she’s too focused, not just some random. The dynamic’s shifting; I’ve got three people reacting, not just one. Maybe I should push a little more, see who breaks first. Or pull back, let them think they’ve won, then strike when they’re relaxed. The bartender’s watchful, but he’s just one guy. Could be fun to turn them against each other. But that woman... she’s the wild card. Need to figure out her angle."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slowly to one side, a predator sizing up its cornered prey
+  NECK       tense, corded muscles visible under the skin
+  EYES       locked on the businessman, then flicking briefly to the bartender and the woman in the back booth
+  MOUTH      curls into a slow, unsettling smirk
+  TORSO      leans back slightly from the bar, a show of casual disengagement that feels calculated
+  ARM1       rests on the bar, index finger tapping a slow, irregular rhythm
+  ARM2       drops to his side, hand drifting near his pocket
+  HAND2      flexes and relaxs repeatedly
+  idle       : hand1, leg1, foot1, leg2, foot2
+
+============================================================

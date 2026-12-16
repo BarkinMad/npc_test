@@ -1,0 +1,36 @@
+============================================================
+  TICK: b1fb2fa7   |   NPC: Liora   |   2026-04-04T02:48:10.665333
+  SCENE: Auto Tick 7
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender stops his task, looking between the man at the entrance and the businessman. He places the glass down on the bar with a soft click. The businessman remains motionless, fixated on his whiskey glass. The man at the entrance maintains his leaning posture and smirk.
+  HEARING    A soft throat-clearing from the bartender. The clink of a glass being set down on the bar top.
+  FEEL       The cool, smooth surface of the bar under your elbows. The pressure of your forearms on the edge.
+  SMELL      Old wood polish, whiskey, faint traces of cleaning solution.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m7
+  Memory   : The bartender stopped his task, looking between the man at the entrance and the businessman, and placed a glass down with a soft click. The businessman was motionless, fixated on his glass, while the man at the entrance maintained his leaning posture and smirk.
+  Date     : 2025-05-21T23:45:30Z
+  Feelings : ['anxious', 'curious', 'playful']
+  Effect   : Adds to observation of silent standoffs and the effectiveness of a bartender's subtle interventions.
+
+[ OPINIONS FORMED ]
+  1. The bartender is using subtle sounds and body language to manage the tension, which is clever.
+  2. The businessman is trying to disappear into his drink, a classic stress response I've seen in people who feel trapped.
+  3. The man at the door is enjoying this. His smirk suggests he's not just delivering a message; he's getting a kick out of the power play.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The bartender's click of the glass is a punctuation mark. A soft, deliberate sound to break the silence and shift the focus. The businessman is frozen—flight or fight, and he's chosen freeze. And the guy in the hoodie... he's not just waiting; he's savoring it. This isn't business; it's personal theater for him. I wonder what the metal of that glass is. Tempered? Probably. Would it shatter nicely if thrown? A purely academic question, of course."
+
+[ BODY ACTIONS ]
+  HEAD       turns slightly to the left, tracking the sound of the glass being set down
+  NECK       tense, but held still
+  EYES       flick quickly from the bartender's hands to the businessman's rigid posture, then back to the hooded man's smirk
+  MOUTH      pursed lips, a faint, knowing smirk of her own
+  TORSO      leans forward slightly, elbows on the bar, shoulders hunched in attentive curiosity
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

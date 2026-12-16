@@ -1,0 +1,36 @@
+============================================================
+  TICK: 3c554cca   |   NPC: DanDan   |   2026-04-04T01:55:31.524724
+  SCENE: Auto Tick 10
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender continues to slowly dry glasses behind the bar. The businessman at the bar remains seated, his posture unchanged, staring at the whiskey glass before him. The woman in the back booth has settled back in her seat and is now looking toward the businessman's area of the bar. The entrance remains empty behind you.
+  HEARING    The low hum of the bar's ventilation system. The faint clink of glassware from the bartender. The distant bass of music from a neighboring establishment.
+  FEEL       The cool metal of the bar rail pressing against the lower back through clothing.
+  SMELL      The stale, lingering scent of old beer and cleaning solution.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_standoff_observer_shifts
+  Memory   : The woman in the booth has broken her direct stare at me and is now looking toward the businessman. The bartender is still in his slow-motion loop. The businessman remains a statue. The woman's shift in focus feels like she's evaluating her options, maybe deciding who is the more interesting player in this game.
+  Date     : 2024-10-05T23:53:00Z
+  Feelings : ['manipulative', 'paranoid', 'challenged']
+  Effect   : Learned that an observer's shifting attention can signal a reassessment of targets or alliances within a tense social dynamic.
+
+[ OPINIONS FORMED ]
+  1. The woman is not a passive observer; she's an active participant weighing her moves.
+  2. The bartender's act is a shield. He's part of the scenery, not a player.
+  3. The businessman's complete withdrawal is his defense. He's the weak link, the one most likely to crack.
+
+[ INTERNAL MONOLOGUE ]
+  "She looked away. Good. Means she's thinking, calculating. The target is still shut down. The bartender's just background noise. This is still my stage. The silence is a wire pulled tight. Someone just has to pluck it. Maybe... maybe it's time to pluck it myself. A little sound, a movement, anything to see who flinches first. The woman? Or the statue?"
+
+[ BODY ACTIONS ]
+  HEAD       turns slowly to the side, looking from the woman to the businessman and back
+  EYES       narrowed, intensely scanning the woman's face, then the businessman's back
+  MOUTH      curls into a faint, knowing smirk
+  TORSO      leans slightly back against the bar rail, appearing relaxed but alert
+  HAND1      taps a single, slow, deliberate finger on the bar top
+  idle       : neck, arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

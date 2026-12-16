@@ -13,6 +13,7 @@ from engine.prompts import build_think_prompt, build_act_prompt
 from engine.validation import validate_think, validate_act
 from engine.repositories import NPCRepository, SceneRepository, SimulationStateRepository, LogRepository
 from engine.memory.manager import MemoryManager
+from engine.world.state import WorldStateManager
 
 # ============================================================
 #  PATHS
@@ -191,7 +192,27 @@ def parse_args():
         action="store_true",
         help="Resume simulation from the latest checkpoint if it exists",
     )
+    parser.add_argument(
+        "--fresh-memories",
+        action="store_true",
+        dest="fresh_memories",
+        help="Back up and clear all NPC memories before running",
+    )
     return parser.parse_args()
+
+
+def clear_memories(npc_names: list[str], repo: NPCRepository, timestamp: str):
+    """Back up each NPC's memories.json then reset it to an empty state."""
+    for name in npc_names:
+        rw_dir = repo.npc_rw(name)
+        memories_path = rw_dir / "memories.json"
+        if not memories_path.exists():
+            continue
+        backup_path = rw_dir / f"memories.backup.{timestamp}.json"
+        backup_path.write_text(memories_path.read_text(encoding="utf-8"), encoding="utf-8")
+        logging.info(f"[{name}] memories backed up → {backup_path.name}")
+        repo.save_memories(name, {"schema_version": 1, "memories": []})
+        logging.info(f"[{name}] memories cleared")
 
 
 # ============================================================
@@ -231,14 +252,15 @@ def main():
     if args.resume and checkpoint_path.exists():
         logging.info("Resuming from checkpoint...")
         checkpoint = load_json(checkpoint_path)
-        world_state = checkpoint["world_state"]
+        world_state_mgr = WorldStateManager(checkpoint["world_state"])
         current_situations = checkpoint["current_situations"]
         start_tick = checkpoint["next_tick_num"]
         npc_names = list(current_situations.keys())
     else:
         scene_repo = SceneRepository(_ROOT)
         state_repo = SimulationStateRepository(_ROOT)
-        world_state = state_repo.load_world_state(world_name)
+        world_state_dict = state_repo.load_world_state(world_name)
+        world_state_mgr = WorldStateManager(world_state_dict)
         current_situations = {
             cfg["name"]: scene_repo.load_situation(cfg["starting_situation"])
             for cfg in npcs
@@ -265,6 +287,9 @@ def main():
 
     npc_repo = NPCRepository(_ROOT)
     log_repo = LogRepository(RUN_DIR)
+
+    if args.fresh_memories:
+        clear_memories(npc_names, npc_repo, run_timestamp)
     mem_mgr = MemoryManager(npc_repo, config)
 
     for tick_num in range(start_tick, num_ticks + 1):
@@ -325,8 +350,7 @@ def main():
             logging.info(f"[WORLD] generating tick {tick_num + 1} for all NPCs...")
             try:
                 current_situations = generate_next_situations_multi(
-                    world_state,
-                    current_situations,
+                    world_state_mgr,
                     {name: out.get("body", {}) for name, out in all_act_outputs.items()},
                     tick_num + 1,
                 )
@@ -335,7 +359,7 @@ def main():
                 return
             
             save_json(checkpoint_path, {
-                "world_state": world_state,
+                "world_state": world_state_mgr.snapshot(),
                 "current_situations": current_situations,
                 "next_tick_num": tick_num + 1
             })

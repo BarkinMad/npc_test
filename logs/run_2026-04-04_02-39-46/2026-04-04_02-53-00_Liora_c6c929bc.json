@@ -1,0 +1,66 @@
+{
+  "tick_id": "c6c929bc-01a6-4e90-9d46-73d18d85ba8b",
+  "timestamp": "2026-04-04T02:53:00.382183",
+  "npc": "Liora",
+  "situation": "auto_tick_10",
+  "sensory_input": {
+    "situation_name": "auto_tick_10",
+    "sight": "The bartender stops polishing glasses and turns to face the hooded man by the entrance. The hooded man maintains his wide, silent grin. The businessman straightens up at the bar, his shoulders squaring.",
+    "hearing": "The bartender's voice, directed at the hooded man: 'You waiting on something?' The sound of a glass being set down heavily on the bar.",
+    "feel": "The smooth, cool surface of the laminate table under your forearms.",
+    "smell": "Old wood and spilled alcohol.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m10",
+      "desc": "The bartender stopped polishing glasses and turned to face the hooded man, asking 'You waiting on something?' His voice was firm. The hooded man maintained his silent grin. The businessman squared his shoulders at the bar, and a glass was set down heavily.",
+      "date": "2025-05-21T23:45:45Z",
+      "feelings": [
+        "anxious",
+        "extremely curious",
+        "extremely playful"
+      ],
+      "long_term_effect": "Highlights the bartender's direct, challenging approach to ambiguous threats. Reinforces the observation that the businessman is preparing for conflict, even while not directly addressed.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is the most interesting person in the room. He's not just protective; he's actively challenging a potential threat.",
+    "The hooded man's unwavering grin is unnerving. It's like a mask he refuses to drop, which makes his intentions even more suspicious.",
+    "The businessman's posture change is telling. He's not just a target; he's readying himself to be a participant if things escalate."
+  ],
+  "internal_monologue": "He didn't ask if he needed a drink. He asked if he was 'waiting on something.' That's... specific. Is he implying the hooded man is here for the businessman? Or for him? And that glass... was that a signal? A warning? The air just got thicker than any alloy I've ever analyzed. I should probably be scared, but... I'm mostly just fascinated. How does this end?",
+  "body_actions": {
+    "head": "turns slowly from the bartender towards the hooded man, tracking the confrontation",
+    "neck": "tense, muscles slightly corded",
+    "eyes": "wide, intensely focused on the interaction between bartender and hooded man, pupils dilated",
+    "mouth": "parted slightly, silent",
+    "torso": "leans forward slightly over the table, weight shifted onto forearms",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"c6c929bc-01a6-4e90-9d46-73d18d85ba8b\",\n  \"memories_updated\": [\n    {\n      \"id\": \"m10\",\n      \"desc\": \"The bartender stopped polishing glasses and turned to face the hooded man, asking 'You waiting on something?' His voice was firm. The hooded man maintained his silent grin. The businessman squared his shoulders at the bar, and a glass was set down heavily.\",\n      \"date\": \"2025-05-21T23:45:45Z\",\n      \"feelings\": [\"anxious\", \"extremely curious\", \"extremely playful\"],\n      \"long_term_effect\": \"Highlights the bartender's direct, challenging approach to ambiguous threats. Reinforces the observation that the businessman is preparing for conflict, even while not directly addressed.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is the most interesting person in the room. He's not just protective; he's actively challenging a potential threat.\",\n    \"The hooded man's unwavering grin is unnerving. It's like a mask he refuses to drop, which makes his intentions even more suspicious.\",\n    \"The businessman's posture change is telling. He's not just a target; he's readying himself to be a participant if things escalate.\"\n  ],\n  \"internal_monologue\": \"He didn't ask if he needed a drink. He asked if he was 'waiting on something.' That's... specific. Is he implying the hooded man is here for the businessman? Or for him? And that glass... was that a signal? A warning? The air just got thicker than any alloy I've ever analyzed. I should probably be scared, but... I'm mostly just fascinated. How does this end?\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"c6c929bc-01a6-4e90-9d46-73d18d85ba8b\", \"timestamp\": \"2026-04-04T02:53:00.382183\", \"body\": {\"head\": \"turns slowly from the bartender towards the hooded man, tracking the confrontation\", \"neck\": \"tense, muscles slightly corded\", \"eyes\": \"wide, intensely focused on the interaction between bartender and hooded man, pupils dilated\", \"mouth\": \"parted slightly, silent\", \"torso\": \"leans forward slightly over the table, weight shifted onto forearms\", \"arm1\": \"idle\", \"hand1\": \"idle\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

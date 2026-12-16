@@ -1,0 +1,44 @@
+============================================================
+  TICK: 2c93ed11   |   NPC: DanDan   |   2026-04-04T01:44:40.681690
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender continues drying a glass with slow, methodical movements. The businessman at the bar stares blankly ahead, his phone face-down on the polished wood. The woman in the back booth is leaning forward slightly, her eyes narrowed and fixed in your direction. Her fingers tap a slow rhythm on the table.
+  HEARING    The low hum of the bar's ventilation. The soft clink of glass from the bartender. The faint, arrhythmic sound of your own fingers drumming on the bar.
+  FEEL       The cool, smooth surface of the wooden bar under your elbows and forearms. The faint vibration from your drumming fingers.
+  SMELL      Stale beer, lemon-scented cleaner, and the faint trace of whiskey.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_charged_silence
+  Memory   : The bar is dead silent. The businessman is frozen, the woman is frozen, even the bartender's movements feel slow and deliberate. The air feels thick, like everyone is holding their breath. It's too perfect, too staged.
+  Date     : 2024-10-05T23:48:00Z
+  Feelings : ['paranoid', 'excited', 'manipulative']
+  Effect   : Deepened belief that extreme stillness in others is a sign of a setup or a psychological game already in play.
+
+  ID       : mem_woman_target_lock
+  Memory   : The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore. What does she want?
+  Date     : 2024-10-05T23:48:00Z
+  Feelings : ['suspicious', 'intrigued', 'on edge']
+  Effect   : Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.
+
+[ OPINIONS FORMED ]
+  1. This isn't random. The stillness, the focused stares... this feels like a scene waiting for a cue. Maybe they're all in on something. Or maybe she's waiting for me to make a move on the businessman.
+  2. The woman is either a cop, a rival, or someone with their own game. Her shift from subtle observation to blatant staring is a power move. She's trying to rattle me or gauge my reaction.
+  3. The businessman is the perfect mark, but he might also be the bait. This whole setup reeks of a trap. Or... it's an opportunity to turn the tables on whoever set it.
+
+[ INTERNAL MONOLOGUE ]
+  "Too quiet. Way too quiet. Everyone's a statue. The suit's a wallet on legs, but he's not even twitching. And her... she's not hiding it anymore. She's looking right at me. Is this for me? Did I walk into something? Or did I just become the most interesting thing in the room? My fingers are drumming... maybe I should stop. No. Let them see I'm not afraid of the silence. Let her see I see her. This could be fun. Who blinks first? Maybe I should go over to her. Or maybe I should take the watch and see if she reacts. The game just changed. I love it when the game changes."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slowly, deliberately, to face the woman in the booth.
+  NECK       Tilted slightly, as if studying an interesting specimen.
+  EYES       Lock onto hers, unblinking, with a cold, analytical intensity.
+  MOUTH      Slowly curls into a small, unsettling smirk.
+  TORSO      Leans back slightly against the bar, projecting a casual, unconcerned posture.
+  ARM1       Rests on the bar, elbow bent.
+  HAND1      Stops drumming. Fingers curl loosely around the edge of the bar.
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

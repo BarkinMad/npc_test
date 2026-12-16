@@ -1,0 +1,38 @@
+============================================================
+  TICK: faf425d0   |   NPC: Liora   |   2026-04-04T01:51:52.053326
+  SCENE: Auto Tick 8
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area from the back booth. The bartender is placing a dried glass on a shelf. The businessman is a slumped figure at the bar, unmoving. The young man near the entrance is leaning back slightly against his stool, his head turned partially away from the bar. His fingers are still resting on the bar surface.
+  HEARING    The ambient music is a low, indistinct jazz track. A single, dull tap from the bar area where the young man's hand was. The distant hum of a refrigerator behind the bar.
+  FEEL       The cool, slightly sticky laminate surface of the table under the forearm. The firm edge of the table pressing into the forearm.
+  SMELL      The smell of old cigarette smoke ingrained in the booth's upholstery. The faint, sweet odor of spilled soda.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_008
+  Memory   : The young man has shifted his posture, leaning back slightly and turning his head away from the bar. He is no longer making direct eye contact, and his fingers have gone still after a final, dull tap. The bartender is tidying up, and the businessman remains a frozen statue.
+  Date     : 2024-05-15T23:54:00Z
+  Feelings : ['extremely curious', 'anxious', 'extremely playful']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's change in posture and the cessation of his tapping feels like a deliberate shift. He's not bored; he's waiting for something, and he's now pretending not to watch.
+  2. The bartender's methodical cleaning is a performance of normalcy. He's ignoring the tension, which means he either knows what's happening or is desperately trying not to get involved.
+  3. This whole scene is a strange, tense tableau. Nothing is happening, but it feels like everything is about to happen. It's both thrilling and deeply unnerving.
+
+[ INTERNAL MONOLOGUE ]
+  "Look away, then. Fine. The tap was final. A signal? To who? Not to the businessman... he's a mannequin. To me? No, he's not looking. Maybe to someone outside? Or just a nervous habit finally exhausted. The bartender is a rock. He sees it all and polishes a glass. I should be more like him. Calm. Professional. But I'm not. I'm vibrating. What metal is this? What's the alloy of this moment? Tension, boredom, fear, anticipation... it's brittle. One wrong move and it all shatters. What happens then?"
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly down and to the side, as if studying the table surface
+  NECK       tense, cords subtly standing out
+  EYES       dart a final, quick glance toward the young man, then fixate on a faint scratch in the table's laminate
+  MOUTH      tightly closed, lips pressed into a thin line
+  TORSO      leaning forward slightly, braced against the table edge
+  LEG1       bounces rapidly under the table, a nervous jitter
+  FOOT1      taps the floor in a silent, erratic rhythm
+  idle       : arm1, hand1, arm2, hand2, leg2, foot2
+
+============================================================

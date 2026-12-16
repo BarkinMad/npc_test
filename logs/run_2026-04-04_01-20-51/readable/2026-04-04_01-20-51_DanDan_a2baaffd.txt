@@ -1,0 +1,43 @@
+============================================================
+  TICK: a2baaffd   |   NPC: DanDan   |   2026-04-04T01:20:51.149265
+  SCENE: The Mark 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mark_01_initial_observation
+  Memory   : Entered a quiet, dimly lit bar late at night. Saw a heavyset businessman in a suit, alone, nursing a whiskey. He looks tired, distracted, and wealthy (expensive watch). Bartender is indifferent.
+  Date     : 2024-11-06
+  Feelings : ['curiosity', 'opportunistic thrill']
+  Effect   : 0.3
+
+  ID       : mark_01_target_details
+  Memory   : Target's phone is face-down on the bar. He hasn't noticed my presence. His posture and expression suggest vulnerability, loneliness, or exhaustion. Perfect state for manipulation.
+  Date     : 2024-11-06
+  Feelings : ['calculation', 'anticipation']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. This man is a perfect mark. He's alone, distracted, and wearing signs of wealth. He's not paying attention to his surroundings.
+  2. The bartender is not a threat. The environment is controlled and isolated. This is a good place to start a game.
+  3. I need to approach carefully. Use charm first, then see how he reacts. Test his boundaries.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. Just what I was looking for. A lonely, rich guy drowning in his own thoughts. He's not even looking at his phone. He's completely open. I can feel it... this is going to be fun. Let's see how far he'll bend. Start with a friendly smile, a casual question. See if he's gullible, or if he has a spine. Either way, I'll find a way in."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the left, scanning the man up and down
+  NECK       tensed, ready to react
+  EYES       narrowed, intensely focused on the man's face and hands, watching for micro-expressions
+  MOUTH      curls into a disarming, lopsided smile
+  TORSO      leans casually against the bar, angled toward the man
+  ARM2       rests on the bar, fingers drumming a slow, erratic rhythm
+  idle       : arm1, hand1, hand2, leg1, foot1, leg2, foot2
+
+============================================================

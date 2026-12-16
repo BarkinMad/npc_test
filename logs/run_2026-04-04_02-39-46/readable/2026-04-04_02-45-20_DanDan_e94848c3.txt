@@ -1,0 +1,48 @@
+============================================================
+  TICK: e94848c3   |   NPC: DanDan   |   2026-04-04T02:45:20.754871
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The businessman's shoulders tense slightly. The bartender stops drying the glass and turns, leaning his elbows on the bar, looking directly at NPC_1. The bartender's expression is neutral, but his gaze is steady and assessing. The woman in the back booth shifts her weight, her head tilting as she watches the bartender's movement.
+  HEARING    The low hum of the bar's ventilation system. The businessman lets out a long, quiet sigh. The bartender clears his throat softly.
+  FEEL       The smooth, cool surface of the bar under the fingertips of the hand resting there. The faint vibration of a subwoofer from music playing somewhere deeper in the building.
+  SMELL      The stale, lingering scent of old beer and pine-scented cleaner.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_assessing
+  Memory   : The bartender stopped cleaning and turned to lean on the bar, looking directly at me with a steady, neutral, assessing gaze. He's not just watching anymore; he's actively evaluating me.
+  Date     : 2023-10-27T23:50:00Z
+  Feelings : ['provoked', 'assessed']
+  Effect   : 0.4
+
+  ID       : mem_mark_sighs
+  Memory   : The businessman let out a long, quiet sigh after the bartender positioned himself. He's tense and trying to calm himself, a clear sign of distress.
+  Date     : 2023-10-27T23:50:00Z
+  Feelings : ['satisfied', 'calculating']
+  Effect   : 0.5
+
+  ID       : mem_woman_tilts_head
+  Memory   : The woman in the back booth shifted her weight and tilted her head, watching the bartender's movement. She's tracking the power dynamic, not just the conflict.
+  Date     : 2023-10-27T23:50:00Z
+  Feelings : ['paranoid', 'intrigued']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is the real obstacle now. He's decided to protect the mark, making him the new primary target.
+  2. The mark is scared and relying on the bartender for safety. His sigh is a victory, but the game has changed.
+  3. The woman is too interested. She's not just a bystander; she's analyzing the situation like a player.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. The bartender took the bait. He thinks he's in control now, standing guard. But he just made himself the center of the game. The mark is trembling, a little sigh of fear. And the woman... she's studying us. Is she with him? Cops? Just a freak like me? Doesn't matter. The board is set. Time to see how loyal this bartender really is, or how easily he breaks."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts very slightly, chin pointing towards the bartender
+  NECK       Relaxed, but muscles subtly tensed
+  EYES       Locked onto the bartender's gaze, unblinking and intense
+  MOUTH      Forms a faint, slow, unsettling smile that doesn't reach the eyes
+  TORSO      Leans forward an inch over the bar, invading the space
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

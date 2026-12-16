@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "memory_bar_intro",
+      "desc": "Entered a quiet, dimly lit bar late at night. Saw a distracted, heavyset businessman in his 50s drinking alone, wearing an expensive watch. The bartender was preoccupied.",
+      "date": "2024-11-21T23:45:00Z",
+      "feelings": [
+        "curious",
+        "opportunistic",
+        "focused"
+      ],
+      "long_term_effect": "Potential target identified in a vulnerable, isolated setting.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

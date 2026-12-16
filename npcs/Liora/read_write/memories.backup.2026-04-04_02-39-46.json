@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mem_001",
+      "desc": "Observed a young man in a worn hoodie enter the bar late at night. He stopped just inside the door and is intently watching the heavyset businessman at the bar, not the bartender.",
+      "date": "2024-05-15T23:47:00Z",
+      "feelings": [
+        "curious",
+        "slightly anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.10000000000000014,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_002",
+      "desc": "The young man in dark clothing is now leaning against the bar several stools away from the businessman. He is scanning the room, and his fingers are drumming silently on the bar surface, suggesting impatience or nervous energy.",
+      "date": "2024-05-15T23:48:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.20000000000000015,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_003",
+      "desc": "The young man has stopped his nervous finger-drumming and his smirk is gone. His posture is less tense, and he is now watching the motionless businessman with a neutral expression.",
+      "date": "2024-05-15T23:49:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.30000000000000016,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_004",
+      "desc": "The young man near the entrance is now leaning on the bar, his eyes slowly scanning between the businessman and me. He has a faint, twitching smirk and his fingers are drumming an erratic, quiet pattern on the wood.",
+      "date": "2024-05-15T23:50:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.40000000000000013,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_005",
+      "desc": "The young man near the entrance is leaning back against the bar, looking directly at my booth with a fixed smirk. The businessman is stiff and staring ahead. The bartender is focused on wiping a glass, ignoring everyone.",
+      "date": "2024-05-15T23:51:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.5000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_006",
+      "desc": "The young man's half-smile and eye contact are unbroken. His finger-tapping continues, arrhythmic and soft. The bartender and businessman are static. The bar entrance is clear. The atmosphere is tense and quiet.",
+      "date": "2024-05-15T23:52:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_007",
+      "desc": "The young man maintains his posture and eye contact. His finger-tapping continues, a soft, constant rhythm on the bar. The bartender is cleaning, and the businessman is still frozen. The atmosphere is thick with unspoken tension.",
+      "date": "2024-05-15T23:53:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_008",
+      "desc": "The young man has shifted his posture, leaning back slightly and turning his head away from the bar. He is no longer making direct eye contact, and his fingers have gone still after a final, dull tap. The bartender is tidying up, and the businessman remains a frozen statue.",
+      "date": "2024-05-15T23:54:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_009",
+      "desc": "The young man has looked away, breaking the direct eye contact. He's leaning against the bar, seemingly disengaged now. The bartender is wiping down the bar, and the businessman is still staring intently into his glass, frozen in his own world.",
+      "date": "2024-05-15T23:55:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_010",
+      "desc": "The young man is now completely still, leaning against the bar rail with his head held motionless, as if listening intently or waiting. The bartender continues his repetitive cleaning, and the businessman remains frozen, his phone face-down and his whiskey untouched.",
+      "date": "2024-05-16T00:00:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

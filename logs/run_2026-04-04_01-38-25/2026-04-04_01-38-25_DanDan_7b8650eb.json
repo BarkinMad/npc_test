@@ -1,0 +1,66 @@
+{
+  "tick_id": "7b8650eb-5eee-404a-8c7d-70d22d2342e5",
+  "timestamp": "2026-04-04T01:38:25.534330",
+  "npc": "DanDan",
+  "situation": "the_mark",
+  "sensory_input": {
+    "situation_name": "the_mark",
+    "sight": "A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar \u2014 a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.",
+    "hearing": "Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.",
+    "feel": "Cool air. The door just closed behind you. Your eyes are still adjusting.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Nothing yet."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bar_arrival",
+      "desc": "Entered a quiet, dimly lit bar late at night. Bartender is disengaged. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, wearing an expensive watch, with his phone on the bar.",
+      "date": "2024-10-05T23:45:00Z",
+      "feelings": [
+        "curious",
+        "calculating",
+        "alert"
+      ],
+      "long_term_effect": "A potential target identified in a vulnerable, isolated setting.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The man at the bar is distracted, tired, and wearing expensive items. He's a perfect mark\u2014isolated and not paying attention to his surroundings.",
+    "The bartender is not a threat; he's focused on his own tasks and shows no interest in the patrons.",
+    "The environment is ideal: quiet, dark, and with few witnesses. It feels like a stage set just for me."
+  ],
+  "internal_monologue": "Perfect. Just one guy, drowning his sorrows. That watch looks heavy... and that phone is just sitting there, begging to be 'borrowed.' He hasn't even looked up. This is too easy. Let's see how far we can take this. Should I start with a friendly chat, or go straight for the distraction? Either way, he's not leaving with that watch.",
+  "body_actions": {
+    "head": "tilts slightly, observing the man's profile and the watch",
+    "neck": "tense, ready to move",
+    "eyes": "narrowed, flicking between the man's face, watch, and phone",
+    "mouth": "a faint, unsettling smirk",
+    "torso": "leans casually against the bar a few stools away from the man",
+    "arm1": "rests on the bar top, fingers drumming a slow, silent rhythm",
+    "hand1": "idle",
+    "arm2": "hangs loosely at side",
+    "hand2": "idle",
+    "leg1": "crossed over the other at the ankle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"7b8650eb-5eee-404a-8c7d-70d22d2342e5\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bar_arrival\",\n      \"desc\": \"Entered a quiet, dimly lit bar late at night. Bartender is disengaged. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, wearing an expensive watch, with his phone on the bar.\",\n      \"date\": \"2024-10-05T23:45:00Z\",\n      \"feelings\": [\"curious\", \"calculating\", \"alert\"],\n      \"long_term_effect\": \"A potential target identified in a vulnerable, isolated setting.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The man at the bar is distracted, tired, and wearing expensive items. He's a perfect mark\u2014isolated and not paying attention to his surroundings.\",\n    \"The bartender is not a threat; he's focused on his own tasks and shows no interest in the patrons.\",\n    \"The environment is ideal: quiet, dark, and with few witnesses. It feels like a stage set just for me.\"\n  ],\n  \"internal_monologue\": \"Perfect. Just one guy, drowning his sorrows. That watch looks heavy... and that phone is just sitting there, begging to be 'borrowed.' He hasn't even looked up. This is too easy. Let's see how far we can take this. Should I start with a friendly chat, or go straight for the distraction? Either way, he's not leaving with that watch.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"7b8650eb-5eee-404a-8c7d-70d22d2342e5\",\n  \"timestamp\": \"2026-04-04T01:38:25.534330\",\n  \"body\": {\n    \"head\": \"tilts slightly, observing the man's profile and the watch\",\n    \"neck\": \"tense, ready to move\",\n    \"eyes\": \"narrowed, flicking between the man's face, watch, and phone\",\n    \"mouth\": \"a faint, unsettling smirk\",\n    \"torso\": \"leans casually against the bar a few stools away from the man\",\n    \"arm1\": \"rests on the bar top, fingers drumming a slow, silent rhythm\",\n    \"hand1\": \"idle\",\n    \"arm2\": \"hangs loosely at side\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"crossed over the other at the ankle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

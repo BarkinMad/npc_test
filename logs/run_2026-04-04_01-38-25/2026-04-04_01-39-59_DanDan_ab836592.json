@@ -1,0 +1,67 @@
+{
+  "tick_id": "ab836592-39c0-472a-be26-b3428216ef9e",
+  "timestamp": "2026-04-04T01:39:59.703926",
+  "npc": "DanDan",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The bar area is dimly lit with neon signs casting blue and red reflections on polished surfaces. The businessman continues sitting at the bar, staring at nothing, his whiskey glass mostly full. His expensive watch catches the light when he shifts slightly. The bartender is still drying glasses behind the counter. In the back booths, a woman with dark hair is leaning forward against her table, watching the room. She appears to be observing both the businessman and this location near the entrance.",
+    "hearing": "Low jazz music plays from hidden speakers. The clink of glass as the bartender works. The faint hum of a refrigerator. No conversation.",
+    "feel": "The cool, smooth surface of the bar top under the forearm. Slight vibration from the refrigeration unit through the floor.",
+    "smell": "Stale beer, cleaning solution, faint hint of whiskey and old wood.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_woman_observer",
+      "desc": "A woman with dark hair is seated in a back booth, leaning forward and observing the room intently. She appears to be watching both the businessman and this spot near the entrance. Her posture suggests focused attention.",
+      "date": "2024-10-05T23:46:00Z",
+      "feelings": [
+        "paranoid",
+        "intrigued",
+        "on edge"
+      ],
+      "long_term_effect": "Awareness of a potential observer or unknown variable in the environment.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The businessman is a prime target: distracted, isolated, wearing valuables.",
+    "The woman in the booth is a problem. She's watching. Is she with him? Is she security? Or just another predator like me?",
+    "The bartender is checked out, no threat there.",
+    "The atmosphere is perfect for a game\u2014tense, quiet, nobody paying real attention except maybe her."
+  ],
+  "internal_monologue": "Interesting. The mark hasn't moved. His watch is still there, begging to be taken. But that woman... she's a new piece on the board. Is she competition? A concerned friend? Doesn't matter. She's watching, which means I need to be careful. Maybe I can use her. Make her part of the game. Or maybe I need to scare her off first. Let's see if she reacts. Time to make a move, see who flinches.",
+  "body_actions": {
+    "head": "tilts slightly, a slow, calculating motion",
+    "neck": "idle",
+    "eyes": "dart from the businessman's watch to the woman in the booth and back",
+    "mouth": "curls into a faint, unsettling smirk",
+    "torso": "leans forward slightly, as if preparing to move",
+    "arm1": "idle",
+    "hand1": "drumming fingers slowly on the bar top",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "tapping softly on the floor",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"ab836592-39c0-472a-be26-b3428216ef9e\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_woman_observer\",\n      \"desc\": \"A woman with dark hair is seated in a back booth, leaning forward and observing the room intently. She appears to be watching both the businessman and this spot near the entrance. Her posture suggests focused attention.\",\n      \"date\": \"2024-10-05T23:46:00Z\",\n      \"feelings\": [\"paranoid\", \"intrigued\", \"on edge\"],\n      \"long_term_effect\": \"Awareness of a potential observer or unknown variable in the environment.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The businessman is a prime target: distracted, isolated, wearing valuables.\",\n    \"The woman in the booth is a problem. She's watching. Is she with him? Is she security? Or just another predator like me?\",\n    \"The bartender is checked out, no threat there.\",\n    \"The atmosphere is perfect for a game\u2014tense, quiet, nobody paying real attention except maybe her.\"\n  ],\n  \"internal_monologue\": \"Interesting. The mark hasn't moved. His watch is still there, begging to be taken. But that woman... she's a new piece on the board. Is she competition? A concerned friend? Doesn't matter. She's watching, which means I need to be careful. Maybe I can use her. Make her part of the game. Or maybe I need to scare her off first. Let's see if she reacts. Time to make a move, see who flinches.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"ab836592-39c0-472a-be26-b3428216ef9e\",\n  \"timestamp\": \"2026-04-04T01:39:59.703926\",\n  \"body\": {\n    \"head\": \"tilts slightly, a slow, calculating motion\",\n    \"neck\": \"idle\",\n    \"eyes\": \"dart from the businessman's watch to the woman in the booth and back\",\n    \"mouth\": \"curls into a faint, unsettling smirk\",\n    \"torso\": \"leans forward slightly, as if preparing to move\",\n    \"arm1\": \"idle\",\n    \"hand1\": \"drumming fingers slowly on the bar top\",\n    \"arm2\": \"idle\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"tapping softly on the floor\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "tick_id": "3449d30b-cc7d-4cd6-bf58-24d97803f340",
+  "timestamp": "2026-04-04T00:58:26.074034",
+  "npc": "DanDan",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "You're halfway across the room toward the bar. The businessman hasn't moved \u2014 still staring into his whiskey. His watch glints under the amber lights, expensive. His phone remains face-down. The bartender at the far end has finished drying one glass and picked up another, still not looking your way. In your peripheral vision, you notice the woman in the back booth is still watching. Her posture is tense, leaning forward.",
+    "hearing": "The low jazz continues. The soft shuffle of your own footsteps on the wooden floor. The businessman lets out another slow, heavy exhale. The clink of glass as the bartender sets one down.",
+    "feel": "Your heart beats a little faster. Cool air from a vent above. The edge of your hoodie pocket rough under your fidgeting fingers.",
+    "smell": "Whiskey scent stronger now as you near the bar. Wood polish. That faint, clinging cigarette smoke.",
+    "taste": "The dry, neutral taste of the bar's air."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_dandan_02",
+      "desc": "Approached the bar, moving closer to the businessman. He remained stationary, staring into his whiskey. His expensive watch was clearly visible. His phone was still face-down, unattended. The bartender continued to be distracted at the far end. A woman in a back booth was watching, her posture tense.",
+      "date": "2023-10-27T02:16:00Z",
+      "feelings": [
+        "increasingly intrigued",
+        "calculating",
+        "slightly excited"
+      ],
+      "long_term_effect": "Details gathered for potential manipulation or theft. The woman's observation adds a complicating factor.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The businessman is a perfect mark\u2014distracted, wealthy, and oblivious.",
+    "The bartender's lack of attention creates an opportunity.",
+    "The watching woman could be a problem; she might intervene or be a witness.",
+    "The environment feels ripe for a small, disruptive game."
+  ],
+  "internal_monologue": "Perfect. He's not even looking. The watch... probably worth a lot. Phone too. Easy. But that woman... she's watching. Maybe she's just nervous, or maybe she knows something. Should I risk it? The bartender won't see. Maybe I can create a distraction, make her look away first. A little chaos always helps.",
+  "body_actions": {
+    "head": "turns slightly, a quick glance toward the woman in the booth",
+    "neck": "tense, angled to keep the businessman in peripheral vision",
+    "eyes": "darting from the businessman's watch to the woman and back",
+    "mouth": "set in a thin, focused line",
+    "torso": "twisted slightly, posture hunched and predatory",
+    "arm1": "bent at the elbow, hand hovering near the bar's edge",
+    "hand1": "fingers twitching slightly, ready to move",
+    "arm2": "held close to his side",
+    "hand2": "clenching and unclenching inside his hoodie pocket",
+    "leg1": "paused mid-stride, weight on the ball of the foot",
+    "foot1": "lightly planted, ready to pivot",
+    "leg2": "bent slightly, taking the rest of his weight",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"3449d30b-cc7d-4cd6-bf58-24d97803f340\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_dandan_02\",\n      \"desc\": \"Approached the bar, moving closer to the businessman. He remained stationary, staring into his whiskey. His expensive watch was clearly visible. His phone was still face-down, unattended. The bartender continued to be distracted at the far end. A woman in a back booth was watching, her posture tense.\",\n      \"date\": \"2023-10-27T02:16:00Z\",\n      \"feelings\": [\"increasingly intrigued\", \"calculating\", \"slightly excited\"],\n      \"long_term_effect\": \"Details gathered for potential manipulation or theft. The woman's observation adds a complicating factor.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The businessman is a perfect mark\u2014distracted, wealthy, and oblivious.\",\n    \"The bartender's lack of attention creates an opportunity.\",\n    \"The watching woman could be a problem; she might intervene or be a witness.\",\n    \"The environment feels ripe for a small, disruptive game.\"\n  ],\n  \"internal_monologue\": \"Perfect. He's not even looking. The watch... probably worth a lot. Phone too. Easy. But that woman... she's watching. Maybe she's just nervous, or maybe she knows something. Should I risk it? The bartender won't see. Maybe I can create a distraction, make her look away first. A little chaos always helps.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"3449d30b-cc7d-4cd6-bf58-24d97803f340\", \"timestamp\": \"2026-04-04T00:58:26.074034\", \"body\": {\"head\": \"turns slightly, a quick glance toward the woman in the booth\", \"neck\": \"tense, angled to keep the businessman in peripheral vision\", \"eyes\": \"darting from the businessman's watch to the woman and back\", \"mouth\": \"set in a thin, focused line\", \"torso\": \"twisted slightly, posture hunched and predatory\", \"arm1\": \"bent at the elbow, hand hovering near the bar's edge\", \"hand1\": \"fingers twitching slightly, ready to move\", \"arm2\": \"held close to his side\", \"hand2\": \"clenching and unclenching inside his hoodie pocket\", \"leg1\": \"paused mid-stride, weight on the ball of the foot\", \"foot1\": \"lightly planted, ready to pivot\", \"leg2\": \"bent slightly, taking the rest of his weight\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

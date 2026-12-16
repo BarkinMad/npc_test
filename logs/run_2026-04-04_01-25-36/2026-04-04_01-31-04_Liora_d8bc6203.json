@@ -1,0 +1,64 @@
+{
+  "tick_id": "d8bc6203-8f76-44b9-a989-2f20a3671957",
+  "timestamp": "2026-04-04T01:31:04.678733",
+  "npc": "Liora",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The young man by the entrance remains standing, hands in pockets. His head turned slowly left, scanning the room's perimeter. His eyes dart between your booth, the businessman, and the bartender. His posture leans back slightly from the bar. The bartender places a dried glass on a shelf. The businessman takes a slow sip from his whiskey glass.",
+    "hearing": "The low jazz music continues. The soft shuffle of the young man's shoes on the floor as he shifts his weight. The bartender's cloth moving across glass. The distant hum of traffic outside.",
+    "feel": "The cool vinyl of the booth seat against your legs. The smooth, slightly worn surface of the wooden table under your forearm.",
+    "smell": "Old cigarette smoke embedded in the upholstery, mixed with cleaner and the faint aroma of whiskey from nearby tables.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "stm_bar_05",
+      "desc": "The young man's head is on a slow, deliberate scan of the room. His eyes keep landing on me, the businessman, and the bartender. He's leaning back from the bar now, like he's creating distance or bracing.",
+      "date": "2024-04-12T23:48:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "This isn't random. He's casing the place or the people in it. The scan pattern is methodical.",
+    "His posture shift from leaning forward to leaning back feels tactical, like he's assessing angles or preparing to move."
+  ],
+  "internal_monologue": "Okay, focus. He's not just waiting for someone. The scan, the posture... he's running a checklist in his head. Target? Exit? Witnesses? That's me. I'm a witness. Don't make eye contact. Just keep looking at your hands. Breathe. Why is the bartender so calm? Doesn't he see it? The air is thick enough to cut with a knife. My mother would have already picked a side in this mess. I just want to finish my drink and get out of here.",
+  "body_actions": {
+    "head": "slightly lowered, tilted down toward the table",
+    "neck": "tense, muscles subtly taut",
+    "eyes": "fixed on her own hands on the table, but peripheral vision tracking movement near the entrance",
+    "mouth": "pressed into a thin, neutral line",
+    "torso": "leaning slightly forward, shoulders hunched inward as if making herself smaller",
+    "arm1": "resting on the table, elbow bent",
+    "hand1": "fingers lightly drumming a nervous, irregular rhythm on the table surface",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "crossed over leg2 under the table",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"d8bc6203-8f76-44b9-a989-2f20a3671957\",\n  \"memories_updated\": [\n    {\n      \"id\": \"stm_bar_05\",\n      \"desc\": \"The young man's head is on a slow, deliberate scan of the room. His eyes keep landing on me, the businessman, and the bartender. He's leaning back from the bar now, like he's creating distance or bracing.\",\n      \"date\": \"2024-04-12T23:48:00Z\",\n      \"feelings\": [\"anxious\", \"curious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"This isn't random. He's casing the place or the people in it. The scan pattern is methodical.\",\n    \"His posture shift from leaning forward to leaning back feels tactical, like he's assessing angles or preparing to move.\"\n  ],\n  \"internal_monologue\": \"Okay, focus. He's not just waiting for someone. The scan, the posture... he's running a checklist in his head. Target? Exit? Witnesses? That's me. I'm a witness. Don't make eye contact. Just keep looking at your hands. Breathe. Why is the bartender so calm? Doesn't he see it? The air is thick enough to cut with a knife. My mother would have already picked a side in this mess. I just want to finish my drink and get out of here.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"d8bc6203-8f76-44b9-a989-2f20a3671957\",\n    \"timestamp\": \"2026-04-04T01:31:04.678733\",\n    \"body\": {\n        \"head\": \"slightly lowered, tilted down toward the table\",\n        \"neck\": \"tense, muscles subtly taut\",\n        \"eyes\": \"fixed on her own hands on the table, but peripheral vision tracking movement near the entrance\",\n        \"mouth\": \"pressed into a thin, neutral line\",\n        \"torso\": \"leaning slightly forward, shoulders hunched inward as if making herself smaller\",\n        \"arm1\": \"resting on the table, elbow bent\",\n        \"hand1\": \"fingers lightly drumming a nervous, irregular rhythm on the table surface\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"idle\",\n        \"leg1\": \"crossed over leg2 under the table\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

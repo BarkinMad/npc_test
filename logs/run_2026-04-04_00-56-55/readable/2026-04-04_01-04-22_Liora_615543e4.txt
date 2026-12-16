@@ -1,0 +1,43 @@
+============================================================
+  TICK: 615543e4   |   NPC: Liora   |   2026-04-04T01:04:22.522761
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man at the bar hasn't moved his head or broken his stare. His posture remains the same, leaning against the bar, hand in pocket. The bartender has stopped pretending to work and is now leaning against the back counter, arms crossed, watching the young man with clear, professional wariness. The businessman coughs softly into his hand, the first real movement from him in minutes.
+  HEARING    The music changes from saxophone to a slow, somber piano. The young man remains silent. The businessman's cough is muffled. The ice in your own glass shifts slightly as you set it down. The bartender's quiet throat-clearing is audible from his new position.
+  FEEL       The cold sip of gin is a shock on your tongue. The condensation from the glass has left a wet spot on the table. Your legs are still tense, ready. Your hand, now looser, feels the lingering ache from your earlier tight grip. The vinyl booth is cool against your back.
+  SMELL      Gin and tonic, stronger now from the disturbed drink. The whiskey and cologne scent persists. A faint, stale smell from the businessman's direction after his cough.
+  TASTE      The crisp, botanical bite of the gin, followed by the tonic's quinine bitterness. It's bracing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_05
+  Memory   : The bartender stopped pretending to work and is now leaning against the back counter, arms crossed, watching the young man with professional wariness. The businessman coughed, the first movement from him in minutes.
+  Date     : 2024-05-27T23:46:15Z
+  Feelings : ['Anxious', 'Curious']
+  Effect   : Low
+
+[ OPINIONS FORMED ]
+  1. The bartender is now actively assessing the situation, which makes the tension more official.
+  2. The businessman's cough suggests he's unaware of the danger, making him seem vulnerable.
+  3. The young man's unwavering stare feels like a predator waiting for a moment to strike.
+
+[ INTERNAL MONOLOGUE ]
+  "Bartender's finally paying attention. Good. But he's just watching, not intervening. That young man's stare is unnerving... he's not even blinking. The businessman is oblivious, coughing like he's just got a tickle. This feels like a slow-motion robbery setup. Should I say something? My legs are tense, ready to move. But I'm just a metallurgist, not a cop. Dry humor: Maybe I should offer to analyze the composition of that watch he's eyeing."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slightly toward the bar, keeping the young man in peripheral vision.
+  NECK       Stiff, tense.
+  EYES       Dart between the young man's face and the businessman's oblivious posture.
+  MOUTH      Presses lips together in a thin line.
+  TORSO      Leans back against the cool vinyl of the booth, trying to appear casual but ready.
+  ARM1       Idle.
+  HAND1      Slowly rotates the gin glass on the table, creating a soft scraping sound.
+  ARM2       Idle.
+  HAND2      Idle.
+  LEG1       Tense, foot planted firmly on the floor.
+  FOOT1      Idle.
+  LEG2       Tense, foot planted firmly on the floor.
+  FOOT2      Idle.
+
+============================================================

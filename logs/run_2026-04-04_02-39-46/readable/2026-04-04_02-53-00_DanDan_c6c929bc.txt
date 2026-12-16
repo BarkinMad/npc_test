@@ -1,0 +1,44 @@
+============================================================
+  TICK: c6c929bc   |   NPC: DanDan   |   2026-04-04T02:53:00.382183
+  SCENE: Auto Tick 10
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender stops drying the glass, his hand pausing. He slowly turns his head to look directly at you. The businessman at the bar shifts his posture, uncrossing his legs and placing both feet on the floor.
+  HEARING    The clink of the businessman's glass being set down firmly on the bar. The bartender's voice, low and firm: 'You waiting on something?'
+  FEEL       The cool, lacquered wood of the bar edge pressing against your lower back.
+  SMELL      Stale beer, whiskey, and a hint of disinfectant.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_direct_confrontation
+  Memory   : The bartender verbally confronted me with 'You waiting on something?' His tone was firm, low, and direct. He's no longer just watching or signaling; he's actively challenging me, demanding a response and making his role as protector explicit.
+  Date     : 2023-10-27T23:55:00Z
+  Feelings : ['provoked', 'cornered', 'calculating']
+  Effect   : 0.6
+
+  ID       : mem_mark_glass_slam_retreat
+  Memory   : The businessman slammed his glass down firmly on the bar just before the bartender spoke. It was a sharp, definitive sound. Combined with his posture change (feet on the floor), it signals he's bracing himself, ready to react, but he's still using the bartender as his shield.
+  Date     : 2023-10-27T23:55:00Z
+  Feelings : ['satisfied', 'manipulative']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. The bartender is done playing games. He's taking control of the situation and forcing me to declare my intentions.
+  2. The businessman is scared but trying to project defiance through his actions (slammed glass, posture). He's relying entirely on the bartender now.
+  3. The dynamic has shifted from a subtle power play to an open confrontation. The next move is critical.
+
+[ INTERNAL MONOLOGUE ]
+  "There it is. The line in the sand. He's not asking, he's demanding. The mark is trying to look tough but he's shaking. The bartender thinks he's in charge now. This is more fun than I expected. Do I push him? See if he'll actually throw me out? Or do I play it charming, back off, and let them think they've won? The watcher in the back must be loving this. Maybe I should give them a real show."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly to the side, as if considering a complex puzzle.
+  EYES       Widen for a moment, then narrow, focusing intently on the bartender's face.
+  MOUTH      Slowly curls into a wide, unnerving grin, showing teeth. Says, softly: 'Just enjoying the atmosphere. And the show.'
+  TORSO      Leans forward slightly, putting more weight on the bar.
+  ARM1       Rests elbow on the bar, propping up the head.
+  ARM2       Hangs loosely at his side, fingers twitching slightly.
+  LEG1       Crosses ankle over the other leg, a relaxed but cocky pose.
+  idle       : neck, hand1, hand2, foot1, leg2, foot2
+
+============================================================

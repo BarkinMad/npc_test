@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mem_dandan_01",
+      "desc": "Entered a quiet, dimly lit bar late at night. Bartender was distracted at the far end. One other patron: a heavyset man in his 50s in a suit, wearing an expensive watch, drinking whiskey alone. He seemed lost in thought, not paying attention to his surroundings. His phone was face-down on the bar.",
+      "date": "2023-10-27T02:15:00Z",
+      "feelings": [
+        "intrigued",
+        "calculating",
+        "slightly amused"
+      ],
+      "long_term_effect": "Potential target identified for observation or a game.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_dandan_02",
+      "desc": "Approached the bar, moving closer to the businessman. He remained stationary, staring into his whiskey. His expensive watch was clearly visible. His phone was still face-down, unattended. The bartender continued to be distracted at the far end. A woman in a back booth was watching, her posture tense.",
+      "date": "2023-10-27T02:16:00Z",
+      "feelings": [
+        "increasingly intrigued",
+        "calculating",
+        "slightly excited"
+      ],
+      "long_term_effect": "Details gathered for potential manipulation or theft. The woman's observation adds a complicating factor.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_dandan_03",
+      "desc": "Closed the final distance, now standing directly behind the businessman's stool. His breathing was shallow and uneven. The woman in the back booth was still watching me intently, her eyes wide and unblinking. The music changed to a slower track, heightening the tension in the silence.",
+      "date": "2023-10-27T02:17:00Z",
+      "feelings": [
+        "focused",
+        "paranoid about the woman",
+        "stimulated by the risk"
+      ],
+      "long_term_effect": "The woman's unwavering observation is a clear threat to any action. The target's state of distraction or distress is confirmed.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_dandan_04",
+      "desc": "The woman in the booth is completely frozen, staring at me with wide, unblinking eyes. Her knuckles are white around her glass. The businessman remains oblivious, motionless. The bartender has moved closer and is watching us, his movements slowed. The tension is palpable, held in the silence between saxophone notes.",
+      "date": "2023-10-27T02:18:00Z",
+      "feelings": [
+        "paranoid",
+        "assessed",
+        "pushed"
+      ],
+      "long_term_effect": "The woman's reaction confirms her as a direct witness and potential threat. The bartender's increased vigilance is a new complication.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_dandan_05",
+      "desc": "The woman took a deliberate sip, her eyes locked on me. Her movements are controlled but tense. The bartender has stopped pretending to work and is now openly watching me, arms crossed. The target businessman coughed but remains motionless. The music shifted to a slow piano piece, amplifying the silent standoff.",
+      "date": "2023-10-27T02:19:00Z",
+      "feelings": [
+        "paranoid",
+        "assessed",
+        "cornered",
+        "stimulated"
+      ],
+      "long_term_effect": "The situation has escalated from observation to a direct confrontation. The woman is a confirmed, active witness, and the bartender is now a second, more direct obstacle. Any move will be seen.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

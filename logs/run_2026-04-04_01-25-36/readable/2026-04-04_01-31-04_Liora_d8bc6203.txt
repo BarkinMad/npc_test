@@ -1,0 +1,38 @@
+============================================================
+  TICK: d8bc6203   |   NPC: Liora   |   2026-04-04T01:31:04.678733
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man by the entrance remains standing, hands in pockets. His head turned slowly left, scanning the room's perimeter. His eyes dart between your booth, the businessman, and the bartender. His posture leans back slightly from the bar. The bartender places a dried glass on a shelf. The businessman takes a slow sip from his whiskey glass.
+  HEARING    The low jazz music continues. The soft shuffle of the young man's shoes on the floor as he shifts his weight. The bartender's cloth moving across glass. The distant hum of traffic outside.
+  FEEL       The cool vinyl of the booth seat against your legs. The smooth, slightly worn surface of the wooden table under your forearm.
+  SMELL      Old cigarette smoke embedded in the upholstery, mixed with cleaner and the faint aroma of whiskey from nearby tables.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_bar_05
+  Memory   : The young man's head is on a slow, deliberate scan of the room. His eyes keep landing on me, the businessman, and the bartender. He's leaning back from the bar now, like he's creating distance or bracing.
+  Date     : 2024-04-12T23:48:00Z
+  Feelings : ['anxious', 'curious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. This isn't random. He's casing the place or the people in it. The scan pattern is methodical.
+  2. His posture shift from leaning forward to leaning back feels tactical, like he's assessing angles or preparing to move.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, focus. He's not just waiting for someone. The scan, the posture... he's running a checklist in his head. Target? Exit? Witnesses? That's me. I'm a witness. Don't make eye contact. Just keep looking at your hands. Breathe. Why is the bartender so calm? Doesn't he see it? The air is thick enough to cut with a knife. My mother would have already picked a side in this mess. I just want to finish my drink and get out of here."
+
+[ BODY ACTIONS ]
+  HEAD       slightly lowered, tilted down toward the table
+  NECK       tense, muscles subtly taut
+  EYES       fixed on her own hands on the table, but peripheral vision tracking movement near the entrance
+  MOUTH      pressed into a thin, neutral line
+  TORSO      leaning slightly forward, shoulders hunched inward as if making herself smaller
+  ARM1       resting on the table, elbow bent
+  HAND1      fingers lightly drumming a nervous, irregular rhythm on the table surface
+  LEG1       crossed over leg2 under the table
+  idle       : arm2, hand2, foot1, leg2, foot2
+
+============================================================

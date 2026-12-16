@@ -1,0 +1,41 @@
+============================================================
+  TICK: 21807940   |   NPC: Liora   |   2026-04-04T01:48:00.111784
+  SCENE: Auto Tick 6
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man at the bar maintains his half-smile, his eyes still locked on you. His fingers continue their irregular tapping on the bar. The bartender is drying a glass, his movements methodical. The businessman at the bar is motionless except for raising his glass for another sip. The entrance to the bar is empty.
+  HEARING    The arrhythmic, soft tapping of fingers on the bar surface from the young man's direction. The faint squeak of the bartender's cloth on glass. The low, persistent buzz of the fluorescent light above your booth.
+  FEEL       The hard, slightly sticky surface of the laminate table under your forearm. The cool, smooth edge of your own untouched glass.
+  SMELL      Old cigarette smoke embedded in the vinyl of the booth, spilled soda, and a hint of pine disinfectant.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_006
+  Memory   : The young man's half-smile and eye contact are unbroken. His finger-tapping continues, arrhythmic and soft. The bartender and businessman are static. The bar entrance is clear. The atmosphere is tense and quiet.
+  Date     : 2024-05-15T23:52:00Z
+  Feelings : ['extremely curious', 'anxious', 'extremely playful']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man is definitely here for the businessman, not for a drink. His sustained attention is a threat assessment or a signal.
+  2. The bartender's studied indifference suggests he knows something is about to happen and wants no part of it.
+  3. This standoff is becoming tedious. Someone needs to make a move.
+
+[ INTERNAL MONOLOGUE ]
+  "The smirk is back. He's playing a game, waiting for the businessman to crack. The tapping is a tell—nerves or excitement? Probably both. My own glass is still full. I should take a sip, give my hands something to do. This is more interesting than any alloy phase diagram. What's the play here? A shakedown? A warning? The loyalty is one-sided; the businessman doesn't look like he's expecting a friend. My curiosity is itching. Part of me wants to wave, just to see what he'd do. The other part, the anxious part, is screaming to slide lower in the booth. But the playful part... the playful part wins. Let's see how long he can hold that pose."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, maintaining a direct line of sight with the young man
+  NECK       taut, held still
+  EYES       narrowed slightly, analytical gaze fixed on the young man's tapping fingers
+  MOUTH      pressed into a thin, amused line, hint of a smirk at one corner
+  TORSO      leans forward slightly, elbows resting on the table
+  ARM1       bent at the elbow, forearm on the table
+  HAND1      slowly rotates the cool glass on the sticky laminate, not drinking
+  ARM2       bent at the elbow, forearm on the table
+  LEG1       crossed over the other at the knee, foot bouncing with a quick, nervous energy
+  FOOT1      bouncing rhythmically
+  idle       : hand2, leg2, foot2
+
+============================================================

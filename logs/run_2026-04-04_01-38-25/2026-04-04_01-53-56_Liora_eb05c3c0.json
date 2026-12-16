@@ -1,0 +1,66 @@
+{
+  "tick_id": "eb05c3c0-d92b-4eee-a312-765a10e8d108",
+  "timestamp": "2026-04-04T01:53:56.652723",
+  "npc": "Liora",
+  "situation": "auto_tick_9",
+  "sensory_input": {
+    "situation_name": "auto_tick_9",
+    "sight": "The young man near the entrance is still leaning against the bar, looking directly at her. His expression is unchanged. The bartender is wiping down the bar surface now. The businessman is staring at his glass.",
+    "hearing": "The soft clink of a glass being placed on the bar. The distant, muffled sound of a door closing elsewhere in the building. The ambient, low-volume music from the speakers.",
+    "feel": "The hard, cool surface of the table edge pressed against her forearm. The worn laminate of the booth seat.",
+    "smell": "A faint trace of whiskey from the bar area.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_009",
+      "desc": "The young man has looked away, breaking the direct eye contact. He's leaning against the bar, seemingly disengaged now. The bartender is wiping down the bar, and the businessman is still staring intently into his glass, frozen in his own world.",
+      "date": "2024-05-15T23:55:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's interest in me seems to have faded; perhaps he was just bored or observing the room.",
+    "The businessman is deeply preoccupied with something, likely not part of whatever dynamic the young man was involved in.",
+    "The bartender's methodical cleaning suggests a desire for order and routine, a contrast to the tense stillness of the patrons."
+  ],
+  "internal_monologue": "He looked away. Game over? Or just a pause? The tension's dissipated, replaced by... nothing. Just a quiet bar. My curiosity is unsatisfied. The playfulness wants to poke at it, to see if he'll look back. But the anxiety says leave it alone, let the quiet be quiet. Watch the businessman instead. What's in that glass that's so fascinating? Or is he just avoiding looking at anything else?",
+  "body_actions": {
+    "head": "Turns slightly away from the entrance, angling toward the businessman's booth",
+    "neck": "Relaxes slightly, tension easing from shoulders",
+    "eyes": "Shift focus from the young man to the businessman, studying him thoughtfully",
+    "mouth": "Purses lips slightly in a thoughtful expression, then releases a quiet sigh",
+    "torso": "Settles back against the booth seat, posture becoming more casual",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"eb05c3c0-d92b-4eee-a312-765a10e8d108\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_009\",\n      \"desc\": \"The young man has looked away, breaking the direct eye contact. He's leaning against the bar, seemingly disengaged now. The bartender is wiping down the bar, and the businessman is still staring intently into his glass, frozen in his own world.\",\n      \"date\": \"2024-05-15T23:55:00Z\",\n      \"feelings\": [\"extremely curious\", \"anxious\", \"extremely playful\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man's interest in me seems to have faded; perhaps he was just bored or observing the room.\",\n    \"The businessman is deeply preoccupied with something, likely not part of whatever dynamic the young man was involved in.\",\n    \"The bartender's methodical cleaning suggests a desire for order and routine, a contrast to the tense stillness of the patrons.\"\n  ],\n  \"internal_monologue\": \"He looked away. Game over? Or just a pause? The tension's dissipated, replaced by... nothing. Just a quiet bar. My curiosity is unsatisfied. The playfulness wants to poke at it, to see if he'll look back. But the anxiety says leave it alone, let the quiet be quiet. Watch the businessman instead. What's in that glass that's so fascinating? Or is he just avoiding looking at anything else?\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"eb05c3c0-d92b-4eee-a312-765a10e8d108\",\n    \"timestamp\": \"2026-04-04T01:53:56.652723\",\n    \"body\": {\n        \"head\": \"Turns slightly away from the entrance, angling toward the businessman's booth\",\n        \"neck\": \"Relaxes slightly, tension easing from shoulders\",\n        \"eyes\": \"Shift focus from the young man to the businessman, studying him thoughtfully\",\n        \"mouth\": \"Purses lips slightly in a thoughtful expression, then releases a quiet sigh\",\n        \"torso\": \"Settles back against the booth seat, posture becoming more casual\",\n        \"arm1\": \"idle\",\n        \"hand1\": \"idle\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"idle\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

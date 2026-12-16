@@ -1,0 +1,36 @@
+============================================================
+  TICK: eb05c3c0   |   NPC: Liora   |   2026-04-04T01:53:56.652723
+  SCENE: Auto Tick 9
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man near the entrance is still leaning against the bar, looking directly at her. His expression is unchanged. The bartender is wiping down the bar surface now. The businessman is staring at his glass.
+  HEARING    The soft clink of a glass being placed on the bar. The distant, muffled sound of a door closing elsewhere in the building. The ambient, low-volume music from the speakers.
+  FEEL       The hard, cool surface of the table edge pressed against her forearm. The worn laminate of the booth seat.
+  SMELL      A faint trace of whiskey from the bar area.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_009
+  Memory   : The young man has looked away, breaking the direct eye contact. He's leaning against the bar, seemingly disengaged now. The bartender is wiping down the bar, and the businessman is still staring intently into his glass, frozen in his own world.
+  Date     : 2024-05-15T23:55:00Z
+  Feelings : ['extremely curious', 'anxious', 'extremely playful']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's interest in me seems to have faded; perhaps he was just bored or observing the room.
+  2. The businessman is deeply preoccupied with something, likely not part of whatever dynamic the young man was involved in.
+  3. The bartender's methodical cleaning suggests a desire for order and routine, a contrast to the tense stillness of the patrons.
+
+[ INTERNAL MONOLOGUE ]
+  "He looked away. Game over? Or just a pause? The tension's dissipated, replaced by... nothing. Just a quiet bar. My curiosity is unsatisfied. The playfulness wants to poke at it, to see if he'll look back. But the anxiety says leave it alone, let the quiet be quiet. Watch the businessman instead. What's in that glass that's so fascinating? Or is he just avoiding looking at anything else?"
+
+[ BODY ACTIONS ]
+  HEAD       Turns slightly away from the entrance, angling toward the businessman's booth
+  NECK       Relaxes slightly, tension easing from shoulders
+  EYES       Shift focus from the young man to the businessman, studying him thoughtfully
+  MOUTH      Purses lips slightly in a thoughtful expression, then releases a quiet sigh
+  TORSO      Settles back against the booth seat, posture becoming more casual
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

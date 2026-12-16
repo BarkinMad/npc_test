@@ -1,0 +1,36 @@
+============================================================
+  TICK: 71755829   |   NPC: Liora   |   2026-04-04T01:25:36.913221
+  SCENE: Liora Bar 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room — the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in — dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He is not looking at the bartender. He is looking at the businessman.
+  HEARING    Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.
+  FEEL       The booth seat under you, slightly worn vinyl. Drink cool in your hand.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Your drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_bar_01
+  Memory   : In a quiet bar. A young man in a worn hoodie entered and is intently watching a heavyset businessman at the bar.
+  Date     : 2024-04-12T23:45:00Z
+  Feelings : ['curious', 'slightly anxious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's focus on the businessman feels deliberate and potentially problematic. His entrance doesn't seem social.
+  2. The bar's quiet atmosphere has just been disrupted by an unknown variable. The tension feels palpable.
+
+[ INTERNAL MONOLOGUE ]
+  "Hmm. New guy. Not here for a drink, clearly. Hoodie, underweight, that intense stare... He's got a target. The businessman doesn't even see him. This could go south fast. Should I stay out of it? My drink's not even finished. But that look... it's not just anger, it's... planned. Damn my curiosity. Now I'm invested. Let's see what play he makes."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly, observing the door and the young man.
+  NECK       Tense, muscles slightly taut.
+  EYES       Narrowed, tracking the young man's movement from the door to the businessman.
+  MOUTH      Pursed lips, thoughtful silence.
+  TORSO      Leaning forward slightly in the booth, elbows on the table.
+  ARM2       Resting on the table, fingers lightly drumming a slow, anxious rhythm.
+  idle       : arm1, hand1, hand2, leg1, foot1, leg2, foot2
+
+============================================================

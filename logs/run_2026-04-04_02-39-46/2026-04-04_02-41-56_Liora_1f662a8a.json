@@ -1,0 +1,65 @@
+{
+  "tick_id": "1f662a8a-61a7-41e3-8b43-777ff0169941",
+  "timestamp": "2026-04-04T02:41:56.885181",
+  "npc": "Liora",
+  "situation": "auto_tick_3",
+  "sensory_input": {
+    "situation_name": "auto_tick_3",
+    "sight": "The bartender moves to stand near the businessman and the young man at the bar, wiping the counter. The businessman turns his head away from the young man. The young man maintains his position, his eyes still fixed.",
+    "hearing": "The bartender clears his throat softly. The low hum of music. The faint squeak of the businessman's stool as he adjusts.",
+    "feel": "The cool, smooth surface of the glass in your hand.",
+    "smell": "Old wood, alcohol, and faint perfume.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m3",
+      "desc": "The bartender moved to stand near the businessman and young man, wiping the counter. The businessman turned his head away, while the young man maintained his fixed stare.",
+      "date": "2025-05-21T23:45:10Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is trying to defuse the tension, which is smart but might not work.",
+    "The businessman is uncomfortable and trying to disengage, which feels like a smart move.",
+    "The young man's unwavering stare feels predatory, and this is getting more intense."
+  ],
+  "internal_monologue": "Okay, the bartender's positioning himself as a buffer. Smart. Businessman's trying to look away, but that kid's eyes are like drills. This isn't just awkward, it's a pressure cooker. My anxiety's buzzing, but part of me is morbidly curious to see how this plays out. Dry thought: hope the bartender's rag is clean.",
+  "body_actions": {
+    "head": "tilts slightly, watching the trio at the bar with focused curiosity",
+    "neck": "idle",
+    "eyes": "narrowed, darting between the businessman and the young man, analyzing the dynamic",
+    "mouth": "pressed into a thin line, corners twitching slightly in dry amusement",
+    "torso": "leans forward slightly, elbows resting on the table",
+    "arm1": "idle",
+    "hand1": "idle, fingers lightly tapping a slow, anxious rhythm on her glass",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"1f662a8a-61a7-41e3-8b43-777ff0169941\",\n  \"memories_updated\": [\n    {\n      \"id\": \"m3\",\n      \"desc\": \"The bartender moved to stand near the businessman and young man, wiping the counter. The businessman turned his head away, while the young man maintained his fixed stare.\",\n      \"date\": \"2025-05-21T23:45:10Z\",\n      \"feelings\": [\"anxious\", \"curious\"],\n      \"long_term_effect\": \"Might influence future assumptions about tense social situations.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is trying to defuse the tension, which is smart but might not work.\",\n    \"The businessman is uncomfortable and trying to disengage, which feels like a smart move.\",\n    \"The young man's unwavering stare feels predatory, and this is getting more intense.\"\n  ],\n  \"internal_monologue\": \"Okay, the bartender's positioning himself as a buffer. Smart. Businessman's trying to look away, but that kid's eyes are like drills. This isn't just awkward, it's a pressure cooker. My anxiety's buzzing, but part of me is morbidly curious to see how this plays out. Dry thought: hope the bartender's rag is clean.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"1f662a8a-61a7-41e3-8b43-777ff0169941\", \"timestamp\": \"2026-04-04T02:41:56.885181\", \"body\": {\"head\": \"tilts slightly, watching the trio at the bar with focused curiosity\", \"neck\": \"idle\", \"eyes\": \"narrowed, darting between the businessman and the young man, analyzing the dynamic\", \"mouth\": \"pressed into a thin line, corners twitching slightly in dry amusement\", \"torso\": \"leans forward slightly, elbows resting on the table\", \"arm1\": \"idle\", \"hand1\": \"idle, fingers lightly tapping a slow, anxious rhythm on her glass\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

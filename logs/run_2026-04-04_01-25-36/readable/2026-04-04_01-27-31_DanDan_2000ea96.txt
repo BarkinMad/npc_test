@@ -1,0 +1,48 @@
+============================================================
+  TICK: 2000ea96   |   NPC: DanDan   |   2026-04-04T01:27:31.512628
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area is dimly lit with a few patrons scattered about. The businessman at the bar is still nursing his whiskey, his phone face-down. The bartender continues drying glasses slowly. From the doorway, you can see the woman in the back booth has leaned forward slightly, her eyes tracking movement toward your position.
+  HEARING    Low background music plays from hidden speakers. The clink of glassware from the bartender. Muffled conversations from a few other patrons. The door mechanism makes a soft click behind you as it settles.
+  FEEL       A slight draft from the partially open door touches the back of your neck. The cool metal of the door handle is still against your palm.
+  SMELL      Stale beer, cleaning solution, and faint cigarette smoke from outside.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_booth_observation
+  Memory   : A woman in a back booth has noticed my entrance. She's leaning forward, her eyes are tracking something toward me. She's alert and watching.
+  Date     : 2025-04-11T23:47:00Z
+  Feelings : ['cautious', 'annoyed', 'paranoid']
+  Effect   : 0.4
+
+  ID       : mem_bar_atmosphere_details
+  Memory   : The bar is dim, quiet, with low music and muffled conversations. There's a draft from the door. The smell is stale beer and cleaning solution. The bartender is still slow and distracted.
+  Date     : 2025-04-11T23:47:00Z
+  Feelings : ['assessing', 'familiar comfort']
+  Effect   : 0.2
+
+[ OPINIONS FORMED ]
+  1. The woman in the booth is a potential problem. She's observant, which makes her either a witness or a threat. Need to be aware of her.
+  2. The environment is still good for my plan—distracted bartender, isolated mark—but that woman adds a variable. She might need to be accounted for.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, the mark is still ripe. But who's the woman? Is she with someone? Is she alone and just nosy? She's watching... that's not good. Maybe she's just jumpy. Or maybe she's seen me do this before. No, stay calm. The mark hasn't moved. His phone is right there. The bartender isn't looking. But her eyes... I don't like being watched. Maybe I should make her look away. Create a distraction? Or just proceed and see if she does anything. She's in the back, she'd have to get up and come all the way over to stop me. By then, it'd be done. Yeah. Proceed, but keep her in my periphery. If she moves, I adjust."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slowly to the left, scanning the bar area casually, then returns to a neutral forward position.
+  NECK       Tenses slightly, ready to turn quickly if needed.
+  EYES       Dart quickly from the mark's phone on the bar to the woman in the back booth, then back to the phone. A brief, calculating glance at the bartender.
+  MOUTH      Tightens into a thin, focused line.
+  TORSO      Leans slightly forward, weight shifting onto the balls of the feet.
+  ARM1       Hangs loosely at side, but muscles are coiled.
+  HAND1      Fingers flex and curl slightly, as if preparing to grab.
+  ARM2       Remains at side, relaxed but ready.
+  HAND2      Idle.
+  LEG1       Bent slightly at the knee, ready to move.
+  FOOT1      Pivots inward slightly on the floor.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

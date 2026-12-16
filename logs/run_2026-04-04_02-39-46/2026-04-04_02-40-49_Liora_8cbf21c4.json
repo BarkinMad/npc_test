@@ -1,0 +1,80 @@
+{
+  "tick_id": "8cbf21c4-af10-4b0d-add1-fcf67a0f2300",
+  "timestamp": "2026-04-04T02:40:49.527096",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The young man near the entrance holds the businessman's gaze for a moment, then breaks it to look at the bartender. The businessman at the bar turns his body slightly, facing the young man more directly. The bartender finishes drying a glass and places it on a shelf, then leans on the bar with both hands, looking at the young man.",
+    "hearing": "The ambient music, the soft scrape of a bar stool. The bartender asks, 'Everything alright over there?'",
+    "feel": "The cool, smooth surface of the glass in your hand. The firm vinyl of the booth seat.",
+    "smell": "Stale beer and the faint, sweet smell of whiskey from a nearby empty glass.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "m1",
+      "desc": "In a quiet bar, late at night. A young man in a worn hoodie entered and is staring intently at a heavyset businessman nursing a whiskey at the bar.",
+      "date": "2025-05-21T23:45:00Z",
+      "feelings": [
+        "curious",
+        "anxious"
+      ],
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "m2",
+      "desc": "The young man broke his stare at the businessman to look at the bartender. The businessman turned to face him more directly. The bartender noticed the tension and asked if everything was alright.",
+      "date": "2025-05-21T23:45:05Z",
+      "feelings": [
+        "anxious",
+        "playful"
+      ],
+      "long_term_effect": "Might influence future assumptions about tense social situations.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The tension between the young man and the businessman is escalating, but it's still a quiet, watchful kind of tension.",
+    "The bartender is aware of the situation and is trying to diffuse it subtly by asking a question."
+  ],
+  "internal_monologue": "Oh, the bartender noticed. Good. This is getting interesting. The kid looked away first, but the suit turned to face him. That's a challenge, not a retreat. My money's on the suit having more to lose, but the kid might be more desperate. Desperate is unpredictable. I should probably finish this drink and go, but... I really want to see what happens next.",
+  "body_actions": {
+    "head": "turns subtly toward the bar, trying to observe the scene without being obvious",
+    "neck": "tense, muscles slightly taut",
+    "eyes": "dart quickly between the young man, the businessman, and the bartender",
+    "mouth": "pursed in a small, curious smile",
+    "torso": "leans forward slightly in the booth seat",
+    "arm1": "idle",
+    "hand1": "holds the cool glass loosely, thumb tracing its rim",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\"tick_id\": \"8cbf21c4-af10-4b0d-add1-fcf67a0f2300\", \"memories_updated\": [{\"id\": \"m1\", \"desc\": \"In a quiet bar, late at night. A young man in a worn hoodie entered and is staring intently at a heavyset businessman nursing a whiskey at the bar.\", \"date\": \"2025-05-21T23:45:00Z\", \"feelings\": [\"curious\", \"anxious\"], \"long_term_effect\": \"Might influence future assumptions about tense social situations.\"}, {\"id\": \"m2\", \"desc\": \"The young man broke his stare at the businessman to look at the bartender. The businessman turned to face him more directly. The bartender noticed the tension and asked if everything was alright.\", \"date\": \"2025-05-21T23:45:05Z\", \"feelings\": [\"anxious\", \"playful\"], \"long_term_effect\": \"Might influence future assumptions about tense social situations.\"}], \"opinions_formed\": [\"The tension between the young man and the businessman is escalating, but it's still a quiet, watchful kind of tension.\", \"The bartender is aware of the situation and is trying to diffuse it subtly by asking a question.\"], \"internal_monologue\": \"Oh, the bartender noticed. Good. This is getting interesting. The kid looked away first, but the suit turned to face him. That's a challenge, not a retreat. My money's on the suit having more to lose, but the kid might be more desperate. Desperate is unpredictable. I should probably finish this drink and go, but... I really want to see what happens next.\"}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"8cbf21c4-af10-4b0d-add1-fcf67a0f2300\",\n  \"timestamp\": \"2026-04-04T02:40:49.527096\",\n  \"body\": {\n    \"head\": \"turns subtly toward the bar, trying to observe the scene without being obvious\",\n    \"neck\": \"tense, muscles slightly taut\",\n    \"eyes\": \"dart quickly between the young man, the businessman, and the bartender\",\n    \"mouth\": \"pursed in a small, curious smile\",\n    \"torso\": \"leans forward slightly in the booth seat\",\n    \"arm1\": \"idle\",\n    \"hand1\": \"holds the cool glass loosely, thumb tracing its rim\",\n    \"arm2\": \"idle\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

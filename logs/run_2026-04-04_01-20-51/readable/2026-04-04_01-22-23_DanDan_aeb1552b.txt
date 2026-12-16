@@ -1,0 +1,48 @@
+============================================================
+  TICK: aeb1552b   |   NPC: DanDan   |   2026-04-04T01:22:23.866214
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender continues to slowly wipe the same glass with a towel. The businessman has not moved, still staring at his phone on the bar. Across the room, a woman in a booth is looking toward the bar area, her posture rigid. Her fingers are tapping slowly on the table.
+  HEARING    Low, indistinct music from overhead speakers. The clink of a glass from the bartender. The businessman sighs heavily.
+  FEEL       The cool, smooth surface of the lacquered bar under his forearm. The slight stickiness of spilled liquid on the bar top near his hand.
+  SMELL      The sharp scent of disinfectant from the bar rag. Underlying notes of stale beer and old wood.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mark_01_static_observation
+  Memory   : The bartender is moving slowly, wiping the same glass over and over. The businessman hasn't moved an inch, still staring at his phone. The bar feels dead, stuck in a loop.
+  Date     : 2024-11-06
+  Feelings : ['impatience', 'boredom']
+  Effect   : 0.1
+
+  ID       : mark_01_woman_booth
+  Memory   : A woman across the room is watching the bar area. She's rigid, tapping her fingers. She's nervous or waiting for something. Could be a complication or an opportunity.
+  Date     : 2024-11-06
+  Feelings : ['suspicion', 'heightened awareness']
+  Effect   : 0.4
+
+  ID       : mark_01_sticky_bar
+  Memory   : The bar top is sticky near my hand. The place isn't as clean as it pretends to be. Smells like chemicals trying to cover up decay.
+  Date     : 2024-11-06
+  Feelings : ['disgust', 'amusement']
+  Effect   : 0.2
+
+[ OPINIONS FORMED ]
+  1. This place is a stage waiting for something to happen. The businessman is a statue of misery.
+  2. The woman watching is a variable. Is she with him? Waiting for him? Or just another lonely person in the night?
+  3. The bartender's routine is a performance of indifference. He's seen it all, or he's pretending he has.
+
+[ INTERNAL MONOLOGUE ]
+  "Nothing's moving. Just a sigh and a clink of glass. The mark is a still life painting of exhaustion. But the woman... she's a live wire. Tapping, watching. Is she the reason he's here? Or is she watching me? The game is too quiet. Time to stir the pot. See who flinches first."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts slightly to the left, as if considering the woman in the booth.
+  EYES       Slowly track from the businessman to the woman in the booth, then back, holding her gaze for a beat too long.
+  MOUTH      A faint, knowing smirk tugs at one corner.
+  TORSO      Leans back slightly from the bar, making himself more visible.
+  HAND1      Drumming fingertips slowly on the sticky bar surface.
+  idle       : neck, arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

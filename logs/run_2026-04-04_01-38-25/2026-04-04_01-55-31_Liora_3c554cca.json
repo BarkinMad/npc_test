@@ -1,0 +1,66 @@
+{
+  "tick_id": "3c554cca-bcc4-4e69-8183-0be7c782a11c",
+  "timestamp": "2026-04-04T01:55:31.524724",
+  "npc": "Liora",
+  "situation": "auto_tick_10",
+  "sensory_input": {
+    "situation_name": "auto_tick_10",
+    "sight": "The young man near the entrance is leaning against the bar rail, his posture relaxed but still. His head is held very still. The businessman is sitting at the bar, his phone face-down on the counter next to a nearly full glass of whiskey. The bartender is wiping down the same glass with a cloth.",
+    "hearing": "The faint, rhythmic squeak of the bartender's cloth on glass. The low, steady hum of the refrigerator behind the bar.",
+    "feel": "The slightly sticky surface of the vinyl booth seat against the back of the arms.",
+    "smell": "Old coffee and faint, sweet syrup from a nearby empty glass.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_010",
+      "desc": "The young man is now completely still, leaning against the bar rail with his head held motionless, as if listening intently or waiting. The bartender continues his repetitive cleaning, and the businessman remains frozen, his phone face-down and his whiskey untouched.",
+      "date": "2024-05-16T00:00:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious",
+        "extremely playful"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The stillness in the room feels deliberate, like everyone is holding their breath for something to happen.",
+    "The young man's shift from active watching to complete stillness is more unnerving than his earlier smirk\u2014it suggests focus, not disengagement.",
+    "The bartender's endless wiping feels like a performance, a way to avoid acknowledging the tension in his bar."
+  ],
+  "internal_monologue": "Okay, now he's a statue. That's not better. The quiet is too thick\u2014even the fridge hum feels loud. Is this a standoff? Am I part of it just by watching? The sticky vinyl is annoying. Playful thought: maybe I should tap my own rhythm, see if he reacts. No, too risky. But the curiosity... what are they waiting for? The businessman hasn't moved an inch. His phone is face-down\u2014hiding something? Or just drunk? Mother would've loved this drama, probably caused half of it. Focus, Liora. Breathe. This feels like the calm before a very bad storm.",
+  "body_actions": {
+    "head": "Turns very slightly to the side, as if trying to view the young man from a different angle without being obvious.",
+    "neck": "Tense, muscles subtly corded.",
+    "eyes": "Flick rapidly between the young man and the businessman, pupils slightly dilated.",
+    "mouth": "Lips pressed into a thin line, corners twitching slightly with suppressed nervous energy.",
+    "torso": "Leans back into the sticky vinyl of the booth, a subtle attempt to shrink her profile.",
+    "arm1": "Rests on the table, but the forearm is rigid.",
+    "hand1": "Fingers drum a silent, frantic pattern against the tabletop, then abruptly stop as she catches herself.",
+    "arm2": "Idle.",
+    "hand2": "Idle.",
+    "leg1": "Crossed over leg2, the top foot bouncing in a tiny, anxious rhythm.",
+    "foot1": "Idle.",
+    "leg2": "Idle.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"3c554cca-bcc4-4e69-8183-0be7c782a11c\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_010\",\n      \"desc\": \"The young man is now completely still, leaning against the bar rail with his head held motionless, as if listening intently or waiting. The bartender continues his repetitive cleaning, and the businessman remains frozen, his phone face-down and his whiskey untouched.\",\n      \"date\": \"2024-05-16T00:00:00Z\",\n      \"feelings\": [\"extremely curious\", \"anxious\", \"extremely playful\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The stillness in the room feels deliberate, like everyone is holding their breath for something to happen.\",\n    \"The young man's shift from active watching to complete stillness is more unnerving than his earlier smirk\u2014it suggests focus, not disengagement.\",\n    \"The bartender's endless wiping feels like a performance, a way to avoid acknowledging the tension in his bar.\"\n  ],\n  \"internal_monologue\": \"Okay, now he's a statue. That's not better. The quiet is too thick\u2014even the fridge hum feels loud. Is this a standoff? Am I part of it just by watching? The sticky vinyl is annoying. Playful thought: maybe I should tap my own rhythm, see if he reacts. No, too risky. But the curiosity... what are they waiting for? The businessman hasn't moved an inch. His phone is face-down\u2014hiding something? Or just drunk? Mother would've loved this drama, probably caused half of it. Focus, Liora. Breathe. This feels like the calm before a very bad storm.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"3c554cca-bcc4-4e69-8183-0be7c782a11c\", \"timestamp\": \"2026-04-04T01:55:31.524724\", \"body\": {\"head\": \"Turns very slightly to the side, as if trying to view the young man from a different angle without being obvious.\", \"neck\": \"Tense, muscles subtly corded.\", \"eyes\": \"Flick rapidly between the young man and the businessman, pupils slightly dilated.\", \"mouth\": \"Lips pressed into a thin line, corners twitching slightly with suppressed nervous energy.\", \"torso\": \"Leans back into the sticky vinyl of the booth, a subtle attempt to shrink her profile.\", \"arm1\": \"Rests on the table, but the forearm is rigid.\", \"hand1\": \"Fingers drum a silent, frantic pattern against the tabletop, then abruptly stop as she catches herself.\", \"arm2\": \"Idle.\", \"hand2\": \"Idle.\", \"leg1\": \"Crossed over leg2, the top foot bouncing in a tiny, anxious rhythm.\", \"foot1\": \"Idle.\", \"leg2\": \"Idle.\", \"foot2\": \"Idle.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

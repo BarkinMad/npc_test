@@ -1,0 +1,49 @@
+============================================================
+  TICK: 21807940   |   NPC: DanDan   |   2026-04-04T01:48:00.111784
+  SCENE: Auto Tick 6
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The woman in the back booth maintains her forward lean, her eyes still narrowed and fixed on you. The bartender continues drying the same glass, glancing occasionally between you and the back booth. The businessman at the bar takes a slow sip of his whiskey, his eyes still distant. The neon sign outside flickers once, casting a brief red shadow across the room.
+  HEARING    The low hum of the refrigeration unit under the bar. The clink of ice as the businessman sets his glass down. A distant siren fades away outside.
+  FEEL       The smooth, cool surface of the bar under your fingertips. The slightly sticky varnish of the bar stool pressing against your back.
+  SMELL      Stale beer, lemon-scented cleaner, and the faint, sharp aroma of whiskey.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_target_rigid_withdrawal
+  Memory   : The businessman is now staring rigidly at the back of the liquor bottles, completely still, not even looking at his phone. It's like he's trying to shut out the whole room.
+  Date     : 2024-10-05T23:49:00Z
+  Feelings : ['calculating', 'intrigued']
+  Effect   : Noted that extreme withdrawal can be a sign of psychological vulnerability or a deliberate, suspicious act.
+
+  ID       : mem_bartender_performance
+  Memory   : The bartender is drying a single glass, moving with an unnerving slowness. It's not casual; it feels like a performance, like he's pretending to be busy while listening to everything.
+  Date     : 2024-10-05T23:49:00Z
+  Feelings : ['paranoid', 'suspicious']
+  Effect   : Increased distrust of people who perform mundane tasks with exaggerated care as a cover.
+
+  ID       : mem_woman_direct_stare
+  Memory   : The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore.
+  Date     : 2024-10-05T23:48:00Z
+  Feelings : ['suspicious', 'intrigued', 'on edge']
+  Effect   : Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.
+
+[ OPINIONS FORMED ]
+  1. The businessman is shutting down. He's either terrified or trying to become invisible. Either way, he's broken. That's interesting.
+  2. The bartender is part of this. That slow-motion act isn't for cleaning; it's for eavesdropping. He's in on whatever game is happening here.
+  3. The woman has made her move. She's not just observing anymore; she's engaging, and she's chosen me. The question is: is she a player or a piece on the board? I need to find out.
+
+[ INTERNAL MONOLOGUE ]
+  "They're all frozen. The mark's gone catatonic, the bartender's playing his part, and now she's staring right through me. This isn't just a quiet bar anymore; it's a stage. And everyone here is an actor. The air is so thick I could cut it. This is it. The moment before something happens. Do I wait for her to make the first move? Do I push the businessman over the edge? Or do I just sit here and let the pressure build until someone cracks? I love this part."
+
+[ BODY ACTIONS ]
+  HEAD       Turns slowly, deliberately, to meet the woman's gaze head-on.
+  NECK       Tensed, holding the head steady.
+  EYES       Locked onto the woman's eyes, unblinking, with a cold, analytical intensity.
+  MOUTH      The corners twitch upwards into a slow, unsettling, knowing smirk.
+  TORSO      Leans back slightly against the bar stool, a posture of feigned nonchalance.
+  HAND1      Taps a single finger rhythmically on the bar surface, a soft, controlled *tap... tap... tap...*
+  idle       : arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

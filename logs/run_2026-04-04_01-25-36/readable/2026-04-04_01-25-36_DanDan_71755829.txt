@@ -1,0 +1,45 @@
+============================================================
+  TICK: 71755829   |   NPC: DanDan   |   2026-04-04T01:25:36.913221
+  SCENE: The Mark 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_entrance
+  Memory   : Entered a quiet, dimly lit bar late at night. Bartender distracted at far end. One other patron: a heavyset man in his 50s in a suit, drinking whiskey alone. He looks tired, distracted, and has an expensive watch and phone on the bar.
+  Date     : 2025-04-11T23:45:00Z
+  Feelings : ['curious', 'calculating', 'slightly amused']
+  Effect   : 0.3
+
+  ID       : mem_mark_assessment
+  Memory   : The man at the bar is a classic mark. Suit jacket off, tie loose, expensive accessories on display. He's not paying attention to his surroundings, lost in thought. He's vulnerable. The environment is perfect—quiet, distracted staff, no witnesses.
+  Date     : 2025-04-11T23:46:00Z
+  Feelings : ['focused', 'opportunistic', 'a low thrill of anticipation']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. This guy is tired, maybe stressed from work. Perfect. He's not alert.
+  2. The watch is flashy. He wants to be seen as successful, but he's alone here. Maybe he's compensating for something, or he's just careless.
+  3. The bartender doesn't care. As long as I don't cause a scene, I can do whatever I want.
+  4. His phone is face-down. He's avoiding something, or someone. That's interesting. That's a lever.
+
+[ INTERNAL MONOLOGUE ]
+  "Look at him. Sitting there like a gift. So wrapped up in his own little world he doesn't even see me. That watch... probably worth a month's rent. And the phone... what's he hiding? Doesn't matter. The setup is too good. Just need to figure out the approach. Do I sit right next to him, start a 'friendly' chat? Or do I wait, see if he leaves first, follow him out? The second is riskier but more fun. Let's see how this plays out. My fingers are tingling. This is going to be a good night."
+
+[ BODY ACTIONS ]
+  HEAD       Slightly tilted, scanning the bar from the doorway.
+  NECK       Tense, held still to minimize movement.
+  EYES       Narrowed, darting quickly between the man's watch, phone, and face.
+  MOUTH      A thin, barely perceptible smirk.
+  TORSO      Leaning slightly forward, weight shifted to the balls of his feet.
+  ARM1       Held loosely at his side.
+  HAND1      Fingers twitching slightly with anticipation.
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

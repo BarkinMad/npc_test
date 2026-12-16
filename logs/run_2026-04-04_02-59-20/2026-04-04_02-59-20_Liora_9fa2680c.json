@@ -1,0 +1,66 @@
+{
+  "tick_id": "9fa2680c-9fc0-4db7-af24-a75c5dbec111",
+  "timestamp": "2026-04-04T02:59:20.840319",
+  "npc": "Liora",
+  "situation": "liora_bar",
+  "sensory_input": {
+    "situation_name": "liora_bar",
+    "sight": "You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room \u2014 the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in \u2014 dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He is not looking at the bartender. He is looking at the businessman.",
+    "hearing": "Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.",
+    "feel": "The booth seat under you, slightly worn vinyl. Drink cool in your hand.",
+    "smell": "Whiskey, wood polish, faint cigarette smoke from outside.",
+    "taste": "Your drink."
+  },
+  "memories_updated": [
+    {
+      "id": "m11",
+      "desc": "The bartender's firm question hung in the air. The hooded man's silent grin didn't waver, but his eyes flickered slightly. The businessman squared his shoulders, a heavy glass being set down on the bar with a solid 'thunk' that cut through the low jazz.",
+      "date": "2025-05-21T23:45:50Z",
+      "feelings": [
+        "anxious",
+        "extremely curious",
+        "extremely playful"
+      ],
+      "long_term_effect": "Highlights the use of a definitive sound (the glass) as a punctuation mark in a tense standoff. Reinforces that silence and stillness can be more unnerving than shouting.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is very good at this. He's not escalating, but he's not backing down either. He's using his presence and the space as a tool.",
+    "The businessman is scared, but he's also preparing to fight. That's interesting. Fight, not flight.",
+    "The guy in the hoodie... he's enjoying this. The uncertainty. The power of just standing there. It's a game to him. I know that game."
+  ],
+  "internal_monologue": "Oh, this is a good one. The bartender's playing chess, the suit is a cornered bear, and the kid thinks he's a wolf. But he's just a puppy with sharp teeth. The sound of that glass... perfect. Non-verbal, but says 'enough'. My drink's getting warm. Should I say something? No. Better to watch. The alloy is under stress. Let's see which one fractures first.",
+  "body_actions": {
+    "head": "Tilted slightly, observing the three figures from the shadow of the booth.",
+    "neck": "Relaxed but engaged, a subtle pivot to follow the young man's movement.",
+    "eyes": "Narrowed, intensely focused on the dynamic between the hooded man and the businessman, flicking briefly to the bartender's hands.",
+    "mouth": "A faint, knowing smirk plays at the corner, lips slightly parted. No speech.",
+    "torso": "Leaning forward just enough over the table to see clearly, weight on forearms.",
+    "arm1": "Resting on the table, supporting the torso.",
+    "hand1": "Loose around the cool glass of the drink, index finger tapping slowly, rhythmically, against the side.",
+    "arm2": "Idle.",
+    "hand2": "Idle.",
+    "leg1": "Crossed over leg2 under the table.",
+    "foot1": "Idle.",
+    "leg2": "Idle, supporting the weight of leg1.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\"tick_id\": \"9fa2680c-9fc0-4db7-af24-a75c5dbec111\", \"memories_updated\": [{\"id\": \"m11\", \"desc\": \"The bartender's firm question hung in the air. The hooded man's silent grin didn't waver, but his eyes flickered slightly. The businessman squared his shoulders, a heavy glass being set down on the bar with a solid 'thunk' that cut through the low jazz.\", \"date\": \"2025-05-21T23:45:50Z\", \"feelings\": [\"anxious\", \"extremely curious\", \"extremely playful\"], \"long_term_effect\": \"Highlights the use of a definitive sound (the glass) as a punctuation mark in a tense standoff. Reinforces that silence and stillness can be more unnerving than shouting.\"}], \"opinions_formed\": [\"The bartender is very good at this. He's not escalating, but he's not backing down either. He's using his presence and the space as a tool.\", \"The businessman is scared, but he's also preparing to fight. That's interesting. Fight, not flight.\", \"The guy in the hoodie... he's enjoying this. The uncertainty. The power of just standing there. It's a game to him. I know that game.\"], \"internal_monologue\": \"Oh, this is a good one. The bartender's playing chess, the suit is a cornered bear, and the kid thinks he's a wolf. But he's just a puppy with sharp teeth. The sound of that glass... perfect. Non-verbal, but says 'enough'. My drink's getting warm. Should I say something? No. Better to watch. The alloy is under stress. Let's see which one fractures first.\"}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"9fa2680c-9fc0-4db7-af24-a75c5dbec111\", \"timestamp\": \"2026-04-04T02:59:20.840319\", \"body\": {\"head\": \"Tilted slightly, observing the three figures from the shadow of the booth.\", \"neck\": \"Relaxed but engaged, a subtle pivot to follow the young man's movement.\", \"eyes\": \"Narrowed, intensely focused on the dynamic between the hooded man and the businessman, flicking briefly to the bartender's hands.\", \"mouth\": \"A faint, knowing smirk plays at the corner, lips slightly parted. No speech.\", \"torso\": \"Leaning forward just enough over the table to see clearly, weight on forearms.\", \"arm1\": \"Resting on the table, supporting the torso.\", \"hand1\": \"Loose around the cool glass of the drink, index finger tapping slowly, rhythmically, against the side.\", \"arm2\": \"Idle.\", \"hand2\": \"Idle.\", \"leg1\": \"Crossed over leg2 under the table.\", \"foot1\": \"Idle.\", \"leg2\": \"Idle, supporting the weight of leg1.\", \"foot2\": \"Idle.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

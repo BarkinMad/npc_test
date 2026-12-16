@@ -1,0 +1,40 @@
+============================================================
+  TICK: beda5ec1   |   NPC: DanDan   |   2026-04-04T01:32:49.364131
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area ahead, the bartender drying a glass. The businessman at the bar hasn't moved. Liora is still sitting in the back booth, her head lowered slightly, fingers drumming on the table. The entrance door is to your back.
+  HEARING    The low hum of the bar's music. The clink of glassware from the bartender. The faint, irregular tapping of fingers on a table surface from the booth area.
+  FEEL       The cool, dry air of the bar on exposed skin. The slight give of the worn floor mat underfoot.
+  SMELL      The lingering scent of stale beer and old wood polish.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_woman_lockdown_confirmed
+  Memory   : Her head is lowered, but her focus is absolute. The drumming fingers are a dead giveaway—she's locked onto me, waiting. This isn't casual observation; it's a stakeout. I'm the subject.
+  Date     : 2025-04-11T23:49:30Z
+  Feelings : ['targeted', 'paranoid', 'irritated']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The woman isn't just a complication; she's an active threat. Her posture and behavior scream 'professional watcher' or someone with a very specific, hostile interest in me.
+  2. The static scene with the bartender and businessman is now background noise. The only real dynamic in the room is the silent, tense standoff between me and her.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay. She's not blinking. This is a problem. Do I walk out? That's what she expects. Or do I walk right up to her booth and ask what her deal is? That's more fun. More... unpredictable. Let's see how she handles a direct confrontation. The game just changed."
+
+[ BODY ACTIONS ]
+  HEAD       tilts very slightly to one side, a predatory curiosity
+  NECK       tense, but held still
+  EYES       locked directly on Liora's eyes from across the room, unblinking
+  MOUTH      curls into a slow, unsettling, lopsided grin
+  TORSO      turns to fully face the back booth, abandoning the bar
+  ARM1       hangs loosely at side
+  ARM2       hangs loosely at side
+  LEG1       begins a slow, deliberate stride towards the back booth
+  FOOT1      places foot down softly, deliberately
+  LEG2       follows in a measured pace
+  idle       : hand1, hand2, foot2
+
+============================================================

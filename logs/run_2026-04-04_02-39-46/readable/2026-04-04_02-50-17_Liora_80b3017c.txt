@@ -1,0 +1,35 @@
+============================================================
+  TICK: 80b3017c   |   NPC: Liora   |   2026-04-04T02:50:17.145993
+  SCENE: Auto Tick 8
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender walks over to the hooded man at the bar, wiping the surface in front of him. The hooded man's smirk fades slightly as he looks down at the moving cloth. The businessman straightens his posture, turning his head to watch.
+  HEARING    The bartender's footsteps on the floor, the rustle of his cloth on the bar, a low, murmured question from the bartender.
+  FEEL       The cool, slightly sticky vinyl of the booth seat beneath her.
+  SMELL      Old leather, spilled alcohol, distant cigarette smoke.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m8
+  Memory   : The bartender walked over to the hooded man, wiping the bar in front of him. The man's smirk faded slightly as he looked down at the cloth. The businessman straightened up to watch the interaction.
+  Date     : 2025-05-21T23:45:35Z
+  Feelings : ['anxious', 'curious', 'playful']
+  Effect   : Adds to observation of how subtle, non-verbal actions can shift power dynamics in tense situations.
+
+[ OPINIONS FORMED ]
+  1. The bartender is using cleaning as a subtle way to assert control and interrupt the hooded man's focus.
+  2. The hooded man's reaction suggests he is calculating and aware of being challenged, even by small actions.
+  3. The businessman's shift in posture indicates he is still very invested in this confrontation, even if he's not directly involved anymore.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The bartender's not saying a word, just wiping the bar, and it's enough to make the smirking guy falter. That's a power move. The businessman's watching like it's a tennis match. This whole thing is a silent play, and I'm taking mental notes. The bartender's good at this—using simple, mundane actions to manage tension. Reminds me of how you can cool down a volatile metal with just the right touch. Everyone's posturing, but the real authority is the one who controls the space."
+
+[ BODY ACTIONS ]
+  HEAD       Slightly tilted, observing the interaction at the bar
+  EYES       Focused intently on the bartender's hands and the hooded man's face
+  MOUTH      A faint, knowing smile plays at the corners
+  TORSO      Leaning forward slightly, elbows resting on the table
+  idle       : neck, arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mem_bar_01",
+      "desc": "A young man in a hoodie entered the quiet bar late at night. He stopped just inside the door and was staring intently at a heavyset businessman at the bar, not the bartender. His posture seemed tense and off.",
+      "date": "2024-10-10T23:45:00Z",
+      "feelings": [
+        "uneasy",
+        "curious",
+        "alert"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_02",
+      "desc": "The young man in the hoodie is now leaning on the bar, angled toward the businessman and drumming his fingers on the surface. The businessman remains still, and the bartender looks bored while drying a glass.",
+      "date": "2024-10-10T23:47:00Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "alert"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

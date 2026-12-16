@@ -1,0 +1,37 @@
+============================================================
+  TICK: a2baaffd   |   NPC: Liora   |   2026-04-04T01:20:51.149265
+  SCENE: Liora Bar 01
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      You're sitting in a booth at the back of a quiet bar, late at night. Dim amber light. A half-finished drink in front of you. From here you can see the whole room — the bartender drying glasses at the far end, a heavyset businessman alone at the bar, nursing a whiskey, staring at nothing. The door just opened. A young man walked in — dark messy hair, worn hoodie, slightly underweight. He stopped just inside the door. He's not looking at the bartender. He's looking at the businessman. Something about the way he's standing doesn't sit right.
+  HEARING    Low jazz. The door closing. The clink of the bartender's glasses. The businessman exhaling slowly.
+  FEEL       The booth seat under you, slightly worn vinyl. Tired from a long day. Drink cool in your hand.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Your drink.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_01
+  Memory   : A young man in a hoodie entered the quiet bar late at night. He stopped just inside the door and was staring intently at a heavyset businessman at the bar, not the bartender. His posture seemed tense and off.
+  Date     : 2024-10-10T23:45:00Z
+  Feelings : ['uneasy', 'curious', 'alert']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man at the door is either looking for trouble or is in trouble himself. His focus on the patron, not the service, is a red flag.
+  2. The businessman seems lost in his own world, completely unaware of the new arrival's attention. He's probably not the cause of this, just a target of opportunity.
+  3. This bar is too quiet for whatever is about to happen. The atmosphere just shifted from tired to tense.
+
+[ INTERNAL MONOLOGUE ]
+  "Great. Just what I needed after a twelve-hour shift analyzing grain structures. A walk-in problem. That kid isn't here for a drink. The way he's locked onto the guy at the bar... it's predatory. Or desperate. Both are bad. My mother's voice in my head: 'Don't get involved, Liora. Keep your head down.' But my curiosity is a louder itch. What's his play? A shakedown? A message? The businessman is oblivious, a perfect mark. Do I signal the bartender? Finish my drink and slip out the back? No... I'm too tired to move, and now I have to see how this plays out. Damn it."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, observing the scene
+  EYES       narrow slightly, tracking the young man's movements intently
+  MOUTH      tightens into a thin line, no speech
+  TORSO      leans back against the booth, trying to appear relaxed but posture is rigid
+  ARM2       rests on the table near her drink
+  HAND2      fingers tap a slow, absent rhythm on the tabletop
+  idle       : neck, arm1, hand1, leg1, foot1, leg2, foot2
+
+============================================================

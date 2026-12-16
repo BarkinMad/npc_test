@@ -1,0 +1,56 @@
+{
+  "world_state": {
+    "world_state_name": "bar_late_night",
+    "tick_duration_seconds": 60,
+    "entities": {
+      "DanDan": {
+        "id": "DanDan",
+        "type": "npc",
+        "zone": "entrance",
+        "posture": "standing",
+        "state_desc": "Looking around, hands in pockets."
+      },
+      "Liora": {
+        "id": "Liora",
+        "type": "npc",
+        "zone": "back_booths",
+        "posture": "sitting",
+        "state_desc": "Watching the room."
+      },
+      "bartender": {
+        "id": "bartender",
+        "type": "npc",
+        "zone": "bar_area",
+        "posture": "standing",
+        "state_desc": "Drying glasses slowly."
+      },
+      "businessman": {
+        "id": "businessman",
+        "type": "npc",
+        "zone": "bar_area",
+        "posture": "sitting",
+        "state_desc": "Nursing a whiskey at the bar, staring at nothing, phone face-down."
+      }
+    },
+    "schema_version": 1
+  },
+  "current_situations": {
+    "DanDan": {
+      "situation_name": "auto_tick_2",
+      "sight": "The bartender stops drying the glass and leans both hands on the bar, looking directly at the hooded figure. His expression is flat, professional. The businessman at the bar turns his head slightly, his eyes moving from the hooded figure to the bartender and back. The woman in the back booth remains in shadow, watching.",
+      "hearing": "The bartender's voice, low and firm: 'Appreciation's fine. Drinking's better. You ordering or just admiring?' The faint, rhythmic tap of a finger on glass from the back booth continues.",
+      "feel": "The cool, slightly damp air of the bar near the entrance.",
+      "smell": "Stale beer, old wood polish, a hint of whiskey.",
+      "taste": "Nothing."
+    },
+    "Liora": {
+      "situation_name": "auto_tick_2",
+      "sight": "The bartender places the towel down and plants both hands on the bar, leaning toward the hooded man at the entrance. His posture is assertive. The hooded man's placating hand gesture lowers slightly. The businessman at the bar shifts in his stool, turning his torso to face the interaction more directly.",
+      "hearing": "The bartender's voice cuts through the quiet: 'Appreciation's fine. Drinking's better. You ordering or just admiring?' The ambient hum of the refrigeration unit under the bar.",
+      "feel": "The smooth, cool surface of the glass held in hand.",
+      "smell": "Whiskey, faint citrus from a discarded peel.",
+      "taste": "Nothing."
+    }
+  },
+  "next_tick_num": 2
+}

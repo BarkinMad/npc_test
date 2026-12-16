@@ -1,0 +1,66 @@
+{
+  "tick_id": "aeb1552b-b6cb-479f-a5dd-cb9a619c00cc",
+  "timestamp": "2026-04-04T01:22:23.866214",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The young man at the bar is leaning against it, angled toward the businessman. His fingers are drumming on the bar surface. The businessman remains motionless. The bartender is still drying a glass, looking bored.",
+    "hearing": "The low hum of music. The irregular, soft tapping of fingers on a tabletop (her own). The distant sound of a sigh from the bar.",
+    "feel": "The cool, slightly sticky vinyl of the booth seat against her back. The solid wood of the table under her resting arm.",
+    "smell": "The faint, sweet smell of her own drink. The general odor of a bar that's been open all day: spilled alcohol and cleaning products.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bar_02",
+      "desc": "The young man in the hoodie is now leaning on the bar, angled toward the businessman and drumming his fingers on the surface. The businessman remains still, and the bartender looks bored while drying a glass.",
+      "date": "2024-10-10T23:47:00Z",
+      "feelings": [
+        "anxious",
+        "curious",
+        "alert"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's tension seems focused on the businessman, not the bartender, which feels deliberate and suspicious.",
+    "The businessman's complete stillness is unnatural and suggests he might be aware of the attention or trying to ignore it.",
+    "The bartender's boredom indicates this interaction isn't drawing obvious concern yet, but it doesn't feel right to me."
+  ],
+  "internal_monologue": "His fingers are drumming... impatient or nervous? The businessman isn't moving at all. Why is he so still? Is he pretending not to notice? This feels like a prelude to something. I should keep watching, but my own fingers are tapping now\u2014stop it, Liora. Focus. Don't get too curious, but... what if this turns bad? Maybe I should have picked a busier bar tonight.",
+  "body_actions": {
+    "head": "tilted slightly to the left, maintaining a low profile while observing the bar",
+    "neck": "tense, muscles slightly taut",
+    "eyes": "narrowed, flicking between the young man and the businessman every few seconds",
+    "mouth": "lips pressed together in a thin line",
+    "torso": "leaning forward slightly over the table, as if trying to be less visible",
+    "arm1": "resting on the table, elbow bent",
+    "hand1": "fingers stop tapping, curl into a loose fist, then slowly relax",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"aeb1552b-b6cb-479f-a5dd-cb9a619c00cc\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bar_02\",\n      \"desc\": \"The young man in the hoodie is now leaning on the bar, angled toward the businessman and drumming his fingers on the surface. The businessman remains still, and the bartender looks bored while drying a glass.\",\n      \"date\": \"2024-10-10T23:47:00Z\",\n      \"feelings\": [\"anxious\", \"curious\", \"alert\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man's tension seems focused on the businessman, not the bartender, which feels deliberate and suspicious.\",\n    \"The businessman's complete stillness is unnatural and suggests he might be aware of the attention or trying to ignore it.\",\n    \"The bartender's boredom indicates this interaction isn't drawing obvious concern yet, but it doesn't feel right to me.\"\n  ],\n  \"internal_monologue\": \"His fingers are drumming... impatient or nervous? The businessman isn't moving at all. Why is he so still? Is he pretending not to notice? This feels like a prelude to something. I should keep watching, but my own fingers are tapping now\u2014stop it, Liora. Focus. Don't get too curious, but... what if this turns bad? Maybe I should have picked a busier bar tonight.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"aeb1552b-b6cb-479f-a5dd-cb9a619c00cc\",\n    \"timestamp\": \"2026-04-04T01:22:23.866214\",\n    \"body\": {\n        \"head\": \"tilted slightly to the left, maintaining a low profile while observing the bar\",\n        \"neck\": \"tense, muscles slightly taut\",\n        \"eyes\": \"narrowed, flicking between the young man and the businessman every few seconds\",\n        \"mouth\": \"lips pressed together in a thin line\",\n        \"torso\": \"leaning forward slightly over the table, as if trying to be less visible\",\n        \"arm1\": \"resting on the table, elbow bent\",\n        \"hand1\": \"fingers stop tapping, curl into a loose fist, then slowly relax\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"idle\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

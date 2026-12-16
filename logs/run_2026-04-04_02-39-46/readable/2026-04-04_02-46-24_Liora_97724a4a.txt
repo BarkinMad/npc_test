@@ -1,0 +1,36 @@
+============================================================
+  TICK: 97724a4a   |   NPC: Liora   |   2026-04-04T02:46:24.679264
+  SCENE: Auto Tick 6
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender breaks his gaze with the man at the entrance, takes a step back, and moves down the bar. He stops near the businessman, who finally looks up from his drink. The businessman's shoulders drop slightly as he looks at the bartender. The man at the entrance remains leaning forward, his unsettling smile still fixed in place, now watching the bartender's movement.
+  HEARING    The bartender's footsteps. The clink of a glass as the businessman finally sets his drink down on the bar. The faint rustle of clothing from the entrance.
+  FEEL       The cold, damp surface of the glass under his fingertips. The firm edge of the wooden bar under his elbows.
+  SMELL      Whiskey, polished wood, and the cool, dry air from the air conditioning vent overhead.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m6
+  Memory   : The bartender broke eye contact with the man at the entrance, moved down the bar, and stopped near the businessman. The businessman finally looked up, his shoulders dropping slightly as he made eye contact with the bartender. The man at the entrance kept his unsettling smile, watching.
+  Date     : 2025-05-21T23:45:25Z
+  Feelings : ['anxious', 'curious']
+  Effect   : Adds to observation of non-verbal communication and power dynamics in tense situations.
+
+[ OPINIONS FORMED ]
+  1. The bartender is very skilled at reading the room and managing conflict without words.
+  2. The businessman seems to see the bartender as a source of safety or relief.
+  3. The man at the entrance is not just aggressive; he's patient and calculating, waiting to see how the bartender's move plays out.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The bartender's move is subtle but decisive. He's not confronting the guy at the door head-on; he's reinforcing the businessman's position, making him feel protected. The businessman's body language... that slight drop of the shoulders... it's like he just let out a breath he was holding. The guy at the door isn't leaving. He's just watching. This isn't over. He's waiting for his next opening. The tension hasn't broken; it's just changed shape. I wonder what the businessman did to deserve that stare."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly to the left, watching the bartender and businessman intently
+  NECK       tense, muscles slightly taut
+  EYES       narrowed, darting between the bartender, the businessman, and the man at the entrance
+  MOUTH      pressed into a thin line, corners slightly downturned
+  TORSO      leaning forward slightly, weight shifted onto elbows on the bar
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

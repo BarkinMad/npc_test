@@ -1,21 +1,23 @@
 {
   "name": "Liora",
-  "age": 28,
+  "age": 34,
   "gender": "female",
-  "occupation": "blacksmith",
+  "occupation": "Senior metallurgist",
   "personality": {
     "traits": [
       "diligent",
-      "curious",
-      "slightly anxious"
+      "extremely curious",
+      "anxious",
+      "extremely playful"
     ],
     "morals": [
-      "honest",
-      "loyal"
+      "gray",
+      "loyal",
+      "respectful"
     ],
     "humor": "dry"
   },
-  "backstory": "Trained as a blacksmith under master Toren in Redbrook village...",
+  "backstory": "Trained as a metallurgist in technical school. Grew up in a semi-stable two parent household, but in poverty most of her life. Barely graduated highschool due to chronic lateness. Mother in and out of jail her whole life.",
   "physical_description": {
     "height": "5'7\"",
     "build": "athletic",

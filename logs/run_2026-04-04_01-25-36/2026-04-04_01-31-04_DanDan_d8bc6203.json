@@ -1,0 +1,83 @@
+{
+  "tick_id": "d8bc6203-8f76-44b9-a989-2f20a3671957",
+  "timestamp": "2026-04-04T01:31:04.678733",
+  "npc": "DanDan",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The woman in the back booth has her head tilted slightly, looking toward the entrance area. Her eyes are narrowed, focused in your direction. Her fingers are curled loosely on the table, thumb tapping rhythmically. The bartender continues drying glasses slowly. The businessman remains slumped over his whiskey, phone face-down on the bar. The dim overhead lights cast long shadows across the room.",
+    "hearing": "Low ambient jazz music continues from hidden speakers. The faint clink of glassware from the bartender. The rhythmic tap of the woman's thumb on the table surface, just audible from this distance. The hum of the refrigeration unit behind the bar.",
+    "feel": "The cool air from the entrance door behind you brushes against the back of your neck. The smooth, slightly sticky surface of the bar's wooden edge under your fingertips.",
+    "smell": "The lingering scent of stale beer, polished wood, and faint citrus cleaner.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_woman_target_confirmed",
+      "desc": "The woman's narrowed eyes and focused gaze are locked on me. She's not just watching the entrance; she's watching ME. Her rhythmic thumb tapping feels like a countdown.",
+      "date": "2025-04-11T23:49:00Z",
+      "feelings": [
+        "targeted",
+        "paranoid",
+        "irritated"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_scene_stasis_deepened",
+      "desc": "The bartender and businessman are completely frozen statues. The only real things in the room are me, the woman, the music, and that cold draft. It's unnatural.",
+      "date": "2025-04-11T23:49:00Z",
+      "feelings": [
+        "uneasy",
+        "suspicious",
+        "detached"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The woman is a direct observer, possibly a threat or a player in whatever game this is.",
+    "The static environment feels staged, like a set piece designed to trap my attention.",
+    "The cold draft is the only thing that feels real and unpredictable anymore."
+  ],
+  "internal_monologue": "Okay, she's definitely locked on. Not a casual glance. She's waiting for me to make a move. The whole bar is a frozen diorama... except for her and that damn door. Is she the test? Or is she another piece of furniture pretending to be alive? That draft... it's the only honest thing here. Maybe I should just... walk back out into it. See if the scene resets. Or see if she follows.",
+  "body_actions": {
+    "head": "Turns slowly away from the woman, looking back over shoulder toward the entrance door.",
+    "neck": "Tensed, muscles taut.",
+    "eyes": "Narrowed, flicking between the woman in the booth and the exit.",
+    "mouth": "Tight, thin line, then curls into a slight, unsettling smirk.",
+    "torso": "Twists subtly at the waist, preparing to turn fully.",
+    "arm1": "Held loosely at side, fingers twitching.",
+    "hand1": "Clenches into a fist, then relaxes.",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "Shifts weight, ready to move.",
+    "foot1": "Pivots slightly on the heel toward the door.",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"d8bc6203-8f76-44b9-a989-2f20a3671957\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_woman_target_confirmed\",\n      \"desc\": \"The woman's narrowed eyes and focused gaze are locked on me. She's not just watching the entrance; she's watching ME. Her rhythmic thumb tapping feels like a countdown.\",\n      \"date\": \"2025-04-11T23:49:00Z\",\n      \"feelings\": [\"targeted\", \"paranoid\", \"irritated\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_scene_stasis_deepened\",\n      \"desc\": \"The bartender and businessman are completely frozen statues. The only real things in the room are me, the woman, the music, and that cold draft. It's unnatural.\",\n      \"date\": \"2025-04-11T23:49:00Z\",\n      \"feelings\": [\"uneasy\", \"suspicious\", \"detached\"],\n      \"long_term_effect\": 0.2\n    }\n  ],\n  \"opinions_formed\": [\n    \"The woman is a direct observer, possibly a threat or a player in whatever game this is.\",\n    \"The static environment feels staged, like a set piece designed to trap my attention.\",\n    \"The cold draft is the only thing that feels real and unpredictable anymore.\"\n  ],\n  \"internal_monologue\": \"Okay, she's definitely locked on. Not a casual glance. She's waiting for me to make a move. The whole bar is a frozen diorama... except for her and that damn door. Is she the test? Or is she another piece of furniture pretending to be alive? That draft... it's the only honest thing here. Maybe I should just... walk back out into it. See if the scene resets. Or see if she follows.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"d8bc6203-8f76-44b9-a989-2f20a3671957\", \"timestamp\": \"2026-04-04T01:31:04.678733\", \"body\": {\"head\": \"Turns slowly away from the woman, looking back over shoulder toward the entrance door.\", \"neck\": \"Tensed, muscles taut.\", \"eyes\": \"Narrowed, flicking between the woman in the booth and the exit.\", \"mouth\": \"Tight, thin line, then curls into a slight, unsettling smirk.\", \"torso\": \"Twists subtly at the waist, preparing to turn fully.\", \"arm1\": \"Held loosely at side, fingers twitching.\", \"hand1\": \"Clenches into a fist, then relaxes.\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"Shifts weight, ready to move.\", \"foot1\": \"Pivots slightly on the heel toward the door.\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,37 @@
+============================================================
+  TICK: 1f5a800f   |   NPC: DanDan   |   2026-04-04T01:01:47.029204
+  SCENE: Auto Tick 4
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The woman in the booth has frozen completely at your stare. Her eyes are locked on yours, wide and unblinking. Her knuckles are white around her glass. The businessman remains motionless, staring at his whiskey, unaware of the silent exchange happening behind him. The bartender has moved slightly closer, now about halfway down the bar, still polishing a glass but his movements have slowed, his eyes occasionally flicking between you and the woman.
+  HEARING    The slow saxophone continues, the notes hanging in the air. The businessman's shallow breathing is the closest sound. The woman's whispered 'shit' was barely audible but reached you clearly. The soft hum of the refrigerator continues. Your own fingers have stopped drumming on the bar, leaving a brief silence before the ambient noise fills in.
+  FEEL       The cool metal of the bar counter against your thigh where you lean. Your smirk has relaxed back to a neutral expression, but your jaw remains tight. Your right hand in your pocket feels warm, fingers now completely still. The tension in your shoulders has eased slightly as you hold your position.
+  SMELL      The whiskey scent remains strong, mixed with the businessman's cologne. The faint smell of stale beer from the empty glass nearby. A whiff of lemon cleaner from the bar surface where it was recently wiped.
+  TASTE      Dry air, still with that metallic hint. Your mouth feels slightly dry from holding the smirk.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_dandan_04
+  Memory   : The woman in the booth is completely frozen, staring at me with wide, unblinking eyes. Her knuckles are white around her glass. The businessman remains oblivious, motionless. The bartender has moved closer and is watching us, his movements slowed. The tension is palpable, held in the silence between saxophone notes.
+  Date     : 2023-10-27T02:18:00Z
+  Feelings : ['paranoid', 'assessed', 'pushed']
+  Effect   : The woman's reaction confirms her as a direct witness and potential threat. The bartender's increased vigilance is a new complication.
+
+[ OPINIONS FORMED ]
+  1. The woman is terrified but locked on. She's not going to look away or intervene unless I move. She's a statue of fear.
+  2. The businessman is a perfect, oblivious mark. His distress is a wall between him and the world.
+  3. The bartender is now a factor. He's close enough to see and hear trouble. The game just got a referee.
+
+[ INTERNAL MONOLOGUE ]
+  "She's frozen solid. Good. Fear is a better lock than any door. The mark hasn't twitched. The music's dragging everything out. Bartender's getting curious... too curious. Can't do anything flashy now. Too many eyes. But standing here doing nothing is its own kind of move. Let them sweat. Let them wonder what the guy in the hoodie is planning. Sometimes the threat is louder when it's silent."
+
+[ BODY ACTIONS ]
+  HEAD       Tilts very slightly, almost imperceptibly, to one side, maintaining direct eye contact with the woman.
+  NECK       Tense, holding the head perfectly still.
+  EYES       Unblinking, locked on the woman's eyes with an intense, predatory stare.
+  MOUTH      Neutral, a faint, cold smirk playing at the very corners.
+  TORSO      Leans slightly against the bar counter, relaxed but coiled.
+  HAND2      Slowly closes into a fist inside the hoodie pocket.
+  idle       : arm1, hand1, arm2, leg1, foot1, leg2, foot2
+
+============================================================

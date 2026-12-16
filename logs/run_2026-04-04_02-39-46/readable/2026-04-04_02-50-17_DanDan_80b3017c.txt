@@ -1,0 +1,42 @@
+============================================================
+  TICK: 80b3017c   |   NPC: DanDan   |   2026-04-04T02:50:17.145993
+  SCENE: Auto Tick 8
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves closer, wiping the bar surface deliberately near where the hooded man is leaning. The businessman's head lifts slightly, his eyes shifting from his glass to the bartender's movements.
+  HEARING    The low hum of ambient music, the soft scrape of the bartender's cloth on the bar, a faint clink as the businessman adjusts his glass.
+  FEEL       The smooth, cool wood of the bar against his lower back.
+  SMELL      Stale beer, cleaning solution, faint cologne.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_silent_signal
+  Memory   : The bartender is wiping the bar deliberately near the businessman, creating a subtle but clear signal of proximity and protection. He's making his presence known without saying a word.
+  Date     : 2023-10-27T23:53:00Z
+  Feelings : ['provoked', 'manipulative']
+  Effect   : 0.4
+
+  ID       : mem_mark_notices_bartender
+  Memory   : The businessman's head lifted and his eyes shifted to follow the bartender's movements. He's aware of the bartender's protective stance and is using it as an anchor point, showing he feels safer with the barrier present.
+  Date     : 2023-10-27T23:53:00Z
+  Feelings : ['satisfied', 'calculating']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. The bartender is playing bodyguard now, trying to use subtle physical presence to control the situation.
+  2. The mark is clinging to the bartender's presence like a life raft. He's scared but trying to hide it by pretending to just watch the glass.
+  3. This is getting boring. The mark is shutting down, and the bartender is just posturing. Need to up the pressure or switch targets.
+
+[ INTERNAL MONOLOGUE ]
+  "Look at him. The bartender thinks wiping a counter is a threat. And the suit... he's not even pretending to be a man anymore. Just a scared little boy hiding behind the big, strong bartender. This is pathetic. Maybe I should just walk over and ask him for the time. See him jump. Or... maybe the watcher in the back is more interesting. They're still watching. Maybe they want to play."
+
+[ BODY ACTIONS ]
+  HEAD       turns slowly to look directly at the watcher in the back of the bar
+  NECK       tense
+  EYES       locked on the distant watcher, unblinking
+  MOUTH      curls into a slow, unsettling, knowing smile
+  TORSO      leans back slightly against the bar
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

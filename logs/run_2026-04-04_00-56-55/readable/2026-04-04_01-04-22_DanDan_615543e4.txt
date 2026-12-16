@@ -1,0 +1,37 @@
+============================================================
+  TICK: 615543e4   |   NPC: DanDan   |   2026-04-04T01:04:22.522761
+  SCENE: Auto Tick 5
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The woman in the booth slowly, deliberately lifts her gin and tonic and takes a small sip, her eyes never leaving yours. Her grip on the glass is still firm but less white-knuckled. She then places the glass down carefully, her movements controlled. The bartender has stopped polishing the glass and is now leaning against the back counter, arms crossed, watching you more openly. The businessman hasn't moved, still staring at his whiskey.
+  HEARING    The saxophone track ends, replaced by a slow, mournful piano piece. The clink of the woman's glass being set down is crisp in the quiet bar. The businessman lets out a soft, wet cough into his fist. The hum of the refrigerator continues. The bartender clears his throat quietly.
+  FEEL       The cool metal bar is still against your thigh. Your right fist is tight in your pocket, knuckles pressing against the fabric. Your jaw remains clenched. A slight tension has returned to your shoulders as the bartender's gaze becomes more direct.
+  SMELL      The whiskey scent is now mingled with the businessman's cologne and a faint hint of his cough. The lemon cleaner smell has faded slightly.
+  TASTE      Dry air, still metallic. The ghost of a smirk leaves a faint, bitter taste.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_dandan_05
+  Memory   : The woman took a deliberate sip, her eyes locked on me. Her movements are controlled but tense. The bartender has stopped pretending to work and is now openly watching me, arms crossed. The target businessman coughed but remains motionless. The music shifted to a slow piano piece, amplifying the silent standoff.
+  Date     : 2023-10-27T02:19:00Z
+  Feelings : ['paranoid', 'assessed', 'cornered', 'stimulated']
+  Effect   : The situation has escalated from observation to a direct confrontation. The woman is a confirmed, active witness, and the bartender is now a second, more direct obstacle. Any move will be seen.
+
+[ OPINIONS FORMED ]
+  1. The woman is trying to project calm control, but she's scared. She's a problem.
+  2. The bartender has decided I'm the main event. He's no longer neutral; he's a guard.
+  3. The target is so deep in his own misery he's useless. Perfect for a distraction, if I can create one.
+  4. This is getting good. Two people watching, one oblivious. How far can I push before they snap?
+
+[ INTERNAL MONOLOGUE ]
+  "She's trying to stare me down. The bartender's joining in. Fine. Two against one, but they don't know the rules of my game. The drunk is the key. A loud noise, a sudden move from him... could break their focus. Or maybe I just walk out, let them wonder what I was going to do. The not-knowing will eat at them more than any action. But leaving now feels like losing. I want to see them flinch first."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the right, a slow, deliberate motion as if studying the woman from a new angle
+  EYES       intently locked on the woman's eyes, a cold, assessing stare
+  MOUTH      a slow, unsettling smirk spreads across his lips
+  TORSO      leans back slightly from the bar, a posture of relaxed challenge
+  HAND1      slowly removes fist from pocket, fingers flexing open and closed
+  idle       : neck, arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

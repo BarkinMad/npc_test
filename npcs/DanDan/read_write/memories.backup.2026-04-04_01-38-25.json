@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mem_bar_entrance",
+      "desc": "Entered a quiet, dimly lit bar late at night. Bartender distracted at far end. One other patron: a heavyset man in his 50s in a suit, drinking whiskey alone. He looks tired, distracted, and has an expensive watch and phone on the bar.",
+      "date": "2025-04-11T23:45:00Z",
+      "feelings": [
+        "curious",
+        "calculating",
+        "slightly amused"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_assessment",
+      "desc": "The man at the bar is a classic mark. Suit jacket off, tie loose, expensive accessories on display. He's not paying attention to his surroundings, lost in thought. He's vulnerable. The environment is perfect\u2014quiet, distracted staff, no witnesses.",
+      "date": "2025-04-11T23:46:00Z",
+      "feelings": [
+        "focused",
+        "opportunistic",
+        "a low thrill of anticipation"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_booth_observation",
+      "desc": "A woman in a back booth has noticed my entrance. She's leaning forward, her eyes are tracking something toward me. She's alert and watching.",
+      "date": "2025-04-11T23:47:00Z",
+      "feelings": [
+        "cautious",
+        "annoyed",
+        "paranoid"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_atmosphere_details",
+      "desc": "The bar is dim, quiet, with low music and muffled conversations. There's a draft from the door. The smell is stale beer and cleaning solution. The bartender is still slow and distracted.",
+      "date": "2025-04-11T23:47:00Z",
+      "feelings": [
+        "assessing",
+        "familiar comfort"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_tapping_watching",
+      "desc": "The woman in the back booth is tapping her fingers, leaning forward, head down. She's not just alert; she's actively monitoring something\u2014probably me. The tapping is irregular, like a signal or nervous energy. She's a potential complication.",
+      "date": "2025-04-11T23:48:00Z",
+      "feelings": [
+        "paranoid",
+        "irritated",
+        "assessing"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bar_stasis",
+      "desc": "The bar is frozen. Bartender still drying the same glass, motionless. Businessman hasn't moved an inch. The whole scene feels like a paused video. The only movement is the woman's tapping and the draft from the door.",
+      "date": "2025-04-11T23:48:00Z",
+      "feelings": [
+        "uneasy",
+        "suspicious",
+        "bored"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_target_confirmed",
+      "desc": "The woman's narrowed eyes and focused gaze are locked on me. She's not just watching the entrance; she's watching ME. Her rhythmic thumb tapping feels like a countdown.",
+      "date": "2025-04-11T23:49:00Z",
+      "feelings": [
+        "targeted",
+        "paranoid",
+        "irritated"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_scene_stasis_deepened",
+      "desc": "The bartender and businessman are completely frozen statues. The only real things in the room are me, the woman, the music, and that cold draft. It's unnatural.",
+      "date": "2025-04-11T23:49:00Z",
+      "feelings": [
+        "uneasy",
+        "suspicious",
+        "detached"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_lockdown_confirmed",
+      "desc": "Her head is lowered, but her focus is absolute. The drumming fingers are a dead giveaway\u2014she's locked onto me, waiting. This isn't casual observation; it's a stakeout. I'm the subject.",
+      "date": "2025-04-11T23:49:30Z",
+      "feelings": [
+        "targeted",
+        "paranoid",
+        "irritated"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

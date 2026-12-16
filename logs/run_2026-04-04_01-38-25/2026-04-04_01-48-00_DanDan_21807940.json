@@ -1,0 +1,98 @@
+{
+  "tick_id": "21807940-7e3b-423f-aade-9b46cbe0fef7",
+  "timestamp": "2026-04-04T01:48:00.111784",
+  "npc": "DanDan",
+  "situation": "auto_tick_6",
+  "sensory_input": {
+    "situation_name": "auto_tick_6",
+    "sight": "The woman in the back booth maintains her forward lean, her eyes still narrowed and fixed on you. The bartender continues drying the same glass, glancing occasionally between you and the back booth. The businessman at the bar takes a slow sip of his whiskey, his eyes still distant. The neon sign outside flickers once, casting a brief red shadow across the room.",
+    "hearing": "The low hum of the refrigeration unit under the bar. The clink of ice as the businessman sets his glass down. A distant siren fades away outside.",
+    "feel": "The smooth, cool surface of the bar under your fingertips. The slightly sticky varnish of the bar stool pressing against your back.",
+    "smell": "Stale beer, lemon-scented cleaner, and the faint, sharp aroma of whiskey.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_target_rigid_withdrawal",
+      "desc": "The businessman is now staring rigidly at the back of the liquor bottles, completely still, not even looking at his phone. It's like he's trying to shut out the whole room.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "calculating",
+        "intrigued"
+      ],
+      "long_term_effect": "Noted that extreme withdrawal can be a sign of psychological vulnerability or a deliberate, suspicious act.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_bartender_performance",
+      "desc": "The bartender is drying a single glass, moving with an unnerving slowness. It's not casual; it feels like a performance, like he's pretending to be busy while listening to everything.",
+      "date": "2024-10-05T23:49:00Z",
+      "feelings": [
+        "paranoid",
+        "suspicious"
+      ],
+      "long_term_effect": "Increased distrust of people who perform mundane tasks with exaggerated care as a cover.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_woman_direct_stare",
+      "desc": "The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore.",
+      "date": "2024-10-05T23:48:00Z",
+      "feelings": [
+        "suspicious",
+        "intrigued",
+        "on edge"
+      ],
+      "long_term_effect": "Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The businessman is shutting down. He's either terrified or trying to become invisible. Either way, he's broken. That's interesting.",
+    "The bartender is part of this. That slow-motion act isn't for cleaning; it's for eavesdropping. He's in on whatever game is happening here.",
+    "The woman has made her move. She's not just observing anymore; she's engaging, and she's chosen me. The question is: is she a player or a piece on the board? I need to find out."
+  ],
+  "internal_monologue": "They're all frozen. The mark's gone catatonic, the bartender's playing his part, and now she's staring right through me. This isn't just a quiet bar anymore; it's a stage. And everyone here is an actor. The air is so thick I could cut it. This is it. The moment before something happens. Do I wait for her to make the first move? Do I push the businessman over the edge? Or do I just sit here and let the pressure build until someone cracks? I love this part.",
+  "body_actions": {
+    "head": "Turns slowly, deliberately, to meet the woman's gaze head-on.",
+    "neck": "Tensed, holding the head steady.",
+    "eyes": "Locked onto the woman's eyes, unblinking, with a cold, analytical intensity.",
+    "mouth": "The corners twitch upwards into a slow, unsettling, knowing smirk.",
+    "torso": "Leans back slightly against the bar stool, a posture of feigned nonchalance.",
+    "arm1": "idle",
+    "hand1": "Taps a single finger rhythmically on the bar surface, a soft, controlled *tap... tap... tap...*",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"21807940-7e3b-423f-aade-9b46cbe0fef7\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_target_rigid_withdrawal\",\n      \"desc\": \"The businessman is now staring rigidly at the back of the liquor bottles, completely still, not even looking at his phone. It's like he's trying to shut out the whole room.\",\n      \"date\": \"2024-10-05T23:49:00Z\",\n      \"feelings\": [\"calculating\", \"intrigued\"],\n      \"long_term_effect\": \"Noted that extreme withdrawal can be a sign of psychological vulnerability or a deliberate, suspicious act.\"\n    },\n    {\n      \"id\": \"mem_bartender_performance\",\n      \"desc\": \"The bartender is drying a single glass, moving with an unnerving slowness. It's not casual; it feels like a performance, like he's pretending to be busy while listening to everything.\",\n      \"date\": \"2024-10-05T23:49:00Z\",\n      \"feelings\": [\"paranoid\", \"suspicious\"],\n      \"long_term_effect\": \"Increased distrust of people who perform mundane tasks with exaggerated care as a cover.\"\n    },\n    {\n      \"id\": \"mem_woman_direct_stare\",\n      \"desc\": \"The woman in the booth isn't just watching the room anymore. Her eyes are locked directly on me. No pretense. It's a direct, unblinking stare. She's not hiding her interest anymore.\",\n      \"date\": \"2024-10-05T23:48:00Z\",\n      \"feelings\": [\"suspicious\", \"intrigued\", \"on edge\"],\n      \"long_term_effect\": \"Recognition of a direct, non-verbal challenge or observation as a potential precursor to confrontation or collaboration.\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The businessman is shutting down. He's either terrified or trying to become invisible. Either way, he's broken. That's interesting.\",\n    \"The bartender is part of this. That slow-motion act isn't for cleaning; it's for eavesdropping. He's in on whatever game is happening here.\",\n    \"The woman has made her move. She's not just observing anymore; she's engaging, and she's chosen me. The question is: is she a player or a piece on the board? I need to find out.\"\n  ],\n  \"internal_monologue\": \"They're all frozen. The mark's gone catatonic, the bartender's playing his part, and now she's staring right through me. This isn't just a quiet bar anymore; it's a stage. And everyone here is an actor. The air is so thick I could cut it. This is it. The moment before something happens. Do I wait for her to make the first move? Do I push the businessman over the edge? Or do I just sit here and let the pressure build until someone cracks? I love this part.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n  \"tick_id\": \"21807940-7e3b-423f-aade-9b46cbe0fef7\",\n  \"timestamp\": \"2026-04-04T01:48:00.111784\",\n  \"body\": {\n    \"head\": \"Turns slowly, deliberately, to meet the woman's gaze head-on.\",\n    \"neck\": \"Tensed, holding the head steady.\",\n    \"eyes\": \"Locked onto the woman's eyes, unblinking, with a cold, analytical intensity.\",\n    \"mouth\": \"The corners twitch upwards into a slow, unsettling, knowing smirk.\",\n    \"torso\": \"Leans back slightly against the bar stool, a posture of feigned nonchalance.\",\n    \"arm1\": \"idle\",\n    \"hand1\": \"Taps a single finger rhythmically on the bar surface, a soft, controlled *tap... tap... tap...*\",\n    \"arm2\": \"idle\",\n    \"hand2\": \"idle\",\n    \"leg1\": \"idle\",\n    \"foot1\": \"idle\",\n    \"leg2\": \"idle\",\n    \"foot2\": \"idle\"\n  }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

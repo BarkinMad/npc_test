@@ -1,0 +1,65 @@
+{
+  "tick_id": "beda5ec1-14f3-440c-93c2-dfe133eeb094",
+  "timestamp": "2026-04-04T01:32:49.364131",
+  "npc": "Liora",
+  "situation": "auto_tick_5",
+  "sensory_input": {
+    "situation_name": "auto_tick_5",
+    "sight": "The surface of the table before you. The man named DanDan is still standing near the entrance, his posture coiled, looking over his shoulder toward the door. The bartender continues his slow work behind the bar. The businessman remains slumped over his drink.",
+    "hearing": "The ambient music from hidden speakers. The quiet, methodical sound of cloth on glass from the bar. A faint shift of weight on the floor near the entrance.",
+    "feel": "The cool, slightly sticky surface of the laminate table under your forearm.",
+    "smell": "The faint odor of disinfectant and spilled alcohol.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "stm_bar_06",
+      "desc": "DanDan is coiled by the door, looking over his shoulder. The bartender is still cleaning, the businessman is still slumped. Everything is quiet and waiting.",
+      "date": "2024-04-12T23:49:00Z",
+      "feelings": [
+        "anxious",
+        "curious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "DanDan is preparing for something, or waiting for something to happen. He's not just leaving.",
+    "The bartender is deliberately ignoring the tension, which means he either doesn't care or knows better than to get involved.",
+    "This situation is unstable. The stillness feels like the moment before a spark hits a powder keg."
+  ],
+  "internal_monologue": "Okay, Liora, breathe. The sticky table, the disinfectant smell... it's all too familiar. Feels like waiting for Mom outside the courthouse. DanDan's not relaxing, he's getting ready. For what? A fight? A signal? My curiosity is screaming to figure it out, but the anxiety is yelling to keep my head down. Play it cool. Watch. Learn. Don't be late to the party if it's about to start.",
+  "body_actions": {
+    "head": "Turned slightly toward the entrance, watching DanDan from the corner of her eye.",
+    "neck": "Tense, but held still.",
+    "eyes": "Glancing between the sticky table surface and DanDan's posture, movements quick and analytical.",
+    "mouth": "Lips pressed into a thin, thoughtful line.",
+    "torso": "Leaning forward slightly over the table, shoulders hunched in a protective, observant stance.",
+    "arm1": "Resting on the table, forearm flat against the sticky laminate.",
+    "hand1": "Fingers tapping a slow, irregular rhythm on the table surface, betraying nervous energy.",
+    "arm2": "Idle.",
+    "hand2": "Idle.",
+    "leg1": "Idle.",
+    "foot1": "Idle.",
+    "leg2": "Idle.",
+    "foot2": "Idle."
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"beda5ec1-14f3-440c-93c2-dfe133eeb094\",\n  \"memories_updated\": [\n    {\n      \"id\": \"stm_bar_06\",\n      \"desc\": \"DanDan is coiled by the door, looking over his shoulder. The bartender is still cleaning, the businessman is still slumped. Everything is quiet and waiting.\",\n      \"date\": \"2024-04-12T23:49:00Z\",\n      \"feelings\": [\"anxious\", \"curious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"DanDan is preparing for something, or waiting for something to happen. He's not just leaving.\",\n    \"The bartender is deliberately ignoring the tension, which means he either doesn't care or knows better than to get involved.\",\n    \"This situation is unstable. The stillness feels like the moment before a spark hits a powder keg.\"\n  ],\n  \"internal_monologue\": \"Okay, Liora, breathe. The sticky table, the disinfectant smell... it's all too familiar. Feels like waiting for Mom outside the courthouse. DanDan's not relaxing, he's getting ready. For what? A fight? A signal? My curiosity is screaming to figure it out, but the anxiety is yelling to keep my head down. Play it cool. Watch. Learn. Don't be late to the party if it's about to start.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"beda5ec1-14f3-440c-93c2-dfe133eeb094\", \"timestamp\": \"2026-04-04T01:32:49.364131\", \"body\": {\"head\": \"Turned slightly toward the entrance, watching DanDan from the corner of her eye.\", \"neck\": \"Tense, but held still.\", \"eyes\": \"Glancing between the sticky table surface and DanDan's posture, movements quick and analytical.\", \"mouth\": \"Lips pressed into a thin, thoughtful line.\", \"torso\": \"Leaning forward slightly over the table, shoulders hunched in a protective, observant stance.\", \"arm1\": \"Resting on the table, forearm flat against the sticky laminate.\", \"hand1\": \"Fingers tapping a slow, irregular rhythm on the table surface, betraying nervous energy.\", \"arm2\": \"Idle.\", \"hand2\": \"Idle.\", \"leg1\": \"Idle.\", \"foot1\": \"Idle.\", \"leg2\": \"Idle.\", \"foot2\": \"Idle.\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

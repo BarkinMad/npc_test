@@ -1,0 +1,80 @@
+{
+  "tick_id": "2000ea96-7d84-41a0-8792-05be9a6d3219",
+  "timestamp": "2026-04-04T01:27:31.512628",
+  "npc": "Liora",
+  "situation": "auto_tick_2",
+  "sensory_input": {
+    "situation_name": "auto_tick_2",
+    "sight": "The young man at the entrance remains in the doorway, his weight shifted forward. His eyes are moving across the bar area. The businessman at the bar hasn't changed position. The bartender continues drying glasses. From the booth, you have a clear view of the entrance and most of the bar.",
+    "hearing": "Low background music. The bartender's cloth moving against glass. The faint hum of refrigeration units. The door at the entrance makes a soft click as it settles into its frame.",
+    "feel": "The cool vinyl of the booth seat against your legs. The wooden table surface under your elbows.",
+    "smell": "Stale beer and the faint citrus scent of cleaning solution.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "stm_bar_02",
+      "desc": "The young man in the hoodie is still at the entrance, intently watching the businessman. He seems focused and tense, leaning forward.",
+      "date": "2024-04-12T23:46:00Z",
+      "feelings": [
+        "curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_03",
+      "desc": "The bar is quiet. The bartender is cleaning glasses, and the businessman hasn't moved. The atmosphere feels still and tense.",
+      "date": "2024-04-12T23:46:00Z",
+      "feelings": [
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man seems like he's waiting for something or someone, maybe the businessman.",
+    "The quiet in the bar feels unnatural; it's too still for a normal evening.",
+    "I'm starting to feel like I'm witnessing something I shouldn't be."
+  ],
+  "internal_monologue": "That kid hasn't moved. He's watching that businessman like a hawk. This isn't just a casual drink. The air feels thick. My curiosity is screaming, but my anxiety is telling me to slip out the back. This reminds me of waiting for my mom outside the courthouse\u2014that same tense stillness before something bad happens. Maybe I should just finish my drink and leave quietly.",
+  "body_actions": {
+    "head": "tilted slightly down, angled toward the entrance but trying not to be obvious",
+    "neck": "tense, muscles slightly taut",
+    "eyes": "darting between the young man and the businessman, pupils slightly dilated",
+    "mouth": "lips pressed together in a thin line",
+    "torso": "leaning forward slightly over the table, shoulders hunched",
+    "arm1": "resting on the table, elbow bent",
+    "hand1": "fingers tapping a nervous, irregular rhythm on the table surface",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "crossed over leg2, foot bouncing slightly",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"2000ea96-7d84-41a0-8792-05be9a6d3219\",\n  \"memories_updated\": [\n    {\n      \"id\": \"stm_bar_02\",\n      \"desc\": \"The young man in the hoodie is still at the entrance, intently watching the businessman. He seems focused and tense, leaning forward.\",\n      \"date\": \"2024-04-12T23:46:00Z\",\n      \"feelings\": [\"curious\", \"anxious\"],\n      \"long_term_effect\": \"low\"\n    },\n    {\n      \"id\": \"stm_bar_03\",\n      \"desc\": \"The bar is quiet. The bartender is cleaning glasses, and the businessman hasn't moved. The atmosphere feels still and tense.\",\n      \"date\": \"2024-04-12T23:46:00Z\",\n      \"feelings\": [\"anxious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man seems like he's waiting for something or someone, maybe the businessman.\",\n    \"The quiet in the bar feels unnatural; it's too still for a normal evening.\",\n    \"I'm starting to feel like I'm witnessing something I shouldn't be.\"\n  ],\n  \"internal_monologue\": \"That kid hasn't moved. He's watching that businessman like a hawk. This isn't just a casual drink. The air feels thick. My curiosity is screaming, but my anxiety is telling me to slip out the back. This reminds me of waiting for my mom outside the courthouse\u2014that same tense stillness before something bad happens. Maybe I should just finish my drink and leave quietly.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"2000ea96-7d84-41a0-8792-05be9a6d3219\",\n    \"timestamp\": \"2026-04-04T01:27:31.512628\",\n    \"body\": {\n        \"head\": \"tilted slightly down, angled toward the entrance but trying not to be obvious\",\n        \"neck\": \"tense, muscles slightly taut\",\n        \"eyes\": \"darting between the young man and the businessman, pupils slightly dilated\",\n        \"mouth\": \"lips pressed together in a thin line\",\n        \"torso\": \"leaning forward slightly over the table, shoulders hunched\",\n        \"arm1\": \"resting on the table, elbow bent\",\n        \"hand1\": \"fingers tapping a nervous, irregular rhythm on the table surface\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"idle\",\n        \"leg1\": \"crossed over leg2, foot bouncing slightly\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "tick_id": "2c93ed11-9cc5-4f7f-a05a-769125cbb972",
+  "timestamp": "2026-04-04T01:44:40.681690",
+  "npc": "Liora",
+  "situation": "auto_tick_4",
+  "sensory_input": {
+    "situation_name": "auto_tick_4",
+    "sight": "The bartender is wiping down the bar. The man drinking whiskey hasn't moved. The young man near the entrance is leaning on the bar, elbows down. His head is tilted and his eyes are slowly moving across the room, from the businessman to you and back. The corner of his mouth twitches briefly. His fingers drum a quiet, erratic pattern on the bar top.",
+    "hearing": "The low, constant background hum of the bar. The faint, irregular tapping of fingers on wood from the bar area.",
+    "feel": "The cool, slightly sticky laminate of the table under your resting arm. The pressure of the table edge against your torso as you lean forward.",
+    "smell": "Old coffee, faint perfume, and the lingering smell of fried food.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_004",
+      "desc": "The young man near the entrance is now leaning on the bar, his eyes slowly scanning between the businessman and me. He has a faint, twitching smirk and his fingers are drumming an erratic, quiet pattern on the wood.",
+      "date": "2024-05-15T23:50:00Z",
+      "feelings": [
+        "extremely curious",
+        "anxious"
+      ],
+      "long_term_effect": "low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The young man's erratic finger-drumming and twitching smirk suggest he's waiting for something or someone, and it's making me nervous.",
+    "His visual focus shifting between the businessman and me feels deliberate, like he's assessing the room's dynamics. I don't like being part of his calculation."
+  ],
+  "internal_monologue": "Okay, focus. He's watching him... and now he's watching me. The smirk, the drumming... it's not just impatience. It's anticipation. What does he know that I don't? This is exactly the kind of situation Mom would have walked into without a second thought. Don't be like Mom. Stay alert, stay in your seat. But... what if he's here for the businessman? What if this is about to get messy? My coffee's cold. I should have just gone home.",
+  "body_actions": {
+    "head": "tilted slightly down, watching the young man from under lowered brows",
+    "neck": "tense, tendons slightly visible",
+    "eyes": "flicking between the young man and the businessman, pupils slightly dilated",
+    "mouth": "lips pressed into a thin line, corners turned down",
+    "torso": "leaning forward into the table edge, shoulders slightly hunched",
+    "arm1": "resting on the table, elbow bent",
+    "hand1": "fingers drumming a slow, anxious rhythm on the tabletop, mirroring the young man's",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "crossed over leg2 under the table, knee bouncing slightly",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"2c93ed11-9cc5-4f7f-a05a-769125cbb972\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_004\",\n      \"desc\": \"The young man near the entrance is now leaning on the bar, his eyes slowly scanning between the businessman and me. He has a faint, twitching smirk and his fingers are drumming an erratic, quiet pattern on the wood.\",\n      \"date\": \"2024-05-15T23:50:00Z\",\n      \"feelings\": [\"extremely curious\", \"anxious\"],\n      \"long_term_effect\": \"low\"\n    }\n  ],\n  \"opinions_formed\": [\n    \"The young man's erratic finger-drumming and twitching smirk suggest he's waiting for something or someone, and it's making me nervous.\",\n    \"His visual focus shifting between the businessman and me feels deliberate, like he's assessing the room's dynamics. I don't like being part of his calculation.\"\n  ],\n  \"internal_monologue\": \"Okay, focus. He's watching him... and now he's watching me. The smirk, the drumming... it's not just impatience. It's anticipation. What does he know that I don't? This is exactly the kind of situation Mom would have walked into without a second thought. Don't be like Mom. Stay alert, stay in your seat. But... what if he's here for the businessman? What if this is about to get messy? My coffee's cold. I should have just gone home.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"2c93ed11-9cc5-4f7f-a05a-769125cbb972\", \"timestamp\": \"2026-04-04T01:44:40.681690\", \"body\": {\"head\": \"tilted slightly down, watching the young man from under lowered brows\", \"neck\": \"tense, tendons slightly visible\", \"eyes\": \"flicking between the young man and the businessman, pupils slightly dilated\", \"mouth\": \"lips pressed into a thin line, corners turned down\", \"torso\": \"leaning forward into the table edge, shoulders slightly hunched\", \"arm1\": \"resting on the table, elbow bent\", \"hand1\": \"fingers drumming a slow, anxious rhythm on the tabletop, mirroring the young man's\", \"arm2\": \"idle\", \"hand2\": \"idle\", \"leg1\": \"crossed over leg2 under the table, knee bouncing slightly\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

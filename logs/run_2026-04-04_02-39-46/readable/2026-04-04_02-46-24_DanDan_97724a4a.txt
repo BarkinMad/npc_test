@@ -1,0 +1,47 @@
+============================================================
+  TICK: 97724a4a   |   NPC: DanDan   |   2026-04-04T02:46:24.679264
+  SCENE: Auto Tick 6
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender takes a step back from the bar, placing the glass he was drying on a shelf behind him. He then moves deliberately to the other end of the bar, closer to the businessman. The businessman finally moves, his head turning to look at the bartender. His phone remains face-down. The person in the back booth continues watching, now with a slightly more pronounced smirk.
+  HEARING    The bartender's footsteps on the floorboards as he moves. The faint, constant hum of the refrigerator behind the bar. The businessman lets out a slow, audible breath.
+  FEEL       The cool air from the doorway near the entrance. The smooth surface of the bar under his hands.
+  SMELL      Stale beer, cleaning solution, and a faint trace of cologne.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bartender_moves_barrier
+  Memory   : The bartender deliberately moved to the far end of the bar, placing himself physically between me and the businessman. He's not just watching; he's creating a physical barrier and positioning himself closer to the mark.
+  Date     : 2023-10-27T23:51:00Z
+  Feelings : ['provoked', 'manipulative']
+  Effect   : 0.4
+
+  ID       : mem_mark_looks_at_bartender
+  Memory   : The businessman finally turned his head to look directly at the bartender after he moved. His phone is still face-down. He's seeking reassurance or intervention from the bartender, showing he feels threatened by me.
+  Date     : 2023-10-27T23:51:00Z
+  Feelings : ['satisfied', 'calculating']
+  Effect   : 0.5
+
+  ID       : mem_woman_smirk_grows
+  Memory   : The person in the back booth is now wearing a more pronounced smirk as they watch the bartender reposition himself. They're enjoying the show and the shifting power dynamics.
+  Date     : 2023-10-27T23:51:00Z
+  Feelings : ['paranoid', 'intrigued']
+  Effect   : 0.4
+
+[ OPINIONS FORMED ]
+  1. The bartender is actively choosing sides. By moving closer to the businessman, he's signaling that the mark is under his protection. This is a challenge to my influence.
+  2. The businessman's slow, audible breath is a sign of relief. He thinks the bartender's presence is a shield. This makes him a weaker, more predictable target.
+  3. The watcher in the booth is getting more amusement from this. They're not a threat yet, but their enjoyment means they're invested in the outcome. They could be a wild card.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. The bartender is making his move, trying to be the hero. The mark is clinging to him like a life raft. This just got more fun. The watcher is loving it. Do I escalate? Do I back off and let the tension simmer? Or do I turn the charm on and try to win the bartender over? Let's see how they all react to a little more pressure."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, a curious, predatory look directed at the bartender
+  EYES       narrow slightly, flicking between the bartender and the businessman, a calculating glint in them
+  MOUTH      curls into a slow, knowing smirk
+  TORSO      leans back slightly from the bar, projecting an air of relaxed confidence
+  idle       : neck, arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

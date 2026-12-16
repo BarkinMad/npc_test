@@ -1,0 +1,39 @@
+============================================================
+  TICK: 7b8650eb   |   NPC: DanDan   |   2026-04-04T01:38:25.534330
+  SCENE: The Mark
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_arrival
+  Memory   : Entered a quiet, dimly lit bar late at night. Bartender is disengaged. One other patron: a heavyset man in his 50s in a suit, looking tired and distracted, wearing an expensive watch, with his phone on the bar.
+  Date     : 2024-10-05T23:45:00Z
+  Feelings : ['curious', 'calculating', 'alert']
+  Effect   : A potential target identified in a vulnerable, isolated setting.
+
+[ OPINIONS FORMED ]
+  1. The man at the bar is distracted, tired, and wearing expensive items. He's a perfect mark—isolated and not paying attention to his surroundings.
+  2. The bartender is not a threat; he's focused on his own tasks and shows no interest in the patrons.
+  3. The environment is ideal: quiet, dark, and with few witnesses. It feels like a stage set just for me.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. Just one guy, drowning his sorrows. That watch looks heavy... and that phone is just sitting there, begging to be 'borrowed.' He hasn't even looked up. This is too easy. Let's see how far we can take this. Should I start with a friendly chat, or go straight for the distraction? Either way, he's not leaving with that watch."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, observing the man's profile and the watch
+  NECK       tense, ready to move
+  EYES       narrowed, flicking between the man's face, watch, and phone
+  MOUTH      a faint, unsettling smirk
+  TORSO      leans casually against the bar a few stools away from the man
+  ARM1       rests on the bar top, fingers drumming a slow, silent rhythm
+  ARM2       hangs loosely at side
+  LEG1       crossed over the other at the ankle
+  idle       : hand1, hand2, foot1, leg2, foot2
+
+============================================================

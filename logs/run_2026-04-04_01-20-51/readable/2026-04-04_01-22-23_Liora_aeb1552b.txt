@@ -1,0 +1,38 @@
+============================================================
+  TICK: aeb1552b   |   NPC: Liora   |   2026-04-04T01:22:23.866214
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man at the bar is leaning against it, angled toward the businessman. His fingers are drumming on the bar surface. The businessman remains motionless. The bartender is still drying a glass, looking bored.
+  HEARING    The low hum of music. The irregular, soft tapping of fingers on a tabletop (her own). The distant sound of a sigh from the bar.
+  FEEL       The cool, slightly sticky vinyl of the booth seat against her back. The solid wood of the table under her resting arm.
+  SMELL      The faint, sweet smell of her own drink. The general odor of a bar that's been open all day: spilled alcohol and cleaning products.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_bar_02
+  Memory   : The young man in the hoodie is now leaning on the bar, angled toward the businessman and drumming his fingers on the surface. The businessman remains still, and the bartender looks bored while drying a glass.
+  Date     : 2024-10-10T23:47:00Z
+  Feelings : ['anxious', 'curious', 'alert']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The young man's tension seems focused on the businessman, not the bartender, which feels deliberate and suspicious.
+  2. The businessman's complete stillness is unnatural and suggests he might be aware of the attention or trying to ignore it.
+  3. The bartender's boredom indicates this interaction isn't drawing obvious concern yet, but it doesn't feel right to me.
+
+[ INTERNAL MONOLOGUE ]
+  "His fingers are drumming... impatient or nervous? The businessman isn't moving at all. Why is he so still? Is he pretending not to notice? This feels like a prelude to something. I should keep watching, but my own fingers are tapping now—stop it, Liora. Focus. Don't get too curious, but... what if this turns bad? Maybe I should have picked a busier bar tonight."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly to the left, maintaining a low profile while observing the bar
+  NECK       tense, muscles slightly taut
+  EYES       narrowed, flicking between the young man and the businessman every few seconds
+  MOUTH      lips pressed together in a thin line
+  TORSO      leaning forward slightly over the table, as if trying to be less visible
+  ARM1       resting on the table, elbow bent
+  HAND1      fingers stop tapping, curl into a loose fist, then slowly relax
+  idle       : arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

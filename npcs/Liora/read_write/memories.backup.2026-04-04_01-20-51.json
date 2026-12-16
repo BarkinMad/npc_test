@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "stm_bar_entry_01",
+      "desc": "A young man with dark messy hair and a worn hoodie entered the bar late at night. He looked slightly underweight and stopped just inside the door, not looking at the bartender but intently at a heavyset businessman alone at the bar.",
+      "date": "2024-11-05T23:45:00Z",
+      "feelings": [
+        "curious",
+        "anxious",
+        "alert"
+      ],
+      "long_term_effect": "Heightened awareness of unusual behavior in familiar, quiet settings.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "stm_bar_ambiance_01",
+      "desc": "Sitting in a dimly lit, quiet bar with amber lighting. Atmosphere includes low jazz music, the sound of glasses being cleaned, and the smell of whiskey, wood polish, and faint cigarette smoke.",
+      "date": "2024-11-05T23:45:00Z",
+      "feelings": [
+        "tired",
+        "calm",
+        "observant"
+      ],
+      "long_term_effect": "Association of this specific sensory combination with late-night reflection.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+============================================================
+  TICK: 7b7d8475   |   NPC: Liora   |   2026-04-04T00:59:52.204994
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man has reached the bar, positioning himself just behind the businessman's stool. He's standing close — too close for casual conversation. His posture is coiled, one hand near the bar's edge, the other still in his pocket. The businessman remains oblivious, staring into his whiskey. The young man's eyes are fixed on the businessman's watch, then flick up to check the bartender, who's still occupied at the far end. The young man's jaw is tight, his expression focused and predatory.
+  HEARING    The jazz transitions to a slower, moodier track. The businessman lets out a quiet sigh. The soft rustle of the young man's hoodie as he shifts his weight. The distant hum of the bar's refrigeration unit kicks on.
+  FEEL       Your fingers have stopped drumming — your hand is now still, gripping the glass tightly. The cool condensation wets your palm. Your foot has stopped bouncing; your legs are tense, ready to move. The vinyl booth creaks again as you adjust slightly.
+  SMELL      Whiskey, wood polish, the faint acrid note of the businessman's cologne now carries slightly across the room.
+  TASTE      Your drink has warmed slightly — the bitterness is more pronounced now.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_03
+  Memory   : The young man is now positioned right behind the businessman, coiled and ready, his hand in his pocket. The businessman is oblivious, the bartender distracted. The air feels tense and predatory.
+  Date     : 2024-05-27T23:45:45Z
+  Feelings : ['Anxious', 'Curious']
+  Effect   : Low
+
+[ OPINIONS FORMED ]
+  1. This is definitely a robbery setup—the young man is about to make a move.
+  2. The businessman is too drunk or distracted to notice the danger he's in.
+  3. I should stay quiet and observe; getting involved could be risky.
+
+[ INTERNAL MONOLOGUE ]
+  "He's in his pocket. He's going for it. The businessman hasn't even flinched. My heart's pounding—should I say something? No, stay out of it. Watch. Just watch. This is too close, too real. Mom always said don't get involved, but... damn, this feels wrong."
+
+[ BODY ACTIONS ]
+  HEAD       tilted slightly down, angled to watch the scene from under lowered brows
+  NECK       taut, muscles slightly tensed
+  EYES       wide, locked on the young man's hand in his pocket and the businessman's oblivious profile
+  MOUTH      slightly parted, breath held, then whispers '...shit...'
+  TORSO      leaning forward slightly, pressing against the table's edge
+  ARM1       tense, elbow on the table
+  HAND1      clenching the glass so tightly the knuckles are white
+  LEG1       tense, foot planted firmly on the floor
+  LEG2       tense, coiled as if ready to stand
+  idle       : arm2, hand2, foot1, foot2
+
+============================================================

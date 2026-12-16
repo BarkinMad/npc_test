@@ -1,0 +1,81 @@
+{
+  "tick_id": "80b3017c-b5de-4409-963a-14d5f8c6ab9f",
+  "timestamp": "2026-04-04T02:50:17.145993",
+  "npc": "DanDan",
+  "situation": "auto_tick_8",
+  "sensory_input": {
+    "situation_name": "auto_tick_8",
+    "sight": "The bartender moves closer, wiping the bar surface deliberately near where the hooded man is leaning. The businessman's head lifts slightly, his eyes shifting from his glass to the bartender's movements.",
+    "hearing": "The low hum of ambient music, the soft scrape of the bartender's cloth on the bar, a faint clink as the businessman adjusts his glass.",
+    "feel": "The smooth, cool wood of the bar against his lower back.",
+    "smell": "Stale beer, cleaning solution, faint cologne.",
+    "taste": "Nothing."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_bartender_silent_signal",
+      "desc": "The bartender is wiping the bar deliberately near the businessman, creating a subtle but clear signal of proximity and protection. He's making his presence known without saying a word.",
+      "date": "2023-10-27T23:53:00Z",
+      "feelings": [
+        "provoked",
+        "manipulative"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_mark_notices_bartender",
+      "desc": "The businessman's head lifted and his eyes shifted to follow the bartender's movements. He's aware of the bartender's protective stance and is using it as an anchor point, showing he feels safer with the barrier present.",
+      "date": "2023-10-27T23:53:00Z",
+      "feelings": [
+        "satisfied",
+        "calculating"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The bartender is playing bodyguard now, trying to use subtle physical presence to control the situation.",
+    "The mark is clinging to the bartender's presence like a life raft. He's scared but trying to hide it by pretending to just watch the glass.",
+    "This is getting boring. The mark is shutting down, and the bartender is just posturing. Need to up the pressure or switch targets."
+  ],
+  "internal_monologue": "Look at him. The bartender thinks wiping a counter is a threat. And the suit... he's not even pretending to be a man anymore. Just a scared little boy hiding behind the big, strong bartender. This is pathetic. Maybe I should just walk over and ask him for the time. See him jump. Or... maybe the watcher in the back is more interesting. They're still watching. Maybe they want to play.",
+  "body_actions": {
+    "head": "turns slowly to look directly at the watcher in the back of the bar",
+    "neck": "tense",
+    "eyes": "locked on the distant watcher, unblinking",
+    "mouth": "curls into a slow, unsettling, knowing smile",
+    "torso": "leans back slightly against the bar",
+    "arm1": "idle",
+    "hand1": "idle",
+    "arm2": "idle",
+    "hand2": "idle",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\n  \"tick_id\": \"80b3017c-b5de-4409-963a-14d5f8c6ab9f\",\n  \"memories_updated\": [\n    {\n      \"id\": \"mem_bartender_silent_signal\",\n      \"desc\": \"The bartender is wiping the bar deliberately near the businessman, creating a subtle but clear signal of proximity and protection. He's making his presence known without saying a word.\",\n      \"date\": \"2023-10-27T23:53:00Z\",\n      \"feelings\": [\"provoked\", \"manipulative\"],\n      \"long_term_effect\": 0.4\n    },\n    {\n      \"id\": \"mem_mark_notices_bartender\",\n      \"desc\": \"The businessman's head lifted and his eyes shifted to follow the bartender's movements. He's aware of the bartender's protective stance and is using it as an anchor point, showing he feels safer with the barrier present.\",\n      \"date\": \"2023-10-27T23:53:00Z\",\n      \"feelings\": [\"satisfied\", \"calculating\"],\n      \"long_term_effect\": 0.5\n    }\n  ],\n  \"opinions_formed\": [\n    \"The bartender is playing bodyguard now, trying to use subtle physical presence to control the situation.\",\n    \"The mark is clinging to the bartender's presence like a life raft. He's scared but trying to hide it by pretending to just watch the glass.\",\n    \"This is getting boring. The mark is shutting down, and the bartender is just posturing. Need to up the pressure or switch targets.\"\n  ],\n  \"internal_monologue\": \"Look at him. The bartender thinks wiping a counter is a threat. And the suit... he's not even pretending to be a man anymore. Just a scared little boy hiding behind the big, strong bartender. This is pathetic. Maybe I should just walk over and ask him for the time. See him jump. Or... maybe the watcher in the back is more interesting. They're still watching. Maybe they want to play.\"\n}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\n    \"tick_id\": \"80b3017c-b5de-4409-963a-14d5f8c6ab9f\",\n    \"timestamp\": \"2026-04-04T02:50:17.145993\",\n    \"body\": {\n        \"head\": \"turns slowly to look directly at the watcher in the back of the bar\",\n        \"neck\": \"tense\",\n        \"eyes\": \"locked on the distant watcher, unblinking\",\n        \"mouth\": \"curls into a slow, unsettling, knowing smile\",\n        \"torso\": \"leans back slightly against the bar\",\n        \"arm1\": \"idle\",\n        \"hand1\": \"idle\",\n        \"arm2\": \"idle\",\n        \"hand2\": \"idle\",\n        \"leg1\": \"idle\",\n        \"foot1\": \"idle\",\n        \"leg2\": \"idle\",\n        \"foot2\": \"idle\"\n    }\n}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

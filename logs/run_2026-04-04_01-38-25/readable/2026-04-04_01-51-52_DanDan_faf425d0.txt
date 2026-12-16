@@ -1,0 +1,36 @@
+============================================================
+  TICK: faf425d0   |   NPC: DanDan   |   2026-04-04T01:51:52.053326
+  SCENE: Auto Tick 8
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bar area is dimly lit. The bartender continues to dry a glass behind the bar. The businessman sits motionless, staring at the wall, his phone face-down next to a nearly full whiskey glass. The woman in the back booth leans forward on her forearm, her fingers tapping slowly on the table's surface. Her eyes are directed toward the bar area.
+  HEARING    The low hum of the bar's ventilation system. The faint, deliberate tapping sound of fingers on a laminate table surface from the back booth area. The clink of a glass being placed on the bar by the bartender.
+  FEEL       The smooth, cool surface of the bar under the fingertips of one hand. The slight pressure of the bar stool's edge against the lower back.
+  SMELL      The stale, lingering scent of old beer and disinfectant. A faint trace of whiskey from the businessman's glass.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_waiting_game
+  Memory   : The woman in the booth is leaning forward, tapping her fingers on the table, her eyes directed at the bar. She's not just watching; she's waiting. For me? For him? Her smirk and fidgeting feel like a cat watching a mouse, but which of us is which?
+  Date     : 2024-10-05T23:51:00Z
+  Feelings : ['manipulative', 'challenged', 'paranoid', 'intrigued']
+  Effect   : Understood that being observed by a seemingly amused third party adds a layer of psychological complexity and potential competition to a situation.
+
+[ OPINIONS FORMED ]
+  1. The businessman is in full retreat, shutting down. Easy prey, but maybe too obvious.
+  2. The bartender's slow, deliberate motions are a clear act. He's part of the theater, not a bystander.
+  3. The woman isn't a random observer. She's a player. Her tapping is deliberate, meant to be heard. She's signaling, maybe to me, maybe to someone else. This is a setup, and I'm not sure if I'm the mark or the other player.
+
+[ INTERNAL MONOLOGUE ]
+  "He's trying to disappear into the wall. Pathetic. But her... she's not hiding anymore. The tapping, the stare... she's making a point. Is she working with the slow-motion bartender? Is this a trap for the suit, or for me? The air is so thick with games you could choke on it. I love it. But I need to know whose game this is. Do I play along with hers, or do I shatter his fragile little world first and see how she reacts? The unpredictable move is always the best. Let's see who flinches."
+
+[ BODY ACTIONS ]
+  HEAD       turns slowly, deliberately, to look directly at the woman in the back booth
+  NECK       stiffens slightly, aligning with the head movement
+  EYES       lock onto the woman's eyes, wide and unblinking, a predator's stare
+  MOUTH      curls into a slow, unsettling smirk
+  TORSO      leans back slightly against the bar, feigning nonchalance
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

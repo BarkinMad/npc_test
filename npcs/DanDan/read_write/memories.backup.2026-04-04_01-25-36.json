@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {
+      "id": "mark_01_initial_observation",
+      "desc": "Entered a quiet, dimly lit bar late at night. Saw a heavyset businessman in a suit, alone, nursing a whiskey. He looks tired, distracted, and wealthy (expensive watch). Bartender is indifferent.",
+      "date": "2024-11-06",
+      "feelings": [
+        "curiosity",
+        "opportunistic thrill"
+      ],
+      "long_term_effect": 0.3,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mark_01_target_details",
+      "desc": "Target's phone is face-down on the bar. He hasn't noticed my presence. His posture and expression suggest vulnerability, loneliness, or exhaustion. Perfect state for manipulation.",
+      "date": "2024-11-06",
+      "feelings": [
+        "calculation",
+        "anticipation"
+      ],
+      "long_term_effect": 0.5,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mark_01_static_observation",
+      "desc": "The bartender is moving slowly, wiping the same glass over and over. The businessman hasn't moved an inch, still staring at his phone. The bar feels dead, stuck in a loop.",
+      "date": "2024-11-06",
+      "feelings": [
+        "impatience",
+        "boredom"
+      ],
+      "long_term_effect": 0.1,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mark_01_woman_booth",
+      "desc": "A woman across the room is watching the bar area. She's rigid, tapping her fingers. She's nervous or waiting for something. Could be a complication or an opportunity.",
+      "date": "2024-11-06",
+      "feelings": [
+        "suspicion",
+        "heightened awareness"
+      ],
+      "long_term_effect": 0.4,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mark_01_sticky_bar",
+      "desc": "The bar top is sticky near my hand. The place isn't as clean as it pretends to be. Smells like chemicals trying to cover up decay.",
+      "date": "2024-11-06",
+      "feelings": [
+        "disgust",
+        "amusement"
+      ],
+      "long_term_effect": 0.2,
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

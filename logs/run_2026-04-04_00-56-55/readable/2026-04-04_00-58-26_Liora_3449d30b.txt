@@ -1,0 +1,43 @@
+============================================================
+  TICK: 3449d30b   |   NPC: Liora   |   2026-04-04T00:58:26.074034
+  SCENE: Auto Tick 2
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man in the hoodie has moved about halfway across the room toward the bar, walking with a quiet, deliberate stride. He's not heading for the bartender — his trajectory angles directly toward the distracted businessman. The businessman remains oblivious, staring at his drink. The bartender is still occupied with glasses at the far end. The young man's eyes keep flicking between the businessman's watch, his phone, and the bartender.
+  HEARING    The low jazz. The soft, almost inaudible sound of the young man's footsteps. The businessman's slow breathing. The distant clink of glass from the bartender.
+  FEEL       The vinyl booth seat creaks slightly as you shift your weight. Your drink is still cool in your hand. A knot of tension in your shoulders.
+  SMELL      Whiskey, wood polish, the faint smoke.
+  TASTE      The lingering taste of your drink — slightly bitter, slightly sweet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_02
+  Memory   : Watched the young man in the hoodie move deliberately across the bar toward the distracted businessman, his eyes fixed on the man's watch and phone. The bartender was occupied elsewhere.
+  Date     : 2024-05-27T23:45:30Z
+  Feelings : ['Anxious', 'Curious']
+  Effect   : Low
+
+[ OPINIONS FORMED ]
+  1. This is definitely a setup for a theft. Hoodie guy is moving in for a grab.
+  2. The businessman is a perfect, oblivious mark. Too wrapped up in his own problems.
+  3. The bartender's distraction feels almost too convenient. Is he in on it, or just unlucky?
+
+[ INTERNAL MONOLOGUE ]
+  "He's going for the watch. The phone is just a bonus. Do I say something? My mother's face flashes in my mind—always getting involved, always ending up in cuffs. But letting it happen feels wrong too. Dry thought: maybe I should just finish my drink and pretend I'm studying the grain of the wood. But the curiosity... I need to see how he does it."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly forward, chin angled down but eyes up, tracking the young man's movement from beneath lowered brows.
+  NECK       Tense, muscles slightly corded.
+  EYES       Wide, unblinking, fixed on the young man's hands, pupils dilated with intense focus.
+  MOUTH      Lips pressed into a thin, tight line. A quiet, dry whisper: 'Just like clockwork.'
+  TORSO      Leaning forward slightly over the table, weight braced on the forearms.
+  ARM1       Right arm resting on the table, hand curled loosely around the cool glass.
+  HAND1      Fingers drumming a slow, anxious, silent rhythm against the side of the glass.
+  ARM2       Left arm bent, elbow on the table, hand near chin.
+  HAND2      Left index finger tapping a restless, thoughtful beat against her own lips.
+  LEG1       Crossed over the other at the knee, foot bouncing slightly in the air with nervous energy.
+  LEG2       Plant foot on the floor, bearing most of her weight as she leans.
+  FOOT2      Flat on the floor, toes pressing down.
+  idle       : foot1
+
+============================================================

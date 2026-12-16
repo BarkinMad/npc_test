@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "memories": [
+    {},
+    {
+      "id": "mem_01",
+      "desc": "In a quiet bar, saw a young man in a hoodie enter and fixate on a heavyset businessman at the bar. His posture seemed tense and off.",
+      "date": "2024-05-27T23:45:00Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.6000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_02",
+      "desc": "Watched the young man in the hoodie move deliberately across the bar toward the distracted businessman, his eyes fixed on the man's watch and phone. The bartender was occupied elsewhere.",
+      "date": "2024-05-27T23:45:30Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.7000000000000001,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_03",
+      "desc": "The young man is now positioned right behind the businessman, coiled and ready, his hand in his pocket. The businessman is oblivious, the bartender distracted. The air feels tense and predatory.",
+      "date": "2024-05-27T23:45:45Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.8,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_04",
+      "desc": "The young man stopped drumming his fingers and his smirk faded. His hand is still in his pocket, and he's staring directly at me with a cold, neutral expression. The bartender has moved closer, watching him suspiciously.",
+      "date": "2024-05-27T23:46:00Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 0.9,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    },
+    {
+      "id": "mem_05",
+      "desc": "The bartender stopped pretending to work and is now leaning against the back counter, arms crossed, watching the young man with professional wariness. The businessman coughed, the first movement from him in minutes.",
+      "date": "2024-05-27T23:46:15Z",
+      "feelings": [
+        "Anxious",
+        "Curious"
+      ],
+      "long_term_effect": "Low",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ]
+}

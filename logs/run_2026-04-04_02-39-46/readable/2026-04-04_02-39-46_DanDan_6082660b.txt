@@ -1,0 +1,41 @@
+============================================================
+  TICK: 6082660b   |   NPC: DanDan   |   2026-04-04T02:39:46.450516
+  SCENE: The Mark
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      A quiet bar, late at night. Mostly empty. Dim amber lighting, sticky wooden bar top, a few booths in the back. A bartender drying glasses at the far end, not paying attention. One other person at the bar — a heavyset man in his 50s, suit jacket draped over the stool beside him, tie loosened, expensive watch catching the light. He's nursing a whiskey and staring at nothing. His phone is face-down on the bar. He hasn't looked up since you walked in.
+  HEARING    Low jazz from a speaker somewhere behind the bar. The clink of the bartender's glasses. The businessman exhaling slowly through his nose.
+  FEEL       Cool air. The door just closed behind you. Your eyes are still adjusting.
+  SMELL      Whiskey, wood polish, faint cigarette smoke from outside.
+  TASTE      Nothing yet.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_enter_bar
+  Memory   : Entered a quiet, mostly empty bar late at night. The lighting was dim and amber. A heavyset businessman in his 50s was sitting alone at the bar, nursing a whiskey and looking distracted. He had an expensive watch and his phone was face-down on the bar.
+  Date     : 2023-10-27T23:45:00Z
+  Feelings : ['curious', 'calculating']
+  Effect   : 0.3
+
+  ID       : mem_observe_mark
+  Memory   : The man at the bar hasn't looked up since I entered. He seems tired, distracted, and possibly vulnerable. His expensive watch and suit jacket suggest he has money. He's a perfect mark.
+  Date     : 2023-10-27T23:46:00Z
+  Feelings : ['opportunistic', 'amused']
+  Effect   : 0.5
+
+[ OPINIONS FORMED ]
+  1. On THE BUSINESSMAN: He's tired, distracted, and probably had a long day. His guard is down. The expensive watch means he's got disposable income or wants to look like he does. Perfect target for a little game.
+  2. On THE ENVIRONMENT: Quiet, dim, the bartender isn't paying attention. It's an ideal setting. No witnesses, easy to control the narrative. Feels like a stage just waiting for a performance.
+
+[ INTERNAL MONOLOGUE ]
+  "Perfect. Just perfect. A lonely, tired man with a shiny watch. He hasn't even noticed me yet. His phone is right there... face down. Probably waiting for a call that isn't coming. The bartender couldn't care less. This is almost too easy. Let's see what kind of story he's telling himself. A failed deal? A fight with the wife? Doesn't matter. He's radiating 'please distract me.' And I'm so happy to oblige. Time to turn on the charm. A little concern, a little shared commiseration about late nights... see how deep the rabbit hole goes."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the side, observing the businessman with a faint, unreadable expression
+  NECK       relaxed, but subtly tense as if ready to move
+  EYES       narrowed slightly, scanning the businessman's posture, watch, and phone, then darting once to the bartender
+  MOUTH      curls into a small, unsettling half-smile
+  TORSO      leans forward just a bit, closing the distance without being overt
+  idle       : arm1, hand1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

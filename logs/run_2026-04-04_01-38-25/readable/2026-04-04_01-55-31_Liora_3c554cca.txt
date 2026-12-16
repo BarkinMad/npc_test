@@ -1,0 +1,43 @@
+============================================================
+  TICK: 3c554cca   |   NPC: Liora   |   2026-04-04T01:55:31.524724
+  SCENE: Auto Tick 10
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man near the entrance is leaning against the bar rail, his posture relaxed but still. His head is held very still. The businessman is sitting at the bar, his phone face-down on the counter next to a nearly full glass of whiskey. The bartender is wiping down the same glass with a cloth.
+  HEARING    The faint, rhythmic squeak of the bartender's cloth on glass. The low, steady hum of the refrigerator behind the bar.
+  FEEL       The slightly sticky surface of the vinyl booth seat against the back of the arms.
+  SMELL      Old coffee and faint, sweet syrup from a nearby empty glass.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : mem_010
+  Memory   : The young man is now completely still, leaning against the bar rail with his head held motionless, as if listening intently or waiting. The bartender continues his repetitive cleaning, and the businessman remains frozen, his phone face-down and his whiskey untouched.
+  Date     : 2024-05-16T00:00:00Z
+  Feelings : ['extremely curious', 'anxious', 'extremely playful']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The stillness in the room feels deliberate, like everyone is holding their breath for something to happen.
+  2. The young man's shift from active watching to complete stillness is more unnerving than his earlier smirk—it suggests focus, not disengagement.
+  3. The bartender's endless wiping feels like a performance, a way to avoid acknowledging the tension in his bar.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, now he's a statue. That's not better. The quiet is too thick—even the fridge hum feels loud. Is this a standoff? Am I part of it just by watching? The sticky vinyl is annoying. Playful thought: maybe I should tap my own rhythm, see if he reacts. No, too risky. But the curiosity... what are they waiting for? The businessman hasn't moved an inch. His phone is face-down—hiding something? Or just drunk? Mother would've loved this drama, probably caused half of it. Focus, Liora. Breathe. This feels like the calm before a very bad storm."
+
+[ BODY ACTIONS ]
+  HEAD       Turns very slightly to the side, as if trying to view the young man from a different angle without being obvious.
+  NECK       Tense, muscles subtly corded.
+  EYES       Flick rapidly between the young man and the businessman, pupils slightly dilated.
+  MOUTH      Lips pressed into a thin line, corners twitching slightly with suppressed nervous energy.
+  TORSO      Leans back into the sticky vinyl of the booth, a subtle attempt to shrink her profile.
+  ARM1       Rests on the table, but the forearm is rigid.
+  HAND1      Fingers drum a silent, frantic pattern against the tabletop, then abruptly stop as she catches herself.
+  ARM2       Idle.
+  HAND2      Idle.
+  LEG1       Crossed over leg2, the top foot bouncing in a tiny, anxious rhythm.
+  FOOT1      Idle.
+  LEG2       Idle.
+  FOOT2      Idle.
+
+============================================================

@@ -1,0 +1,39 @@
+============================================================
+  TICK: 72005822   |   NPC: Liora   |   2026-04-04T01:29:06.612292
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The young man by the entrance is standing still, his weight shifted forward. He is looking in the general direction of the bar. The businessman at the bar remains slumped over his drink. The bartender is polishing a glass.
+  HEARING    The quiet murmur of the bar's music. The bartender's soft movements. The sound of a foot scuffing the floor near the entrance.
+  FEEL       The cool, smooth surface of the laminate table under her forearm. The slight pressure of her crossed leg.
+  SMELL      Old wood, cleaning solution, and the distant smell of whiskey.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : stm_bar_04
+  Memory   : The young man's posture is tense and ready. He scuffed his foot, a small sound of impatience or preparation. The bar's stillness feels like a held breath.
+  Date     : 2024-04-12T23:47:00Z
+  Feelings : ['anxious', 'curious']
+  Effect   : low
+
+[ OPINIONS FORMED ]
+  1. The kid at the door isn't just watching; he's waiting for something. The scuff of his foot is a tell.
+  2. The bartender is either oblivious or choosing to ignore the tension. Polishing that glass is a deliberate act of not looking.
+  3. This quiet is the worst kind. It's the quiet before a mistake happens. I know that quiet.
+
+[ INTERNAL MONOLOGUE ]
+  "Foot scuff. That's not idle shifting. He's ready to move. My mom used to get that same coiled-spring look right before she'd do something stupid that'd land her back inside. The bartender's playing dumb. Smart. Don't get involved. But... what's the kid's play? Robbery? Personal grudge? The businessman is too drunk to be a good target. Maybe it's not about money. Curiosity is a damn itch. Stay still. Watch. Learn."
+
+[ BODY ACTIONS ]
+  HEAD       Tilted slightly, turned about 30 degrees toward the entrance, chin slightly down
+  NECK       Tense, muscles subtly engaged
+  EYES       Narrowed, focused intently on the young man by the entrance, tracking his slightest movements
+  MOUTH      Lips pressed together in a thin line, corners slightly downturned
+  TORSO      Leaning forward just a few inches from the back of the chair, core subtly braced
+  ARM1       Forearm resting on the table, but with slight tension in the bicep
+  HAND1      Fingers curled loosely, thumb gently tapping the table surface in a slow, rhythmic pattern
+  LEG1       Crossed over leg2, but foot not swinging - held still
+  idle       : arm2, hand2, foot1, leg2, foot2
+
+============================================================

@@ -1,0 +1,36 @@
+============================================================
+  TICK: 1f662a8a   |   NPC: Liora   |   2026-04-04T02:41:56.885181
+  SCENE: Auto Tick 3
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves to stand near the businessman and the young man at the bar, wiping the counter. The businessman turns his head away from the young man. The young man maintains his position, his eyes still fixed.
+  HEARING    The bartender clears his throat softly. The low hum of music. The faint squeak of the businessman's stool as he adjusts.
+  FEEL       The cool, smooth surface of the glass in your hand.
+  SMELL      Old wood, alcohol, and faint perfume.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m3
+  Memory   : The bartender moved to stand near the businessman and young man, wiping the counter. The businessman turned his head away, while the young man maintained his fixed stare.
+  Date     : 2025-05-21T23:45:10Z
+  Feelings : ['anxious', 'curious']
+  Effect   : Might influence future assumptions about tense social situations.
+
+[ OPINIONS FORMED ]
+  1. The bartender is trying to defuse the tension, which is smart but might not work.
+  2. The businessman is uncomfortable and trying to disengage, which feels like a smart move.
+  3. The young man's unwavering stare feels predatory, and this is getting more intense.
+
+[ INTERNAL MONOLOGUE ]
+  "Okay, the bartender's positioning himself as a buffer. Smart. Businessman's trying to look away, but that kid's eyes are like drills. This isn't just awkward, it's a pressure cooker. My anxiety's buzzing, but part of me is morbidly curious to see how this plays out. Dry thought: hope the bartender's rag is clean."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly, watching the trio at the bar with focused curiosity
+  EYES       narrowed, darting between the businessman and the young man, analyzing the dynamic
+  MOUTH      pressed into a thin line, corners twitching slightly in dry amusement
+  TORSO      leans forward slightly, elbows resting on the table
+  HAND1      idle, fingers lightly tapping a slow, anxious rhythm on her glass
+  idle       : neck, arm1, arm2, hand2, leg1, foot1, leg2, foot2
+
+============================================================

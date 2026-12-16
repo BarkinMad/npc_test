@@ -1,0 +1,65 @@
+{
+  "tick_id": "7b7d8475-5584-4454-82f0-0e9484467e10",
+  "timestamp": "2026-04-04T00:59:52.204994",
+  "npc": "DanDan",
+  "situation": "auto_tick_3",
+  "sensory_input": {
+    "situation_name": "auto_tick_3",
+    "sight": "You've closed the remaining distance to the bar, now standing just behind the businessman's stool. His watch is clearly visible \u2014 a heavy, complicated chronograph. His phone remains face-down, screen dark. The bartender is still at the far end, polishing another glass, glancing occasionally at the door. From your peripheral vision, you see the woman in the booth hasn't moved \u2014 she's still leaning forward, watching you intently. Her eyes are wide, unblinking.",
+    "hearing": "The jazz track ends, leaving a few seconds of near-silence before the next one begins \u2014 a slower, smokier saxophone tune. The businessman's breathing is shallow, uneven. The faint tap-tap of the woman's fingers drumming against her glass from across the room. The soft hum of the refrigerator behind the bar.",
+    "feel": "The cool metal edge of the bar counter presses against your thigh as you stand close. Your heart thumps steadily in your chest. The fabric of your hoodie feels tight across your shoulders. Your right hand is warm, fingers still twitching with readiness.",
+    "smell": "The whiskey scent is strong here, mixed with the businessman's faint cologne \u2014 something sharp and woody. The smell of old beer from a nearby empty glass.",
+    "taste": "Dry air, with a faint metallic hint from your own adrenaline."
+  },
+  "memories_updated": [
+    {
+      "id": "mem_dandan_03",
+      "desc": "Closed the final distance, now standing directly behind the businessman's stool. His breathing was shallow and uneven. The woman in the back booth was still watching me intently, her eyes wide and unblinking. The music changed to a slower track, heightening the tension in the silence.",
+      "date": "2023-10-27T02:17:00Z",
+      "feelings": [
+        "focused",
+        "paranoid about the woman",
+        "stimulated by the risk"
+      ],
+      "long_term_effect": "The woman's unwavering observation is a clear threat to any action. The target's state of distraction or distress is confirmed.",
+      "storage": "STM",
+      "significance": 0.5,
+      "freshness": 1.0,
+      "decay_rate": 0.1,
+      "emotional_valence": 0.0,
+      "schema_version": 1
+    }
+  ],
+  "opinions_formed": [
+    "The businessman is vulnerable, lost in his own head. Perfect.",
+    "The woman is a problem. She's not just curious; she's alarmed and fixated. She could scream or intervene."
+  ],
+  "internal_monologue": "The watch is right there. So easy. But those eyes... she's like a hawk. Is she a cop? Just a busybody? She's throwing off the game. Maybe I should engage her first. Turn the threat into a participant. Or just... see how she reacts if I make a move. The thrill is in the unpredictability.",
+  "body_actions": {
+    "head": "Turns slowly away from the businessman and towards the woman in the booth, a deliberate, unnerving motion.",
+    "neck": "Tense, muscles slightly corded.",
+    "eyes": "Lock directly onto the woman's wide eyes, holding the stare without blinking. A cold, assessing gaze.",
+    "mouth": "Parted slightly, then curls into a slow, unsettling smirk.",
+    "torso": "Leans back slightly from the bar counter, pivoting the upper body to face the booth.",
+    "arm1": "Hangs loosely at side, but forearm is subtly tense.",
+    "hand1": "Fingers slowly stop twitching, curling into a loose, relaxed fist.",
+    "arm2": "Rests on the bar counter, elbow bent.",
+    "hand2": "Drumming two fingers silently on the cool surface of the bar, a slow, deliberate tap-tap-tap.",
+    "leg1": "idle",
+    "foot1": "idle",
+    "leg2": "idle",
+    "foot2": "idle"
+  },
+  "debug_info": {
+    "think": {
+      "raw": "{\"tick_id\": \"7b7d8475-5584-4454-82f0-0e9484467e10\", \"memories_updated\": [{\"id\": \"mem_dandan_03\", \"desc\": \"Closed the final distance, now standing directly behind the businessman's stool. His breathing was shallow and uneven. The woman in the back booth was still watching me intently, her eyes wide and unblinking. The music changed to a slower track, heightening the tension in the silence.\", \"date\": \"2023-10-27T02:17:00Z\", \"feelings\": [\"focused\", \"paranoid about the woman\", \"stimulated by the risk\"], \"long_term_effect\": \"The woman's unwavering observation is a clear threat to any action. The target's state of distraction or distress is confirmed.\"}], \"opinions_formed\": [\"The businessman is vulnerable, lost in his own head. Perfect.\", \"The woman is a problem. She's not just curious; she's alarmed and fixated. She could scream or intervene.\"], \"internal_monologue\": \"The watch is right there. So easy. But those eyes... she's like a hawk. Is she a cop? Just a busybody? She's throwing off the game. Maybe I should engage her first. Turn the threat into a participant. Or just... see how she reacts if I make a move. The thrill is in the unpredictability.\"}",
+      "fixes": 0,
+      "details": []
+    },
+    "act": {
+      "raw": "{\"tick_id\": \"7b7d8475-5584-4454-82f0-0e9484467e10\", \"timestamp\": \"2026-04-04T00:59:52.204994\", \"body\": {\"head\": \"Turns slowly away from the businessman and towards the woman in the booth, a deliberate, unnerving motion.\", \"neck\": \"Tense, muscles slightly corded.\", \"eyes\": \"Lock directly onto the woman's wide eyes, holding the stare without blinking. A cold, assessing gaze.\", \"mouth\": \"Parted slightly, then curls into a slow, unsettling smirk.\", \"torso\": \"Leans back slightly from the bar counter, pivoting the upper body to face the booth.\", \"arm1\": \"Hangs loosely at side, but forearm is subtly tense.\", \"hand1\": \"Fingers slowly stop twitching, curling into a loose, relaxed fist.\", \"arm2\": \"Rests on the bar counter, elbow bent.\", \"hand2\": \"Drumming two fingers silently on the cool surface of the bar, a slow, deliberate tap-tap-tap.\", \"leg1\": \"idle\", \"foot1\": \"idle\", \"leg2\": \"idle\", \"foot2\": \"idle\"}}",
+      "fixes": 0,
+      "details": []
+    }
+  }
+}

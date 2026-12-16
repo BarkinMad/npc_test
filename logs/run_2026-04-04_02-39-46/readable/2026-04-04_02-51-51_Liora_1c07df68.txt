@@ -1,0 +1,43 @@
+============================================================
+  TICK: 1c07df68   |   NPC: Liora   |   2026-04-04T02:51:51.227916
+  SCENE: Auto Tick 9
+============================================================
+
+[ SENSORY INPUT ]
+  SIGHT      The bartender moves to stand directly between the hooded man at the bar and the watcher's booth. The bartender's back is now to the watcher, his posture slightly defensive. The hooded man's unsettling smile falters as the bartender speaks to him.
+  HEARING    The bartender's voice, low and calm: 'Everything alright here?'
+  FEEL       The smooth, cool surface of the wooden table under his forearms.
+  SMELL      Old wood, faint cigarette smoke embedded in the upholstery.
+  TASTE      Nothing.
+
+[ NEW MEMORIES FORMED ]
+  ID       : m9
+  Memory   : The bartender positioned himself between the hooded man and my booth, his back to me in a defensive posture. He asked the man, 'Everything alright here?' in a low, calm voice. The hooded man's unsettling smile faltered in response.
+  Date     : 2025-05-21T23:45:40Z
+  Feelings : ['anxious', 'extremely curious', 'extremely playful']
+  Effect   : Reinforces observation of the bartender's protective instincts and tactical positioning in tense situations. Adds to understanding of how a calm, direct question can disrupt an aggressor's demeanor.
+
+[ OPINIONS FORMED ]
+  1. The bartender is actively managing the situation and seems to be protecting me from potential danger, which I find both reassuring and intriguing.
+  2. The hooded man's reaction to being directly addressed suggests he wasn't expecting intervention; his confidence is fragile.
+  3. This feels like a carefully orchestrated dance of power, and I'm enjoying watching it unfold from my hidden vantage point.
+
+[ INTERNAL MONOLOGUE ]
+  "Interesting. He's not just cleaning or serving now—he's putting himself in the line of sight, physically blocking. That's a deliberate move. The hooded guy's smile slipping... he didn't count on being challenged so calmly. I wonder what the bartender sees that I don't from his angle. This is getting good. My fingers are itching to take notes, but I'll just watch. Stay still, Liora. Don't draw attention. Let them play their game."
+
+[ BODY ACTIONS ]
+  HEAD       tilts slightly to the right, trying to peer around the bartender's blocking form
+  NECK       stiffens with subtle tension
+  EYES       narrowed, focused intently on the interaction between bartender and hooded man
+  MOUTH      pressed into a thin, intrigued line
+  TORSO      leans forward slightly, elbows still on table
+  ARM1       resting on table, forearm parallel to edge
+  HAND1      fingers drumming softly and rhythmically on table surface
+  ARM2       crossed over torso, elbow resting on opposite forearm
+  HAND2      lightly gripping own upper arm
+  LEG1       crossed over other at ankle, bouncing slightly with nervous energy
+  FOOT1      tapping rhythmically against floor
+  LEG2       planted firmly on ground
+  idle       : foot2
+
+============================================================
